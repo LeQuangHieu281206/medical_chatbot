@@ -36,12 +36,13 @@ class LegacyPipelineTest(unittest.TestCase):
             importlib.import_module("app.services.pipeline.v_numctx")
 
     def test_no_code_references_the_legacy_file(self):
-        # Loại trừ chính file test này: sau khi được track, nội dung test cũng
-        # chứa chuỗi "v_numctx" nên git grep sẽ tự bắt mình.
+        # Chỉ xét CODE: bỏ qua tài liệu markdown (báo cáo có nhắc tên file khi
+        # liệt kê file đã sửa, không phải import) và bỏ qua chính file test này.
         hits = subprocess.run(
             ["git", "grep", "-n", "v_numctx", "--", ".",
              ":!app/services/pipeline.v_numctx.py",
-             ":!tests/unit/test_legacy_files.py"],
+             ":!tests/unit/test_legacy_files.py",
+             ":!*.md"],
             cwd=ROOT, capture_output=True, text=True, check=False,
         ).stdout.strip()
         self.assertEqual(hits, "", f"còn tham chiếu tới bản cũ:\n{hits}")
