@@ -1,0 +1,26 @@
+{
+  "mode": "dense",
+  "configs": [
+    "A",
+    "B"
+  ],
+  "queries": 200,
+  "hybrid": false,
+  "cold": [
+    {
+      "config": "A",
+      "cold_start_s": 0.3389
+    },
+    {
+      "config": "B",
+      "cold_start_s": 0.0319
+    }
+  ],
+  "collection": "medical_kb_v3",
+  "encyc": "medical_kb_vimedaqa",
+  "embed_model": "intfloat/multilingual-e5-small",
+  "files": [
+    "reports/evaluation/e2_runs_dense_A_20261206_094737.jsonl",
+    "reports/evaluation/e2_runs_dense_B_20261206_094737.jsonl"
+  ]
+}

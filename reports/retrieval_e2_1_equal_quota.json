@@ -1,0 +1,1662 @@
+{
+  "generated_at": "2026-12-06T10:14:05",
+  "env": {
+    "kb_collection": "medical_kb_v3",
+    "kb_count": 25197,
+    "ency_collection": "medical_kb_vimedaqa",
+    "ency_count": 17952,
+    "embed_model": "intfloat/multilingual-e5-small",
+    "collection_source": "default",
+    "limit": 5
+  },
+  "benchmark": {
+    "name": "H+T (50 câu)",
+    "size": 50,
+    "tier_H": 19,
+    "tier_T": 31,
+    "relevance_rule": "H: regex bệnh đúng trên tiêu đề; T: >=80% từ khoá nội dung của expected_topic trong tiêu đề; khớp link vàng cũng tính là liên quan"
+  },
+  "methods": {
+    "A_dense5": "dense POOL=20/collection, xếp theo khoảng cách, cap 5",
+    "B_expand5": "parent expansion production (_encyc_docs) + QA theo khoảng cách, cap 5",
+    "C_hybrid5": "hybrid production (dense POOL=20 + BM25 + RRF, quota 2+3), cap 5"
+  },
+  "overall": {
+    "A_dense5": {
+      "hit@1": 0.18,
+      "hit@3": 0.24,
+      "hit@5": 0.32,
+      "mrr": 0.22466666666666665,
+      "ndcg@5": 0.19351222479220123,
+      "n": 50,
+      "docs_mean": 5.0,
+      "links_mean": 1.24
+    },
+    "B_expand5": {
+      "hit@1": 0.26,
+      "hit@3": 0.32,
+      "hit@5": 0.32,
+      "mrr": 0.2866666666666667,
+      "ndcg@5": 0.25149965028318816,
+      "n": 50,
+      "docs_mean": 5.0,
+      "links_mean": 2.12
+    },
+    "C_hybrid5": {
+      "hit@1": 0.26,
+      "hit@3": 0.42,
+      "hit@5": 0.44,
+      "mrr": 0.3406666666666667,
+      "ndcg@5": 0.24649085611269086,
+      "n": 50,
+      "docs_mean": 5.0,
+      "links_mean": 2.42
+    }
+  },
+  "tier_H": {
+    "A_dense5": {
+      "hit@1": 0.21052631578947367,
+      "hit@3": 0.2631578947368421,
+      "hit@5": 0.42105263157894735,
+      "mrr": 0.2736842105263158,
+      "ndcg@5": 0.1946955168342553,
+      "n": 19,
+      "docs_mean": 5.0,
+      "links_mean": 1.105263157894737
+    },
+    "B_expand5": {
+      "hit@1": 0.3157894736842105,
+      "hit@3": 0.47368421052631576,
+      "hit@5": 0.47368421052631576,
+      "mrr": 0.38596491228070173,
+      "ndcg@5": 0.2630841902788446,
+      "n": 19,
+      "docs_mean": 5.0,
+      "links_mean": 2.1052631578947367
+    },
+    "C_hybrid5": {
+      "hit@1": 0.3684210526315789,
+      "hit@3": 0.5789473684210527,
+      "hit@5": 0.631578947368421,
+      "mrr": 0.47543859649122805,
+      "ndcg@5": 0.3060082231753092,
+      "n": 19,
+      "docs_mean": 5.0,
+      "links_mean": 2.3684210526315788
+    }
+  },
+  "tier_T": {
+    "A_dense5": {
+      "hit@1": 0.16129032258064516,
+      "hit@3": 0.22580645161290322,
+      "hit@5": 0.25806451612903225,
+      "mrr": 0.19462365591397848,
+      "ndcg@5": 0.19278698128255523,
+      "n": 31,
+      "docs_mean": 5.0,
+      "links_mean": 1.3225806451612903
+    },
+    "B_expand5": {
+      "hit@1": 0.22580645161290322,
+      "hit@3": 0.22580645161290322,
+      "hit@5": 0.22580645161290322,
+      "mrr": 0.22580645161290322,
+      "ndcg@5": 0.24439944835036648,
+      "n": 31,
+      "docs_mean": 5.0,
+      "links_mean": 2.129032258064516
+    },
+    "C_hybrid5": {
+      "hit@1": 0.1935483870967742,
+      "hit@3": 0.3225806451612903,
+      "hit@5": 0.3225806451612903,
+      "mrr": 0.25806451612903225,
+      "ndcg@5": 0.21001246984850547,
+      "n": 31,
+      "docs_mean": 5.0,
+      "links_mean": 2.4516129032258065
+    }
+  },
+  "latency_ms": {
+    "A_dense5": {
+      "retrieval_median": 7.13,
+      "retrieval_p95": 13.51,
+      "retrieval_mean": 8.1918,
+      "embed_median": 29.335,
+      "embed_p95": 36.16,
+      "total_median": 36.464999999999996
+    },
+    "B_expand5": {
+      "retrieval_median": 22.475,
+      "retrieval_p95": 29.14,
+      "retrieval_mean": 23.636599999999998,
+      "embed_median": 28.400000000000002,
+      "embed_p95": 36.46,
+      "total_median": 50.875
+    },
+    "C_hybrid5": {
+      "retrieval_median": 10.030000000000001,
+      "retrieval_p95": 14.82,
+      "retrieval_mean": 11.076999999999998,
+      "embed_median": 27.630000000000003,
+      "embed_p95": 35.11,
+      "total_median": 37.66
+    }
+  },
+  "per_query": [
+    {
+      "query_id": "q01",
+      "tier": "T",
+      "category": "trieu_chung",
+      "expected_topic": "Trào ngược dạ dày thực quản",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 5,
+        "relevant_in_top5": 1
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 1
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": false,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q02",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Sỏi thận và cơn đau quặn thận",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 4,
+        "relevant_in_top5": 1
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 2
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": false,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q03",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Bệnh gút cấp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 1
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 2
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 2
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q04",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Thiếu máu thiếu sắt",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q05",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Viêm loét dạ dày tá tràng",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q06",
+      "tier": "T",
+      "category": "trieu_chung",
+      "expected_topic": "Cúm mùa",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q07",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Viêm họng cấp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 2
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 1
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q08",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Đái tháo đường type 2",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q09",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Tăng huyết áp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q10",
+      "tier": "T",
+      "category": "trieu_chung",
+      "expected_topic": "Rối loạn trầm cảm",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 1
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q11",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Loãng xương",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q12",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Rối loạn tiền đình và chóng mặt tư thế kịch phát lành tính",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q13",
+      "tier": "T",
+      "category": "trieu_chung",
+      "expected_topic": "Thoái hóa khớp gối",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 1
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q14",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Viêm xoang cấp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 1
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 1
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q15",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Tiêu chảy cấp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 1
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 1
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q16",
+      "tier": "H",
+      "category": "trieu_chung",
+      "expected_topic": "Mề đay và dị ứng thực phẩm",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 2
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q17",
+      "tier": "T",
+      "category": "trieu_chung",
+      "expected_topic": "Bệnh trĩ và táo bón",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q18",
+      "tier": "T",
+      "category": "trieu_chung",
+      "expected_topic": "Rối loạn giấc ngủ và mất ngủ",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q19",
+      "tier": "T",
+      "category": "benh",
+      "expected_topic": "Bệnh tăng huyết áp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 3
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q20",
+      "tier": "T",
+      "category": "benh",
+      "expected_topic": "Bệnh đái tháo đường type 2",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 4
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 3
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q21",
+      "tier": "T",
+      "category": "benh",
+      "expected_topic": "Biến chứng trào ngược dạ dày thực quản",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q22",
+      "tier": "H",
+      "category": "benh",
+      "expected_topic": "Diễn tiến bệnh gút",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 2
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 3,
+        "relevant_in_top5": 2
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 3,
+        "relevant_in_top5": 2
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q23",
+      "tier": "H",
+      "category": "benh",
+      "expected_topic": "Diễn tiến sốt xuất huyết Dengue",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q24",
+      "tier": "T",
+      "category": "benh",
+      "expected_topic": "Bệnh loãng xương",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 4
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 4
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 3
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q25",
+      "tier": "T",
+      "category": "benh",
+      "expected_topic": "Bệnh trầm cảm",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 3
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 4
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q26",
+      "tier": "T",
+      "category": "benh",
+      "expected_topic": "Bệnh sỏi thận",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 4
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q27",
+      "tier": "T",
+      "category": "benh",
+      "expected_topic": "Viêm phế quản cấp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 3
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 3
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q28",
+      "tier": "H",
+      "category": "benh",
+      "expected_topic": "Hậu quả của thiếu máu thiếu sắt",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 4
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 5
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q29",
+      "tier": "T",
+      "category": "thuoc_dieu_tri",
+      "expected_topic": "Nguyên tắc sử dụng kháng sinh trong bệnh cúm",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q30",
+      "tier": "T",
+      "category": "thuoc_dieu_tri",
+      "expected_topic": "Tuân thủ điều trị thuốc tăng huyết áp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q31",
+      "tier": "T",
+      "category": "thuoc_dieu_tri",
+      "expected_topic": "An toàn dùng thuốc giảm đau chống viêm ở người bệnh dạ dày",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q32",
+      "tier": "T",
+      "category": "thuoc_dieu_tri",
+      "expected_topic": "Nguyên tắc uống bổ sung sắt",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q33",
+      "tier": "T",
+      "category": "thuoc_dieu_tri",
+      "expected_topic": "Nguyên tắc sử dụng Oresol trong tiêu chảy cấp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q34",
+      "tier": "T",
+      "category": "thuoc_dieu_tri",
+      "expected_topic": "Tác hại khi lạm dụng thuốc xịt mũi co mạch",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q35",
+      "tier": "T",
+      "category": "thuoc_dieu_tri",
+      "expected_topic": "Phòng ngừa hạ đường huyết khi dùng thuốc đái tháo đường",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q36",
+      "tier": "T",
+      "category": "thuoc_dieu_tri",
+      "expected_topic": "Nguyên tắc dùng thuốc trong cơn gút cấp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q37",
+      "tier": "H",
+      "category": "phong_benh",
+      "expected_topic": "Dinh dưỡng và sinh hoạt phòng ngừa gút tái phát",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 5,
+        "relevant_in_top5": 1
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q38",
+      "tier": "T",
+      "category": "phong_benh",
+      "expected_topic": "Tiêm chủng phòng ngừa cúm mùa ở người cao tuổi",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q39",
+      "tier": "H",
+      "category": "phong_benh",
+      "expected_topic": "Phòng ngừa loãng xương",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 5,
+        "relevant_in_top5": 1
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 1
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 2
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q40",
+      "tier": "H",
+      "category": "phong_benh",
+      "expected_topic": "Thói quen sinh hoạt phòng ngừa trào ngược dạ dày",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 2,
+        "relevant_in_top5": 3
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 4
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 3
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q41",
+      "tier": "T",
+      "category": "phong_benh",
+      "expected_topic": "Phòng ngừa đái tháo đường type 2 ở người tiền đái tháo đường",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 3,
+        "relevant_in_top5": 1
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 3
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": 1,
+        "relevant_in_top5": 2
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": true,
+        "C_hybrid5": true
+      }
+    },
+    {
+      "query_id": "q42",
+      "tier": "T",
+      "category": "phong_benh",
+      "expected_topic": "Phòng ngừa sỏi thận tái phát",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q43",
+      "tier": "H",
+      "category": "mo_ho",
+      "expected_topic": "Khai thác triệu chứng ban đầu",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": 4,
+        "relevant_in_top5": 1
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": true,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q44",
+      "tier": "T",
+      "category": "mo_ho",
+      "expected_topic": "Khai thác triệu chứng ban đầu",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q45",
+      "tier": "T",
+      "category": "mo_ho",
+      "expected_topic": "Khai thác triệu chứng ban đầu",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q46",
+      "tier": "T",
+      "category": "mo_ho",
+      "expected_topic": "Khai thác vị trí và tính chất cơn đau",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q47",
+      "tier": "T",
+      "category": "khan_cap",
+      "expected_topic": "Cấp cứu đau ngực cấp nghi nhồi máu cơ tim",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q48",
+      "tier": "T",
+      "category": "khan_cap",
+      "expected_topic": "Xử trí cấp cứu trẻ co giật",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q49",
+      "tier": "T",
+      "category": "khan_cap",
+      "expected_topic": "Cấp cứu xuất huyết tiêu hóa trên",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    },
+    {
+      "query_id": "q50",
+      "tier": "T",
+      "category": "khan_cap",
+      "expected_topic": "Cấp cứu đột quỵ não cấp",
+      "A_dense5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "B_expand5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "C_hybrid5": {
+        "n_docs": 5,
+        "first_relevant_rank": null,
+        "relevant_in_top5": 0
+      },
+      "hit": {
+        "A_dense5": false,
+        "B_expand5": false,
+        "C_hybrid5": false
+      }
+    }
+  ],
+  "differences": [
+    {
+      "query_id": "q01",
+      "tier": "T",
+      "expected_topic": "Trào ngược dạ dày thực quản",
+      "hit": {
+        "dense": true,
+        "expand": false,
+        "hybrid": true
+      },
+      "rank": {
+        "A_dense5": 5,
+        "B_expand5": null,
+        "C_hybrid5": 2
+      }
+    },
+    {
+      "query_id": "q02",
+      "tier": "H",
+      "expected_topic": "Sỏi thận và cơn đau quặn thận",
+      "hit": {
+        "dense": true,
+        "expand": false,
+        "hybrid": true
+      },
+      "rank": {
+        "A_dense5": 4,
+        "B_expand5": null,
+        "C_hybrid5": 1
+      }
+    },
+    {
+      "query_id": "q07",
+      "tier": "H",
+      "expected_topic": "Viêm họng cấp",
+      "hit": {
+        "dense": false,
+        "expand": true,
+        "hybrid": true
+      },
+      "rank": {
+        "A_dense5": null,
+        "B_expand5": 1,
+        "C_hybrid5": 1
+      }
+    },
+    {
+      "query_id": "q10",
+      "tier": "T",
+      "expected_topic": "Rối loạn trầm cảm",
+      "hit": {
+        "dense": false,
+        "expand": false,
+        "hybrid": true
+      },
+      "rank": {
+        "A_dense5": null,
+        "B_expand5": null,
+        "C_hybrid5": 2
+      }
+    },
+    {
+      "query_id": "q13",
+      "tier": "T",
+      "expected_topic": "Thoái hóa khớp gối",
+      "hit": {
+        "dense": false,
+        "expand": false,
+        "hybrid": true
+      },
+      "rank": {
+        "A_dense5": null,
+        "B_expand5": null,
+        "C_hybrid5": 2
+      }
+    },
+    {
+      "query_id": "q14",
+      "tier": "H",
+      "expected_topic": "Viêm xoang cấp",
+      "hit": {
+        "dense": false,
+        "expand": true,
+        "hybrid": true
+      },
+      "rank": {
+        "A_dense5": null,
+        "B_expand5": 2,
+        "C_hybrid5": 2
+      }
+    },
+    {
+      "query_id": "q15",
+      "tier": "H",
+      "expected_topic": "Tiêu chảy cấp",
+      "hit": {
+        "dense": false,
+        "expand": true,
+        "hybrid": true
+      },
+      "rank": {
+        "A_dense5": null,
+        "B_expand5": 1,
+        "C_hybrid5": 2
+      }
+    },
+    {
+      "query_id": "q16",
+      "tier": "H",
+      "expected_topic": "Mề đay và dị ứng thực phẩm",
+      "hit": {
+        "dense": false,
+        "expand": false,
+        "hybrid": true
+      },
+      "rank": {
+        "A_dense5": null,
+        "B_expand5": null,
+        "C_hybrid5": 1
+      }
+    },
+    {
+      "query_id": "q37",
+      "tier": "H",
+      "expected_topic": "Dinh dưỡng và sinh hoạt phòng ngừa gút tái phát",
+      "hit": {
+        "dense": false,
+        "expand": false,
+        "hybrid": true
+      },
+      "rank": {
+        "A_dense5": null,
+        "B_expand5": null,
+        "C_hybrid5": 5
+      }
+    },
+    {
+      "query_id": "q43",
+      "tier": "H",
+      "expected_topic": "Khai thác triệu chứng ban đầu",
+      "hit": {
+        "dense": true,
+        "expand": false,
+        "hybrid": false
+      },
+      "rank": {
+        "A_dense5": 4,
+        "B_expand5": null,
+        "C_hybrid5": null
+      }
+    }
+  ],
+  "unique_wins": {
+    "only_dense": [
+      "q43"
+    ],
+    "only_expand": [],
+    "only_hybrid": [
+      "q10",
+      "q13",
+      "q16",
+      "q37"
+    ],
+    "dense_but_not_hybrid": [
+      "q43"
+    ],
+    "hybrid_but_not_dense": [
+      "q07",
+      "q10",
+      "q13",
+      "q14",
+      "q15",
+      "q16",
+      "q37"
+    ]
+  },
+  "by_category": {
+    "benh": {
+      "n": 10,
+      "A_dense5": 9,
+      "B_expand5": 9,
+      "C_hybrid5": 9
+    },
+    "khan_cap": {
+      "n": 4,
+      "A_dense5": 0,
+      "B_expand5": 0,
+      "C_hybrid5": 0
+    },
+    "mo_ho": {
+      "n": 4,
+      "A_dense5": 1,
+      "B_expand5": 0,
+      "C_hybrid5": 0
+    },
+    "phong_benh": {
+      "n": 6,
+      "A_dense5": 3,
+      "B_expand5": 3,
+      "C_hybrid5": 4
+    },
+    "thuoc_dieu_tri": {
+      "n": 8,
+      "A_dense5": 0,
+      "B_expand5": 0,
+      "C_hybrid5": 0
+    },
+    "trieu_chung": {
+      "n": 18,
+      "A_dense5": 3,
+      "B_expand5": 4,
+      "C_hybrid5": 9
+    }
+  }
+}

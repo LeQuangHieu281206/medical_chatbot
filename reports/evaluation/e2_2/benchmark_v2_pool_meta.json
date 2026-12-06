@@ -1,0 +1,61 @@
+{
+  "benchmark": "benchmark_v2",
+  "queries": 168,
+  "pool_rows": 1560,
+  "docs_per_query": {
+    "min": 7,
+    "max": 12,
+    "mean": 9.285714285714286,
+    "median": 9
+  },
+  "retrieved_by_counts": {
+    "dense+expansion": 167,
+    "dense": 351,
+    "dense+hybrid": 111,
+    "dense+expansion+hybrid": 179,
+    "expansion+hybrid": 292,
+    "expansion": 202,
+    "hybrid": 258
+  },
+  "batches": [
+    {
+      "file": "reports/evaluation/e2_2/judgments/batch_01.jsonl",
+      "rows": 260
+    },
+    {
+      "file": "reports/evaluation/e2_2/judgments/batch_02.jsonl",
+      "rows": 260
+    },
+    {
+      "file": "reports/evaluation/e2_2/judgments/batch_03.jsonl",
+      "rows": 260
+    },
+    {
+      "file": "reports/evaluation/e2_2/judgments/batch_04.jsonl",
+      "rows": 260
+    },
+    {
+      "file": "reports/evaluation/e2_2/judgments/batch_05.jsonl",
+      "rows": 260
+    },
+    {
+      "file": "reports/evaluation/e2_2/judgments/batch_06.jsonl",
+      "rows": 260
+    }
+  ],
+  "instructions": {
+    "scale": {
+      "0": "không liên quan/không hỗ trợ trả lời",
+      "1": "liên quan một phần, thông tin bổ trợ",
+      "2": "liên quan trực tiếp, có thể dùng để trả lời"
+    },
+    "extra_status": [
+      "needs_review",
+      "insufficient_context",
+      "conflicting_content"
+    ],
+    "rule": "đọc text_preview (và tài liệu gốc nếu cần), không chấm theo tiêu đề/URL, không coi cùng chủ đề là đủ để cho điểm 2",
+    "where_to_fill": "relevance + review_status + review_note trong batch_XX.jsonl"
+  },
+  "generated_at": "2026-12-06T10:36:18"
+}

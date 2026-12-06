@@ -1,0 +1,32 @@
+{
+  "benchmark": "benchmark_v1",
+  "generated_from": "data/processed/eval.jsonl",
+  "seed": 42,
+  "pool_size": 573,
+  "pool_links": 1594,
+  "benchmark_size": 150,
+  "categories": {
+    "ho-hap": 22,
+    "thai-san": 21,
+    "tim-mach": 18,
+    "vaccine": 18,
+    "tieu-duong": 12,
+    "ung-thu": 12,
+    "nhi-khoa": 10,
+    "tai-mui-hong": 9,
+    "da-lieu": 6,
+    "tam-than": 6,
+    "than-kinh": 6,
+    "thuoc": 5,
+    "khac": 3,
+    "than-tiet-nieu": 1,
+    "xuong-khop": 1
+  },
+  "label_method": "link_provenance (câu eval và tài liệu KB cùng một URL nguồn)",
+  "relevance_status": "partially_verified",
+  "leakage": {
+    "eval_kb_shared_components": 4,
+    "removed_from_pool": 4,
+    "note": "câu nằm cùng thành phần gần trùng với câu hỏi KB đã bị loại khỏi bộ benchmark"
+  }
+}
