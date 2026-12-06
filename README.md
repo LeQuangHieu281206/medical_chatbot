@@ -1,102 +1,159 @@
-# Trợ lý Y tế — chatbot RAG tiếng Việt
+# Medical Chatbot — trợ lý hỏi đáp y tế tiếng Việt (RAG)
 
-Chatbot hỏi đáp sức khoẻ chạy trên máy: truy xuất tài liệu y khoa tiếng Việt từ
-ChromaDB, nhận diện thực thể bằng NER, rồi để Qwen (qua Ollama) viết câu trả lời
-**chỉ dựa trên tài liệu truy xuất được**. Có bộ lọc chủ đề, cảnh báo cấp cứu và
-các nhánh trả lời cố định cho câu hỏi về liều thuốc / oresol.
+Chatbot hỏi đáp sức khoẻ chạy **hoàn toàn trên máy**: câu hỏi tiếng Việt được chuẩn hoá,
+lọc chủ đề, nhận diện thực thể y tế, truy xuất tài liệu liên quan từ knowledge base nội bộ
+(ChromaDB), rồi để LLM local (Qwen qua Ollama) viết câu trả lời **chỉ dựa trên tài liệu
+truy xuất được**. Câu hỏi ngoài phạm vi y tế bị từ chối; câu hỏi nguy hiểm được chèn cảnh
+báo cấp cứu trước khi trả lời.
 
-> Thông tin chỉ mang tính tham khảo, **không thay thế** bác sĩ. Không dùng để tự
-> chẩn đoán hay tự điều trị.
+Dự án phục vụ **học tập và nghiên cứu cá nhân** (đồ án sinh viên): mục tiêu là hiểu và đo
+được ảnh hưởng của các phương pháp truy xuất trong một pipeline RAG, không phải tạo sản
+phẩm y tế.
+
+> ⚠️ Thông tin chỉ mang tính tham khảo, **không thay thế bác sĩ**. Hệ thống không chẩn
+> đoán, không kê đơn, không đưa liều thuốc cụ thể và chưa được chuyên gia y tế kiểm định.
 
 ## Tính năng
 
-- Truy xuất lai (dense + BM25-RRF), parent expansion cho bài bách khoa.
-- Lọc chủ đề: từ chối câu hỏi ngoài y tế, kể cả câu viết không dấu.
-- Cảnh báo cấp cứu theo nhóm (đau ngực, đột quỵ, tự hại…) trước mọi câu trả lời.
-- Câu hỏi về **liều thuốc** và **cách pha oresol** trả lời cố định, không để model
-  bịa con số.
-- Chuẩn hoá câu hỏi: teencode, thiếu dấu, viết tắt y tế.
-- Nạp KB an toàn: Build → Validate → Activate → Rollback, có collection staging.
-- Hai giao diện: Next.js (`frontend/`) và Streamlit (`app/ui.py`).
-- API có trạng thái sẵn sàng rõ ràng (`/health`, `/ready`), trả 503 thay vì treo
-  khi model chưa nạp được.
+- Hỏi đáp tiếng Việt theo ngữ cảnh y tế (kể cả câu không dấu, teencode, viết tắt y tế).
+- Truy xuất từ knowledge base nội bộ bằng **ChromaDB** + embedding
+  `intfloat/multilingual-e5-small`.
+- So sánh ba phương pháp truy xuất: **Dense**, **Query Expansion**, **Hybrid** (dense + BM25-RRF).
+- Nhận diện thực thể y tế (NER, fine-tune từ ViMQ) để cải thiện truy vấn.
+- Cảnh báo cấp cứu theo nhóm triệu chứng (đau ngực, đột quỵ, co giật, tự hại…).
+- Câu hỏi về **liều thuốc** và **cách pha oresol** trả lời theo mẫu cố định, không để model bịa số.
+- Backend **FastAPI** (`/chat` dạng SSE, `/health`, `/ready`, `/models`), giao diện **Next.js**.
+- Chạy LLM local qua **Ollama** (không gửi dữ liệu ra ngoài; Gemini chỉ khi tự cấu hình).
+- **Docker Compose** cho Windows: backend + frontend, dữ liệu lớn mount từ máy host.
+- Bộ **unit test + frontend test** và **báo cáo đánh giá retrieval** có số liệu tái lập được.
+
+## Chạy nhanh bằng Docker trên Windows
+
+Cần: Windows 10/11 + [Docker Desktop](https://www.docker.com/products/docker-desktop/)
+(WSL2 backend), [Ollama cho Windows](https://ollama.com/download/windows), ~10 GB đĩa trống,
+8 GB RAM trở lên.
+
+**1. Clone repository**
+
+```powershell
+git clone https://github.com/LeQuangHieu281206/medical_chatbot.git
+cd medical_chatbot
+```
+
+Repo **không chứa** dữ liệu lớn (model NER, ChromaDB, data runtime) — các phần đó nằm trong
+GitHub Release.
+
+**2. Tải runtime data từ GitHub Release**
+
+Vào thẳng trang Release:
+<https://github.com/LeQuangHieu281206/medical_chatbot/releases/tag/v0.1.0-demo>
+
+tải **cả hai** asset:
+
+| Asset | Dung lượng | Nội dung |
+|---|---:|---|
+| `medical-chatbot-runtime-data-v0.1.0-part1-ner.zip` | 786 MiB | `models/ner_model/` |
+| `medical-chatbot-runtime-data-v0.1.0-part2-chroma-data.zip` | 373 MiB | `app/db/chroma_db/`, `app/db/embed_model.txt`, `data/processed/` (8 file runtime), `data/sources/red_flags.jsonl` |
+
+SHA-256 để kiểm tra sau khi tải:
+
+```
+cd1b52858b70e801eb3ec3a6ce33bab5b7c5fb02d9d65e9a775fc3ce34475fa3  part1-ner.zip
+b3696206eb53f3979b91072da43e116df316fae973f9f1d78475a8e92a0128ab  part2-chroma-data.zip
+```
+
+**3. Giải nén vào thư mục gốc repo** (nơi có `docker-compose.yml`)
+
+```powershell
+Expand-Archive .\medical-chatbot-runtime-data-v0.1.0-part1-ner.zip -DestinationPath .
+Expand-Archive .\medical-chatbot-runtime-data-v0.1.0-part2-chroma-data.zip -DestinationPath .
+Test-Path .\models\ner_model\config.json        # phải True
+Test-Path .\app\db\chroma_db\chroma.sqlite3     # phải True
+Test-Path .\app\db\embed_model.txt              # phải True
+```
+
+Sau khi giải nén **cả hai** asset, thư mục repo phải có đúng các đường dẫn sau:
+
+```
+models/ner_model/
+app/db/chroma_db/
+app/db/embed_model.txt
+data/processed/
+data/sources/red_flags.jsonl
+```
+
+**4. Cài Ollama, tải model và cho container truy cập**
+
+```powershell
+ollama pull qwen3.5:4b          # ~2,5 GB
+ollama list                     # phải thấy qwen3.5:4b
+setx OLLAMA_HOST "0.0.0.0:11434"    # bắt buộc: mặc định Ollama chỉ nghe 127.0.0.1
+```
+
+Sau `setx`, **Quit** Ollama ở khay hệ thống rồi mở lại. Kiểm tra từ trong Docker:
+
+```powershell
+docker run --rm curlimages/curl -s http://host.docker.internal:11434/api/tags
+```
+
+**5. Chạy Docker Compose**
+
+```powershell
+docker compose up --build
+```
+
+Lần đầu: build 2 ảnh ~8–12 phút; backend tải model embedding `e5-small` (~470 MB, cần internet).
+
+**6. Mở giao diện**
+
+- Giao diện: <http://localhost:3000>
+- Kiểm tra backend: <http://localhost:8000/health> và <http://localhost:8000/ready>
+
+Lần đầu `/ready` có thể mất 1–2 phút (nạp NER + embedding). Chi tiết từng bước và bảng lỗi:
+[`HUONG_DAN_DOCKER_WINDOWS.md`](HUONG_DAN_DOCKER_WINDOWS.md).
 
 ## Kiến trúc
 
 ```
-frontend (Next.js)  ──/api/chat──▶  FastAPI (app/api/server.py)
-                                        │
-                                        ▼
-                              MedicalChatbot (app/services/pipeline.py)
-                    ┌───────────────────┼────────────────────┐
-                    ▼                   ▼                    ▼
-            TopicFilter          NER (ViMQ)           Retrieval hybrid
-        (app/services/          (app/services/       (pipeline + hybrid.py)
-         topic_filter.py)        ner.py)                     │
-                    │                                        ▼
-                    └──────────────▶  ChromaDB  ◀── kb_store.py (chọn collection)
-                                          │
-                                          ▼
-                                   Qwen qua Ollama (app/services/llm.py)
+frontend/ (Next.js :3000)
+  └─ /api/chat, /api/models  (route handler, proxy server-side)
+        │  MEDBOT_API_URL=http://backend:8000
+        ▼
+backend (FastAPI :8000)  app/api/server.py
+        ▼
+MedicalChatbot  app/services/pipeline.py
+   ├─ chuẩn hoá câu hỏi      normalizer.py
+   ├─ lọc chủ đề             topic_filter.py
+   ├─ NER                    ner.py            (models/ner_model)
+   ├─ truy xuất              hybrid.py, rerank.py  → ChromaDB (app/db/chroma_db)
+   └─ sinh câu trả lời       llm.py            → Ollama (qwen3.5:4b)
 ```
 
-Chi tiết dữ liệu, schema và quy trình nạp: [`data/DATA_CONTRACT.md`](data/DATA_CONTRACT.md).
-Triển khai máy mới: [`docs/trien_khai_may_moi.md`](docs/trien_khai_may_moi.md).
+| Thành phần | Công nghệ | Cổng |
+|---|---|---|
+| Backend | Python 3.12, FastAPI + Uvicorn, ChromaDB 1.5.9, sentence-transformers, torch (CPU) | 8000 |
+| Frontend | Next.js 16, React 19, TypeScript, Tailwind CSS 4 | 3000 |
+| LLM | Ollama + Qwen `qwen3.5:4b` (tuỳ chọn Gemini) | 11434 (host) |
+| NER | `models/ner_model/` (fine-tune từ ViMQ) | — |
+| Dữ liệu | ChromaDB `medical_kb_v3` (25.197 chunk) + `medical_kb_vimedaqa` (17.952) | — |
 
-## Công nghệ
-
-Python 3.12 · FastAPI + Uvicorn · ChromaDB 1.5.9 · sentence-transformers
-(`intfloat/multilingual-e5-small`) · Ollama + Qwen (`qwen3.5:4b`) · Gemini (tuỳ
-chọn) · Next.js 16 + TypeScript + Tailwind CSS 4 · Streamlit (bản UI phụ).
-
-## Yêu cầu môi trường
-
-- Linux/macOS/Windows, Python 3.11+ (đang chạy 3.12), ~8 GB RAM trở lên cho Qwen 4B.
-- [Ollama](https://ollama.com) chạy nền (chỉ khi dùng provider `ollama`/`auto`).
-- Node.js 20+ và npm (cho giao diện Next.js).
-- Dung lượng: KB ChromaDB ~0,7 GB, model nhúng ~0,5 GB, model Ollama vài GB.
+Trong Docker: `models/ner_model/` và `data/` mount **read-only**; `app/db/chroma_db/` mount
+**đọc-ghi** vì SQLite cần tạo file WAL (backend chỉ `query`, không ingest).
 
 ## Cài đặt
+
+Chạy trực tiếp không cần Docker (Linux/macOS, hoặc Windows có Python):
 
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-
+cp .env.example .env                    # KHÔNG commit .env
 cd frontend && npm install && cd ..
 ```
 
-## Cấu hình `.env`
-
-```bash
-cp .env.example .env      # KHÔNG commit .env
-```
-
-Biến chính (đầy đủ trong `.env.example` và `docs/trien_khai_may_moi.md`):
-
-| Biến | Mặc định | Ý nghĩa |
-|---|---|---|
-| `LLM_PROVIDER` | `ollama` | `ollama` \| `gemini` \| `auto` |
-| `OLLAMA_MODEL` | `qwen3.5:4b` | model sinh câu trả lời |
-| `GEMINI_API_KEY` | — | chỉ cần khi dùng Gemini; **để trống trong repo** |
-| `KB_COLLECTION` | theo `kb_store` | ép collection kho hỏi đáp (thắng con trỏ active) |
-| `KB_ENCY_COLLECTION` | theo `kb_store` | ép collection kho bách khoa |
-| `EMBED_MODEL` | `intfloat/multilingual-e5-small` | phải khớp model đã nhúng KB |
-| `HYBRID_RETRIEVAL` | `1` | dense + BM25-RRF |
-| `WARMUP_RETRY_SECONDS` | `30` | chờ trước khi thử nạp model lại sau lỗi |
-
-`.env.example` chỉ có placeholder; đừng commit khoá thật.
-
-## Cài Ollama và Qwen
-
-```bash
-# Cài Ollama theo hướng dẫn trên ollama.com, rồi:
-ollama serve            # hoặc để dịch vụ hệ thống tự chạy
-ollama pull qwen3.5:4b
-ollama list             # kiểm tra đã có model
-```
-
-Máy không có GPU NVIDIA vẫn chạy được (CPU, chậm hơn); giữ `num_ctx=4096` như
-cấu hình mặc định để không tràn RAM.
+Biến môi trường chính (`LLM_PROVIDER`, `OLLAMA_MODEL`, `KB_COLLECTION`, `EMBED_MODEL`…):
+xem [`.env.example`](.env.example) và [`docs/trien_khai_may_moi.md`](docs/trien_khai_may_moi.md).
+Ghi chú riêng cho Windows: [`docs/windows.md`](docs/windows.md).
 
 ## Chạy backend
 
@@ -106,10 +163,9 @@ curl -s localhost:8000/health   # {"ok":true,...} — tiến trình còn sống
 curl -s localhost:8000/ready    # 200 khi sẵn sàng, 503 kèm lý do khi chưa
 ```
 
-Lần đầu mất ~15–30 giây để nạp model nhúng + NER. Nếu Ollama lỗi, API vẫn sống và
-`/ready` giải thích; `/chat` trả 503 thay vì treo.
-
-UI Streamlit (tuỳ chọn): `.venv/bin/python -m streamlit run app/ui.py`
+Lần đầu mất 15–30 giây để nạp embedding + NER. Nếu Ollama lỗi, API vẫn sống và `/ready`
+giải thích; `/chat` trả 503 thay vì treo. UI phụ bằng Streamlit:
+`.venv/bin/python -m streamlit run app/ui.py`.
 
 ## Chạy frontend
 
@@ -118,95 +174,133 @@ cd frontend
 npm run dev            # http://localhost:3000
 ```
 
-Frontend gọi `/api/chat` và chuyển tiếp sang backend ở cổng 8000. Chi tiết:
-[`frontend/README.md`](frontend/README.md).
-
-## Chuẩn bị ChromaDB (KB)
-
-Repo **không chứa** vector DB. Hai cách:
-
-1. **Tải KB dựng sẵn** (nhanh, không cần internet lâu): xem
-   [`share_kb/README.md`](share_kb/README.md) rồi chép vào `app/db/chroma_db/`.
-2. **Nạp từ dữ liệu đã xử lý** — xem mục dưới.
+Frontend gọi `/api/chat`, `/api/models` rồi chuyển tiếp sang backend ở cổng 8000
+(biến `MEDBOT_API_URL`). Chi tiết: [`frontend/README.md`](frontend/README.md).
 
 ## Nạp KB an toàn
 
-`app/services/ingest_kb.py` tạo collection **staging**, kiểm tra rồi mới ghi con
-trỏ `app/db/active_kb.json`. Collection đang chạy không bị chạm tới.
+Repo không chứa vector DB; lấy từ Release (mục 2) hoặc nạp lại. Nếu có gói chia sẻ KB dựng
+sẵn, xem [`share_kb/README.md`](share_kb/README.md) (gói này chỉ để local, không nằm trong git).
+
+`app/services/ingest_kb.py` tạo collection **staging**, kiểm tra rồi mới ghi con trỏ
+`app/db/active_kb.json` — collection đang chạy không bị chạm tới:
 
 ```bash
-# KB hỏi đáp (cần data/processed/kb_merged_v3.jsonl — xem data/DATA_CONTRACT.md)
 .venv/bin/python app/services/ingest_kb.py \
     --kb data/processed/kb_merged_v3.jsonl --collection medical_kb_v3
-
-# Kho bách khoa (tự tải ViMedAQA từ HuggingFace, cần internet)
-.venv/bin/python app/services/ingest_vimedaqa.py
-
-# Trạng thái, quay lui
-.venv/bin/python app/services/ingest_kb.py --status
-.venv/bin/python app/services/ingest_kb.py --rollback
+.venv/bin/python app/services/ingest_kb.py --status      # trạng thái collection
+.venv/bin/python app/services/ingest_kb.py --rollback    # quay lui
 ```
 
-- `--append`: sao chép KB đang chạy sang staging rồi thêm dữ liệu mới — vẫn
-  rollback được (cần chỗ trống đĩa ~1 collection).
-- Activate xong phải **khởi động lại server** để đọc cấu hình mới.
-- Nếu `KB_COLLECTION` đang được đặt, biến đó vẫn thắng con trỏ: script sẽ cảnh
-  báo, `--status` hiện dòng `runtime đọc: ... (nguồn: ENV)`.
-- **Không dùng** `app/services/ingest.py` và `app/services/ingest_kb_v2.py`: hai
-  script cũ xoá collection trước khi nhúng. Chúng chỉ chạy khi có
-  `--force-legacy`, và luôn từ chối khi collection đích đang được dùng.
+- `--append`: sao KB đang chạy sang staging rồi thêm dữ liệu mới (vẫn rollback được).
+- Activate xong phải **khởi động lại server** để đọc con trỏ mới.
+- Hai script cũ `app/services/ingest.py` và `app/services/ingest_kb_v2.py` **không dùng nữa**
+  (chúng xoá collection trước khi nhúng); chỉ chạy khi có cờ `--force-legacy` và luôn từ chối
+  nếu collection đích đang được dùng.
+- Chi tiết dữ liệu/nguồn: [`data/DATA_CONTRACT.md`](data/DATA_CONTRACT.md).
 
 ## Kiểm tra chất lượng
 
 ```bash
-./scripts/check.sh                       # compileall → unit test → validate → red flag → frontend
-CHECK_SKIP_FRONTEND=1 ./scripts/check.sh # máy không có Node: bỏ qua frontend (in SKIPPED)
-CHECK_STRICT=1 ./scripts/check.sh        # coi nhóm bị bỏ qua là thất bại (exit 3)
+./scripts/check.sh                        # 7 bước: compileall → unit test → validate data
+                                          # → red-flag regression → frontend lint/tsc/test
+.venv/bin/python -m unittest discover -s tests/unit      # 284 test
+node --test tests/frontend/*.test.mjs                    # 15 test frontend
 ```
 
-Script in `SKIPPED` và kết luận `ĐẠT MỘT PHẦN` khi có nhóm chưa chạy được — không
-bao giờ báo "tất cả đạt" nếu còn phần bị bỏ qua. Bước bắt buộc lỗi thì dừng ngay
-với exit code của bước đó.
+Không cần Ollama, không cần internet, không đụng KB thật. Máy không có Node:
+`CHECK_SKIP_FRONTEND=1 ./scripts/check.sh` — script in `SKIPPED` và kết luận `ĐẠT MỘT PHẦN`,
+không bao giờ báo "tất cả đạt" khi còn phần bị bỏ qua. Các script đánh số trong `tests/`
+(07, 20, 49, 50…) là công cụ đo thủ công, cần model/KB thật nên không nằm trong `check.sh`.
 
-Riêng lẻ:
+## Đánh giá retrieval đã làm
 
-```bash
-.venv/bin/python -m compileall -q app scripts tests
-.venv/bin/python -m unittest discover -s tests/unit -v
-.venv/bin/python scripts/validate_data.py
-.venv/bin/python tests/54_test_red_flags.py
-node --test tests/frontend/*.test.mjs
-cd frontend && npm run lint && npx tsc --noEmit
-```
+| Giai đoạn | Nội dung | Tài liệu |
+|---|---|---|
+| E1 | Audit kho tri thức: phủ chủ đề, nguồn còn thiếu | `reports/evaluation/e1_audit_20261206_094319.json` |
+| E2 | Benchmark 150 câu, so sánh dense / hybrid theo tầng | [`BAO_CAO_E1_E2_20261206.md`](reports/evaluation/BAO_CAO_E1_E2_20261206.md) |
+| E2.1 | Chia đều quota top-5 giữa các phương pháp, tách ảnh hưởng thứ tự encyc-first | [`retrieval_e2_1_equal_quota.md`](reports/retrieval_e2_1_equal_quota.md) |
+| E2.2 | Benchmark 168 câu, pool 1.560 cặp, nhãn **AI silver** (2 lượt + phân xử), metric cơ bản | [`e2_2_basic_silver_report.md`](reports/evaluation/e2_2/e2_2_basic_silver_report.md) |
 
-Không cần Ollama, không cần internet, không đụng KB thật cho các bước trên.
-Các script trong `tests/` đánh số (07, 20, 49, 50…) là công cụ đo thủ công, cần
-model/KB thật nên không nằm trong `check.sh`.
+Kết quả E2.2 (relevant = relevance ≥ 1, chỉ 40/168 query đủ nhãn):
+
+| Phương pháp | Hit@1 | Hit@3 | Hit@5 | Precision@5 | MRR |
+|---|---:|---:|---:|---:|---:|
+| Dense | 0,600 | 0,825 | 0,850 | 0,544 | 0,705 |
+| Query Expansion | 0,600 | 0,950 | 1,000 | 0,710 | 0,746 |
+| Hybrid | 0,575 | 0,975 | 1,000 | 0,735 | 0,744 |
+
+Đọc con số này cho đúng: nhãn do **AI tạo** (chưa có chuyên gia xác nhận), 326/1.560 cặp còn
+`insufficient_context`, mẫu nhỏ nên **không** kết luận phương pháp nào tốt hơn về mặt y khoa.
+Cách chấm, cách chạy lại và giới hạn: [`reports/evaluation/e2_2/README.md`](reports/evaluation/e2_2/README.md).
 
 ## Giới hạn y tế và an toàn
 
-- Không chẩn đoán, không kê đơn, không đưa liều cụ thể; câu hỏi về liều nhận câu
-  trả lời cố định kèm lời khuyên hỏi dược sĩ/bác sĩ.
-- Câu hỏi liên quan cấp cứu (đau ngực, khó thở, đột quỵ, co giật, tự hại…) được
-  chèn cảnh báo **trước** câu trả lời: gọi **115**; bạo lực gia đình **113**;
-  bảo vệ trẻ em **111**.
-- Câu trả lời chỉ dựa trên tài liệu trong KB; thiếu tài liệu thì từ chối trả lời
-  thay vì suy đoán.
-- Dữ liệu KB có nguồn và giấy phép riêng trong `data/sources/` — xem
-  `data/DATA_CONTRACT.md` trước khi dùng lại.
+- **Không phải công cụ y tế**: không chẩn đoán, không kê đơn, không đưa liều cá nhân hoá.
+- Trả lời **chỉ từ tài liệu truy xuất được**; thiếu tài liệu thì từ chối thay vì suy đoán.
+- Cảnh báo cấp cứu chèn trước câu trả lời: gọi **115**; bạo lực gia đình **113**; trẻ em **111**.
+- Đánh giá hiện tại đo **retrieval**, chưa đo chất lượng câu trả lời cuối; nhãn là AI silver.
+- Model local chạy CPU chậm hơn (vài giây/câu); `qwen3.5:4b` cần ~8 GB RAM.
+- Nội dung KB lấy từ nguồn công khai (`data/sources/`); **xem điều kiện của từng nguồn** trong
+  [`data/DATA_CONTRACT.md`](data/DATA_CONTRACT.md) trước khi dùng lại hoặc phát hành lại.
 - Không nhập thông tin định danh cá nhân của người bệnh vào chat.
+
+## Lỗi thường gặp
+
+| Hiện tượng | Nguyên nhân | Cách sửa |
+|---|---|---|
+| Giao diện báo "Không kết nối được dịch vụ trợ lý" | backend chưa lên/không healthy | `docker compose ps`, `docker compose logs --tail 50 backend` |
+| `/ready` 503, log ghi *"Ollama chưa chạy trên Windows"* | Ollama tắt hoặc chỉ nghe `127.0.0.1` | `setx OLLAMA_HOST "0.0.0.0:11434"` rồi mở lại Ollama |
+| Log ghi *"Chưa có model qwen3.5:4b"* | chưa pull model | `ollama pull qwen3.5:4b` |
+| Log ghi *"Không thấy model NER tại /app/models/ner_model"* | chưa giải nén part1 | làm mục 2, bước 3 |
+| Log ghi *"Không thấy ChromaDB tại /app/app/db/chroma_db"* | chưa giải nén part2 | làm mục 2, bước 3 |
+| `port is already allocated` | cổng 3000/8000 đang bận | đổi `ports` trong `docker-compose.yml` |
+| Trả lời rất chậm | chạy CPU | bình thường; hoặc `OLLAMA_MODEL=qwen3.5:2b` |
+
+Chi tiết đầy đủ: [`HUONG_DAN_DOCKER_WINDOWS.md`](HUONG_DAN_DOCKER_WINDOWS.md).
+
+## Tài liệu chi tiết
+
+| Tài liệu | Nội dung |
+|---|---|
+| [`HUONG_DAN_DOCKER_WINDOWS.md`](HUONG_DAN_DOCKER_WINDOWS.md) | Cài Docker/Ollama trên Windows, xử lý lỗi |
+| [`docs/trien_khai_may_moi.md`](docs/trien_khai_may_moi.md) | Triển khai máy mới, biến môi trường, nạp KB |
+| [`docs/windows.md`](docs/windows.md) | Ghi chú chạy trực tiếp trên Windows (không Docker) |
+| [`data/DATA_CONTRACT.md`](data/DATA_CONTRACT.md) | Hợp đồng dữ liệu, nguồn, quy trình thêm dữ liệu |
+| [`frontend/README.md`](frontend/README.md) | Kiến trúc giao diện Next.js |
+| [`reports/evaluation/BAO_CAO_E1_E2_20261206.md`](reports/evaluation/BAO_CAO_E1_E2_20261206.md) | Báo cáo audit kho + benchmark E2 |
+| [`reports/retrieval_e2_1_equal_quota.md`](reports/retrieval_e2_1_equal_quota.md) | Phân tích E2.1 (quota đều, ảnh hưởng thứ tự encyc-first) |
+| [`reports/evaluation/e2_2/README.md`](reports/evaluation/e2_2/README.md) | Quy trình E2.2 + cách chạy lại đánh giá |
+| [`reports/cleanup_review_20261206.md`](reports/cleanup_review_20261206.md) | Rà soát dọn dẹp repo (mức an toàn khi xoá) |
 
 ## Cấu trúc thư mục
 
 ```
-app/api/server.py        FastAPI bridge (health/ready/chat/models)
-app/services/pipeline.py Luồng trả lời: lọc chủ đề → NER → truy xuất → sinh
-app/services/topic_filter.py, hybrid.py, red_flags.py, ors.py, ner.py
-app/services/ingest_kb.py, ingest_vimedaqa.py, kb_store.py  (nạp KB an toàn)
-app/services/grounding.py  công cụ đo offline (chưa nối vào pipeline)
-scripts/                 công cụ dữ liệu + check.sh
-tests/unit/              unit test (không cần model)
-tests/frontend/          test frontend bằng node --test
-frontend/                giao diện Next.js
-data/DATA_CONTRACT.md    hợp đồng dữ liệu + quy trình thêm dữ liệu
+app/api/server.py         FastAPI: /chat (SSE), /health, /ready, /models
+app/services/pipeline.py  Luồng trả lời: chuẩn hoá → lọc chủ đề → NER → truy xuất → sinh
+app/services/             kb_store, hybrid, topic_filter, red_flags, ors, llm, ner, grounding…
+frontend/                 Giao diện Next.js (route handler proxy sang backend)
+scripts/check.sh          7 bước kiểm tra (compile, unit, validate, red-flag, frontend)
+tests/unit/               284 unit test (không cần model)
+tests/frontend/           15 test frontend (node --test)
+reports/                  Báo cáo E1/E2/E2.1/E2.2 + công cụ đánh giá
+Dockerfile.backend        Ảnh backend FastAPI
+frontend/Dockerfile       Ảnh giao diện Next.js
+docker-compose.yml        backend (:8000) + frontend (:3000)
 ```
+
+## Bản quyền và tác giả
+
+- Tác giả: **Lê Quang Hiếu** ([@LeQuangHieu281206](https://github.com/LeQuangHieu281206)),
+  đồ án cá nhân — Khoa Công nghệ thông tin.
+- Repository **chưa có file `LICENSE`**: chưa cấp giấy phép sử dụng lại. Muốn dùng code
+  hoặc dữ liệu cho mục đích khác, liên hệ tác giả trước.
+- Nội dung knowledge base lấy từ các nguồn công khai và giữ nguyên điều kiện của nguồn gốc —
+  xem [`data/DATA_CONTRACT.md`](data/DATA_CONTRACT.md).
+- Model NER fine-tune từ bộ dữ liệu **ViMQ**; xem điều kiện của bộ dữ liệu gốc trước khi
+  phát hành lại trọng số.
+
+## Ghi chú dữ liệu
+
+Repo chỉ chứa code, test và báo cáo. Model NER, ChromaDB và data runtime được phát hành
+riêng trong GitHub Release (tag `v0.1.0-demo`); không commit các thư mục này vào Git.
