@@ -24,6 +24,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
 from app.services.data_quality import find_duplicates, norm  # noqa: E402
+from app.services.red_flag_schema import validate_file as validate_red_flag_schema  # noqa: E402
 from app.services.topic_taxonomy import (  # noqa: E402
     MIN_ROWS_PER_TOPIC,
     tag_topic,
@@ -239,7 +240,6 @@ def check_noisy(rows) -> list:
 
 # Liều thuốc trong lời khuyên sơ cứu là nguy hiểm: người dùng có thể làm theo
 DOSE_IN_ADVICE = re.compile(r"\d+\s*(mg|mcg|µg|μg|ml|gói|ống|viên)\b", re.IGNORECASE)
-RED_FLAG_FIELDS = ("id", "nhom", "uu_tien", "mau", "loi_khuyen")
 RED_FLAG_OPTIONAL = ("khong_khop", "khong_khop_tru", "kem_theo", "khong_duoc_lam", "nguon")
 # trường truy vết nguồn: bắt buộc có để biết mỗi nhóm dựa vào văn bản/hướng dẫn nào
 RED_FLAG_TRACE = ("nguon", "nguon_loai", "phien_ban", "ngay_kiem_duyet")
@@ -248,26 +248,18 @@ RED_FLAG_MIN_GROUPS = 12
 RED_FLAG_MIN_SAMPLES = 3
 
 
-def check_red_flags(rows) -> list:
-    """Nhóm dấu hiệu cấp cứu: đủ trường, đủ mẫu, lời khuyên an toàn."""
-    out = [check_fields(rows, RED_FLAG_FIELDS)]
-    ids = [r.get("id") for r in rows]
-    dup = {i for i in ids if ids.count(i) > 1}
-    out.append(Result("id mỗi nhóm là duy nhất", "hard", not dup,
-                      ", ".join(sorted(dup)) if dup else "đủ"))
+def check_red_flags(rows, path=None) -> list:
+    """Nhóm dấu hiệu cấp cứu: schema, mẫu, lời khuyên và nguồn."""
+    schema_errors = validate_red_flag_schema(path) if path else []
+    out = [Result(
+        "schema red flag (id/nhom/uu_tien/mau/loi_khuyen/nguon/ngay)",
+        "hard", not schema_errors,
+        "; ".join(str(e) for e in schema_errors[:5]) if schema_errors else "đủ",
+    )]
     pri = [r.get("uu_tien") for r in rows]
     dup_pri = {p for p in pri if pri.count(p) > 1}
     out.append(Result("uu_tien là số duy nhất", "hard", not dup_pri,
                       ", ".join(map(str, sorted(dup_pri))) if dup_pri else "đủ"))
-    bad_opt = [r.get("id") for r in rows for k in ("khong_khop", "khong_khop_tru", "kem_theo", "khong_duoc_lam")
-               if k in r and (not isinstance(r[k], list) or not all(isinstance(x, str) and x.strip()
-                                                                   for x in r[k]))]
-    out.append(Result("khong_khop/kem_theo/khong_duoc_lam là danh sách chuỗi", "hard",
-                      not bad_opt, ", ".join(map(str, bad_opt)) if bad_opt else "sạch"))
-    bad_src = [r.get("id") for r in rows
-               if not isinstance(r.get("nguon"), str) or not r.get("nguon", "").strip()]
-    out.append(Result("mỗi nhóm ghi nguồn chuyên môn", "hard", not bad_src,
-                      ", ".join(map(str, bad_src)) if bad_src else "đủ"))
     bad_kind = [r.get("id") for r in rows if r.get("nguon_loai") not in NGUON_LOAI]
     out.append(Result("nguon_loai thuộc BYT / bệnh viện / quốc tế", "hard", not bad_kind,
                       ", ".join(map(str, bad_kind)) if bad_kind else "đủ"))
@@ -276,15 +268,15 @@ def check_red_flags(rows) -> list:
                       ", ".join(map(str, few)) if few else "đủ"))
     out.append(Result(f"≥ {RED_FLAG_MIN_GROUPS} nhóm cấp cứu", "hard",
                       len(rows) >= RED_FLAG_MIN_GROUPS, f"có {len(rows)}"))
-    bad_advice = [r.get("id") for r in rows if not (r.get("loi_khuyen") or [])]
-    out.append(Result("mỗi nhóm có lời khuyên sơ cứu", "hard", not bad_advice,
-                      ", ".join(map(str, bad_advice)) if bad_advice else "đủ"))
     dose = [r.get("id") for r in rows
             if any(DOSE_IN_ADVICE.search(l) for l in (r.get("loi_khuyen") or []))]
     out.append(Result("lời khuyên không chứa liều thuốc", "hard", not dose,
                       ", ".join(map(str, dose)) if dose else "sạch"))
     # Mẫu câu phải so khớp được câu đã chuẩn hoá: không dùng ký tự regex đặc biệt
-    meta = [m for r in rows for m in (r.get("mau") or []) + (r.get("khong_khop") or []) + (r.get("khong_khop_tru") or []) + (r.get("kem_theo") or [])
+    meta = [m for r in rows
+            for m in (r.get("mau") or []) + (r.get("khong_khop") or [])
+            + (r.get("khong_khop_tru") or []) + (r.get("kem_theo") or [])
+            + (r.get("mau_khan_cap") or [])
             if re.search(r"[()\[\]{}*+?^$\\|]", m.replace("...", ""))]
     out.append(Result("mẫu câu là chuỗi thường (chỉ cho phép ...)", "hard", not meta,
                       ", ".join(meta[:3]) if meta else "sạch"))
@@ -317,7 +309,7 @@ def validate(path: Path, spec: dict) -> Report:
     elif kind == "noisy":
         results += check_noisy(rows)
     elif kind == "redflag":
-        results += check_red_flags(rows)
+        results += check_red_flags(rows, path)
 
     return Report(path, len(rows), results)
 

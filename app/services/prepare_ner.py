@@ -1,10 +1,17 @@
+"""Sinh dữ liệu NER từ ViMQ (`data/raw/ViMQ/data/*.json`) — script chuẩn bị dữ liệu.
+
+Chạy trực tiếp:
+
+    .venv/bin/python app/services/prepare_ner.py
+
+Trước đây phần thân nằm ở cấp module nên chỉ cần `import` là ghi đè
+`data/processed/ner_*.jsonl`; giờ nó chỉ chạy khi gọi trực tiếp.
+"""
 import json
 from pathlib import Path
-from collections import Counter
 
 SRC = Path("data/raw/ViMQ/data")
 OUT = Path("data/processed")
-OUT.mkdir(parents=True, exist_ok=True)
 
 
 def convert(item):
@@ -43,34 +50,41 @@ def decode(tokens, labels):
     return spans
 
 
-label_set = set()
-for split in ["train", "dev", "test"]:
-    data = json.loads((SRC / f"{split}.json").read_text(encoding="utf-8"))
-    n_conf, n_orig, n_dec, max_len = 0, 0, 0, 0
-    rows = []
-    for item in data:
-        tokens, labels, c = convert(item)
-        n_conf += c
-        n_orig += len(item["seq_label"])
-        n_dec += len(decode(tokens, labels))
-        max_len = max(max_len, len(tokens))
-        label_set.update(labels)
-        rows.append({"tokens": tokens, "labels": labels})
-    with open(OUT / f"ner_{split}.jsonl", "w", encoding="utf-8") as f:
-        for r in rows:
-            f.write(json.dumps(r, ensure_ascii=False) + "\n")
-    print(f"{split}: {len(rows)} câu | thực thể gốc {n_orig}, "
-          f"giải mã lại {n_dec}, bỏ vì chồng lấn/lỗi {n_conf} | "
-          f"số âm tiết dài nhất {max_len}")
+def main() -> int:
+    OUT.mkdir(parents=True, exist_ok=True)
+    label_set = set()
+    for split in ["train", "dev", "test"]:
+        data = json.loads((SRC / f"{split}.json").read_text(encoding="utf-8"))
+        n_conf, n_orig, n_dec, max_len = 0, 0, 0, 0
+        rows = []
+        for item in data:
+            tokens, labels, c = convert(item)
+            n_conf += c
+            n_orig += len(item["seq_label"])
+            n_dec += len(decode(tokens, labels))
+            max_len = max(max_len, len(tokens))
+            label_set.update(labels)
+            rows.append({"tokens": tokens, "labels": labels})
+        with open(OUT / f"ner_{split}.jsonl", "w", encoding="utf-8") as f:
+            for r in rows:
+                f.write(json.dumps(r, ensure_ascii=False) + "\n")
+        print(f"{split}: {len(rows)} câu | thực thể gốc {n_orig}, "
+              f"giải mã lại {n_dec}, bỏ vì chồng lấn/lỗi {n_conf} | "
+              f"số âm tiết dài nhất {max_len}")
 
-order = ["O"] + sorted(l for l in label_set if l != "O")
-(OUT / "ner_labels.json").write_text(
-    json.dumps(order, ensure_ascii=False, indent=2), encoding="utf-8")
-print("\nNhãn:", order)
+    order = ["O"] + sorted(l for l in label_set if l != "O")
+    (OUT / "ner_labels.json").write_text(
+        json.dumps(order, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("\nNhãn:", order)
 
-# In 3 ví dụ để kiểm tra bằng mắt
-rows = [json.loads(l) for l in open(OUT / "ner_train.jsonl", encoding="utf-8")][:3]
-for r in rows:
-    print("\n", " ".join(r["tokens"]))
-    for s, e, lab in decode(r["tokens"], r["labels"]):
-        print(f"  {lab:20s} '{' '.join(r['tokens'][s:e])}'")
+    # In 3 ví dụ để kiểm tra bằng mắt
+    rows = [json.loads(l) for l in open(OUT / "ner_train.jsonl", encoding="utf-8")][:3]
+    for r in rows:
+        print("\n", " ".join(r["tokens"]))
+        for s, e, lab in decode(r["tokens"], r["labels"]):
+            print(f"  {lab:20s} '{' '.join(r['tokens'][s:e])}'")
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

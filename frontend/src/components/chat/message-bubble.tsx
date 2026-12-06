@@ -8,6 +8,7 @@ import { BotAvatar } from "bot-avatars";
 import { SourceList } from "./source-list";
 import type { ChatMessage } from "@/lib/types";
 import { cn } from "@/lib/cn";
+import { linkLabel } from "@/lib/hide-links";
 
 /** Dòng "đang suy nghĩ" nhấp nháy ẩn hiện, hiện trong lúc chờ câu trả lời */
 function PendingLine() {
@@ -87,11 +88,12 @@ export function MessageBubble({
             <Markdown
               remarkPlugins={[remarkGfm]}
               components={{
-                a: ({ href, children }) => (
-                  <a href={href} target="_blank" rel="noopener noreferrer">
-                    {children}
-                  </a>
-                ),
+                a: ({ children }) => {
+                  // Không render hyperlink và không hiện URL thô: giữ nhãn văn bản
+                  // nếu có, còn autolink của URL trần thì bỏ hẳn.
+                  const label = linkLabel(children);
+                  return label ? <span>{label}</span> : null;
+                },
                 ...(streaming
                   ? {
                       p: ({ children }) => <p>{fadeWords(children)}</p>,
@@ -104,6 +106,13 @@ export function MessageBubble({
             </Markdown>
             {streaming && <span className="stream-caret" aria-hidden="true" />}
           </div>
+        )}
+
+        {message.interrupted && (
+          <p className="mt-1 text-[13px] text-muted">
+            Câu trả lời bị gián đoạn khi tải lại trang. Hỏi lại để nhận câu trả
+            lời đầy đủ.
+          </p>
         )}
 
         {message.sources && message.sources.length > 0 && (

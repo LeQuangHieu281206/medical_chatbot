@@ -1,18 +1,15 @@
 "use client";
 
-import { BookOpen, ChevronDown, ExternalLink } from "lucide-react";
+import { BookOpen, ChevronDown } from "lucide-react";
 import type { Source } from "@/lib/types";
 
-function safeHref(link?: string) {
-  if (!link) return null;
-  try {
-    const url = new URL(link);
-    return url.protocol === "http:" || url.protocol === "https:" ? url.href : null;
-  } catch {
-    return null;
-  }
-}
-
+/**
+ * Danh sách nguồn tham khảo — chỉ hiển thị TÊN tài liệu/nguồn, không có liên kết.
+ *
+ * URL nguồn vẫn nằm trong `source.link` (state, localStorage, response API) để
+ * kiểm chứng và đánh giá; yêu cầu sản phẩm là người dùng không thấy và không bấm
+ * được đường dẫn nào.
+ */
 export function SourceList({ sources }: { sources: Source[] }) {
   if (sources.length === 0) return null;
 
@@ -31,7 +28,6 @@ export function SourceList({ sources }: { sources: Source[] }) {
       </summary>
       <ol className="space-y-0 border-t border-hairline-soft px-3.5 py-2.5">
         {sources.map((source, index) => {
-          const href = safeHref(source.link);
           const label = source.question || source.source || "Tài liệu y khoa";
           return (
             <li
@@ -44,22 +40,7 @@ export function SourceList({ sources }: { sources: Source[] }) {
               >
                 {index + 1}
               </span>
-              {href ? (
-                <a
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="group/link flex items-start gap-1.5 text-[13px] leading-snug text-body transition-colors duration-150 hover:text-primary-deep"
-                >
-                  <span>{label}</span>
-                  <ExternalLink
-                    className="mt-0.5 size-3.5 shrink-0 text-muted group-hover/link:text-primary-deep"
-                    aria-hidden="true"
-                  />
-                </a>
-              ) : (
-                <span className="text-[13px] leading-snug text-body">{label}</span>
-              )}
+              <span className="text-[13px] leading-snug text-body">{label}</span>
             </li>
           );
         })}

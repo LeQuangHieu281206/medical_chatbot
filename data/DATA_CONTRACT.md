@@ -106,8 +106,11 @@ Danh mục ở `data/sources/duocthu/index.jsonl`, HTML gốc cache ở
 ### 3.1 Trạng thái vector DB
 
 `medical_kb` = `kb_merged.jsonl` (19.166 document), khớp đúng từng dòng với file.
-Thuốc được thêm vào bằng `ingest_kb.py --append` (upsert theo id `kb_drugs_full-<i>`),
-không xoá collection, nên lần nạp chỉ mất ~2 phút thay vì ~80 phút embed lại toàn bộ.
+Thuốc được thêm vào bằng `ingest_kb.py --append` (upsert theo id `kb_drugs_full-<i>`).
+Từ nhóm B, `--append` cũng đi qua staging: sao chép collection đang chạy sang
+`<base>__build_<thời điểm>` (không nhúng lại, nên vẫn nhanh), thêm dữ liệu mới vào
+bản sao, validate rồi mới activate; collection cũ giữ nguyên để rollback. Chi phí
+là chỗ trống đĩa tạm thời bằng kích thước collection đang chạy.
 
 | Collection | Document | Dùng bởi |
 |---|---|---|
@@ -138,6 +141,13 @@ ngoài chủ đề không đổi (1/10 lọt ngưỡng PASS cả trước và sa
 cp -r app/db/chroma_db app/db/chroma_db.bak
 .venv/bin/python app/services/ingest_kb.py --kb data/processed/kb_merged.jsonl
 ```
+
+`ingest_kb.py` chạy theo Build → Validate → Activate: tạo collection staging
+`<base>__build_<thời điểm>`, kiểm tra (số bản ghi, id, metadata, số chiều vector,
+truy vấn thật) rồi mới ghi con trỏ `app/db/active_kb.json`; collection đang chạy
+**không** bị xoá. Quay lại bản trước bằng `--rollback`, xem trạng thái bằng
+`--status`. Sau khi activate cần khởi động lại server. Collection cũ chỉ nên xoá
+thủ công khi đã chạy ổn định.
 
 ### 3.2 Mảng vaccine và dinh dưỡng (nguồn Vinmec)
 
@@ -203,10 +213,18 @@ Hai hướng đã thử và **không tăng** recall (ghi lại để khỏi làm
 - TF-IDF (1–2 gram) fuse với dense theo RRF: 11,6% → 11,4% (giảm nhẹ).
 
 Vì truy hồi đã ổn, 26% câu trả lời có thông tin bịa là lỗi ở bước **viết câu trả lời**.
-`app/services/grounding.py` đo tỉ lệ token của từng câu có trong ngữ cảnh: nhóm bịa
-0,41 so với nhóm không bịa 0,62 — phân biệt được nhưng chưa đủ chắc để tự động cắt
-câu (43% câu đúng cũng bị chấm dưới 0,6). Muốn dùng làm cổng chặn phải hiệu chỉnh
-lại sau khi chấm lại 50 câu trên pipeline hiện tại.
+**Grounding đang chạy thật là ràng buộc trong prompt**: `GROUNDING_STRICT=1`
+(mặc định) chèn `_GROUNDING_RULE` vào `SYSTEM_PROMPT`, buộc model chỉ dùng TÀI
+LIỆU THAM KHẢO; hiệu quả được đo bằng `tests/50_test_grounding_prompt.py` (so
+prompt có/không có luật). Không có bước kiểm tra hậu kiểm nào trong luồng trả lời.
+
+`app/services/grounding.py` là **công cụ đo offline, chưa nối vào pipeline**. Nó
+đo tỉ lệ token của từng câu có trong ngữ cảnh: nhóm bịa 0,41 so với nhóm không
+bịa 0,62 — phân biệt được nhưng chưa đủ chắc để tự động cắt câu (43% câu đúng
+cũng bị chấm dưới 0,6). Hai con số đó đo trước khi bộ lọc từ dừng trong
+`grounding.py` được sửa (bản cũ lưu từ có dấu nên không bao giờ khớp); muốn dùng
+làm cổng chặn thì phải chấm lại 50 câu trên pipeline hiện tại rồi chọn ngưỡng.
+Hành vi hiện tại được chốt bằng `tests/unit/test_grounding_prune.py`.
 
 ## 4. Quy trình thêm một mảng dữ liệu
 
@@ -219,8 +237,10 @@ lại sau khi chấm lại 50 câu trên pipeline hiện tại.
    chủ đề và trùng lặp với lần trước.
 5. **Gộp trùng** — `scripts/dedupe_kb.py <file> --apply`. Sửa `kb.jsonl` thì bắt
    buộc chạy lại `scripts/rechunk_qa.py`, không thì R13b báo lệch hàng loạt.
-6. **Ingest vào collection mới** — `app/services/ingest_kb_v2.py` (hoặc `_v3`), không
-   xoá collection đang chạy, để còn so sánh.
+6. **Ingest vào collection mới** — `app/services/ingest_kb.py` tự tạo collection
+   staging và chỉ ghi con trỏ khi kiểm tra đạt, nên collection đang chạy vẫn còn
+   để so sánh. Dùng `--no-activate` nếu chỉ muốn build rồi tự đổi bằng
+   `KB_COLLECTION`.
 7. **Eval trước/sau** — `tests/17_eval_retrieval.py`, `tests/26_run_eval.py`. Chỉ đổi
    collection mặc định khi số liệu tốt hơn.
 

@@ -1,6 +1,32 @@
+"""BẢN SAO CŨ — KHÔNG DÙNG (legacy snapshot).
+
+Đây là bản `pipeline.py` chụp lại lúc thử nghiệm `NUM_CTX` (ngữ cảnh Ollama), giữ
+lại để tham khảo lịch sử. Nó **không phải** mã đang chạy và không thể import bằng
+câu lệnh bình thường: tên file có dấu chấm nên chỉ tồn tại dưới dạng script, và
+file không có khối `__main__`.
+
+Khác biệt so với `app/services/pipeline.py` hiện tại (bản cũ thiếu/dở hơn):
+- thiếu `DoseIntent` ba trạng thái, `is_vague()`, `_retrieve_hybrid()`;
+- `QUOTA_QA = 1`, `MAX_CONTEXT_CHARS` cứng 3000 (bản mới đọc từ env và có
+  `ANSWER_BULLETS`, `GROUNDING_STRICT`);
+- dấu hiệu cấp cứu là một `RED_FLAG_RE` duy nhất, nay thay bằng
+  `app/services/red_flags.py` (JSONL, phân tầng, có `mo_dau`/`huong_dan`);
+- không có provider/model chọn theo từng câu hỏi.
+
+Muốn chạy chatbot: `app/services/pipeline.py`. Muốn đo lại NUM_CTX: sửa env của
+pipeline hiện tại, đừng chép từ file này.
+"""
 import re
 import time
+import warnings
 from dataclasses import dataclass, field
+
+warnings.warn(
+    "pipeline.v_numctx.py là bản sao cũ, không dùng để chạy. "
+    "Dùng app/services/pipeline.py.",
+    DeprecationWarning,
+    stacklevel=1,
+)
 
 import chromadb
 import ollama

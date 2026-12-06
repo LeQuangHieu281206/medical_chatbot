@@ -47,6 +47,8 @@ export type ChatMessage = {
   stats?: Stats;
   error?: boolean;
   pending?: boolean;
+  /** Stream bị cắt (tải lại trang) - chỉ đặt khi khôi phục từ bộ nhớ trình duyệt. */
+  interrupted?: boolean;
 };
 
 export type Conversation = {

@@ -1,3 +1,13 @@
+"""SCRIPT VÁ MỘT LẦN (đã áp dụng) — không phải test, đừng chạy lại.
+
+Đã chèn `QueryNormalizer` vào `MedicalChatbot`: chuẩn hoá câu hỏi trước khi lọc
+chủ đề và truy xuất, ghi `timings["chuan_hoa"]`, và trả `normalized` trong sự kiện
+`meta`. Kiểm tra: `grep -c "self.normalizer" app/services/pipeline.py` > 0.
+
+Guard hiện tại: nếu `pipeline.py` đã có `self.normalizer` thì in "đã được vá" và
+không làm gì. Script tự sao lưu `.py.bak` trước khi ghi. Đề xuất chuyển về
+`scripts/oneoff/` khi được duyệt.
+"""
 import py_compile
 import shutil
 import sys

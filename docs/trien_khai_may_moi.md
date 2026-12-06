@@ -24,9 +24,8 @@ cp .env.example .env          # điền GEMINI_API_KEY nếu muốn dùng Gemini
 .venv/bin/python app/services/ingest_kb.py \
     --kb data/processed/kb_merged_v3.jsonl --collection medical_kb_v3
 
-# 2) Nạp kho bách khoa (bài viết y khoa)
-.venv/bin/python app/services/ingest_kb.py \
-    --kb data/processed/kb_vimedaqa.jsonl --collection medical_kb_vimedaqa
+# 2) Nạp kho bách khoa (bài viết y khoa) — kho riêng, không phụ thuộc KB_COLLECTION
+.venv/bin/python app/services/ingest_vimedaqa.py
 
 # 3) Chạy
 .venv/bin/python -m uvicorn app.api.server:app --port 8000
@@ -35,6 +34,13 @@ cd frontend && npm install && npm run dev
 
 Bước 1 cần `data/processed/kb_merged_v3.jsonl` (sinh từ `scripts/build_kb_merged.py`
 trên dữ liệu nguồn trong `data/raw/`). Bước 2 tự tải ViMedAQA từ HuggingFace
+
+> **Script nạp cũ đã ngừng dùng.** `app/services/ingest.py` và
+> `app/services/ingest_kb_v2.py` xoá collection đích trước khi nhúng lại (không
+> staging, không rollback). Cả hai giờ từ chối chạy nếu thiếu `--force-legacy`,
+> và luôn từ chối khi collection đích đang là collection runtime. Đừng dùng
+> chúng cho KB thật; quy trình đúng là `ingest_kb.py` / `ingest_vimedaqa.py`
+> như trên.
 
 ## Nếu đổi model nhúng (embedding)
 
@@ -45,10 +51,12 @@ sẽ trả lời sai mà không báo lỗi:
 export EMBED_MODEL="dangvantuan/vietnamese-embedding"
 
 # (1) nạp lại TOÀN BỘ KB — không trộn được vector của hai model
-.venv/bin/python app/services/ingest_kb.py --kb ... --collection medical_kb_v3_new
+#     (tự tạo collection staging rồi activate; --no-activate nếu chỉ muốn build)
+.venv/bin/python app/services/ingest_kb.py --kb ...
 
-# (2) trỏ sang collection mới
-export KB_COLLECTION=medical_kb_v3_new
+# (2) khởi động lại server để nhận collection vừa activate
+#     (ingest_kb.py --status để xem, --rollback để quay lại bản trước;
+#      KB_COLLECTION=<tên> vẫn dùng được khi muốn ép một collection cụ thể)
 
 # (3) hiệu chuẩn lại ngưỡng lọc chủ đề cho model mới
 python tests/48_calibrate_distance.py
@@ -81,7 +89,22 @@ truy xuất là rác — không có exception nào để lần ra.
 | `TOPIC_PASS_MAX` / `TOPIC_REJECT_MIN` | `0.12` / `0.14` | ngưỡng lọc chủ đề |
 | `HYBRID_RETRIEVAL` | `1` | dense + BM25-RRF |
 | `QUERY_EXPAND` | `0` | mở rộng truy vấn bằng tên bệnh (đo chưa đủ tốt) |
+| `WARMUP_RETRY_SECONDS` | `30` | chờ tối thiểu trước khi thử nạp model lại sau lỗi (giãn dần, trần 300s) |
 | `GEMINI_API_KEY` | — | bật provider Gemini |
+
+## Kiểm tra API đang chạy
+
+```bash
+curl -s localhost:8000/health   # liveness: tiến trình còn sống, không nạp model
+curl -s localhost:8000/ready    # readiness: 200 khi sẵn sàng, 503 kèm lý do khi chưa
+```
+
+`/ready` trả `state` (`not_initialized` / `initializing` / `ready` / `failed` /
+`retry_wait`), `collection` + `collection_source` (`ENV` / `POINTER` / `DEFAULT`),
+`retry_after` và lỗi đã che đường dẫn/khoá. `/chat` trả **503** ngay khi chatbot
+chưa sẵn sàng, không mở stream rỗng. Sau khi khởi tạo lỗi, model chỉ được thử lại
+sau cooldown (30s, 60s, 120s… tối đa 300s), nên Ollama tắt không làm mỗi request
+thành một lần nạp model.
 
 ## Kiểm tra sau khi nạp KB
 

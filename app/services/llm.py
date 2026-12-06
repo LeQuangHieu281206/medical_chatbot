@@ -33,6 +33,13 @@ import time
 from pathlib import Path
 from typing import Iterator
 
+# Địa chỉ Ollama: chấp nhận OLLAMA_BASE_URL (Docker/Windows host) hoặc
+# OLLAMA_HOST (tên chuẩn của ollama-python). Phải đặt TRƯỚC `import ollama` vì
+# client mặc định đọc biến môi trường ngay lúc import.
+_OLLAMA_BASE = (os.getenv("OLLAMA_BASE_URL") or "").strip()
+if _OLLAMA_BASE and not (os.getenv("OLLAMA_HOST") or "").strip():
+    os.environ["OLLAMA_HOST"] = _OLLAMA_BASE
+
 import ollama
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -145,36 +152,63 @@ def chain_for(provider: str | None) -> list:
 
 # ---------------------------------------------------------------- Ollama
 
+def ollama_endpoint() -> str:
+    """Địa chỉ Ollama đang dùng (để báo lỗi cho người dùng cuối)."""
+    return _env("OLLAMA_BASE_URL", _env("OLLAMA_HOST", "http://127.0.0.1:11434"))
+
+
+def ollama_hint(exc: Exception) -> str:
+    """Đổi lỗi thô của thư viện thành hướng dẫn dễ hiểu (Windows + Docker)."""
+    msg = str(exc).lower()
+    endpoint = ollama_endpoint()
+    if ("connection" in msg or "refused" in msg or "failed to connect" in msg
+            or "timed out" in msg or "timeout" in msg):
+        return (f"Ollama chưa chạy trên Windows (đang gọi {endpoint}).\n"
+                "Cách sửa:\n"
+                "1. Mở PowerShell và chạy: ollama serve\n"
+                "2. Kiểm tra model: ollama list")
+    if "not found" in msg or "no such model" in msg or "pull" in msg:
+        return (f"Chưa có model {OLLAMA_MODEL} trên Ollama.\n"
+                f"Cách sửa: ollama pull {OLLAMA_MODEL}")
+    return f"Lỗi khi gọi Ollama tại {endpoint}: {exc}"
+
+
 def _ollama_chat(messages, temperature, max_tokens, num_ctx, model=None) -> str:
-    resp = ollama.chat(
-        model=model or OLLAMA_MODEL,
-        messages=messages,
-        think=False,
-        keep_alive=KEEP_ALIVE,
-        options={
-            "temperature": temperature,
-            "num_ctx": num_ctx,
-            "num_predict": max_tokens,
-        },
-    )
+    try:
+        resp = ollama.chat(
+            model=model or OLLAMA_MODEL,
+            messages=messages,
+            think=False,
+            keep_alive=KEEP_ALIVE,
+            options={
+                "temperature": temperature,
+                "num_ctx": num_ctx,
+                "num_predict": max_tokens,
+            },
+        )
+    except Exception as exc:  # lỗi mạng/model -> hướng dẫn dễ hiểu
+        raise RuntimeError(ollama_hint(exc)) from exc
     return resp["message"]["content"]
 
 
 def _ollama_stream(messages, temperature, max_tokens, num_ctx, model=None):
     t0 = time.perf_counter()
     ttft = None
-    stream = ollama.chat(
-        model=model or OLLAMA_MODEL,
-        messages=messages,
-        think=False,
-        stream=True,
-        keep_alive=KEEP_ALIVE,
-        options={
-            "temperature": temperature,
-            "num_ctx": num_ctx,
-            "num_predict": max_tokens,
-        },
-    )
+    try:
+        stream = ollama.chat(
+            model=model or OLLAMA_MODEL,
+            messages=messages,
+            think=False,
+            stream=True,
+            keep_alive=KEEP_ALIVE,
+            options={
+                "temperature": temperature,
+                "num_ctx": num_ctx,
+                "num_predict": max_tokens,
+            },
+        )
+    except Exception as exc:
+        raise RuntimeError(ollama_hint(exc)) from exc
     stats = {}
     for chunk in stream:
         piece = chunk["message"]["content"]

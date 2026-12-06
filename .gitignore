@@ -52,3 +52,35 @@ app/db/embed_model.txt
 share_kb/
 AGENTS.md
 frontend/AGENTS.md
+
+# ===== Dọn dẹp 20261206 — thêm bởi bước rà soát, không xoá dòng cũ =====
+
+# Archive của các phần nâng cao E2.2 (giữ local, không đưa vào git)
+reports/evaluation/e2_2/archive_advanced/
+**/archive_advanced/
+
+# Backup nhãn và dữ liệu đánh giá
+reports/evaluation/**/backups/
+*.backup
+*.bak
+
+# File tạm và rác build
+pycache/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.tmp
+*.orig
+*.rej
+.DS_Store
+Thumbs.db
+
+# Pack và artifact tải về
+*.tar.gz
+*.zip
+
+# ===== Kiểm tra trạng thái cuối 20261206 =====
+# Build output Next.js (mọi vị trí, ngoài frontend/.next/ đã khai báo ở trên)
+.next/

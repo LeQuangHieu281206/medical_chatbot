@@ -11,6 +11,10 @@ Mỗi dòng dữ liệu:
     khong_khop_tru (tuỳ chọn): dấu hiệu loại trừ CHỈ có hiệu lực khi câu
         không chứa dấu hiệu nguy hiểm nào trong danh sách này
     kem_theo   (tuỳ chọn): câu phải khớp thêm một mẫu này mới tính
+    mo_dau     (tuỳ chọn): câu mở đầu thay cho EMERGENCY (nhóm phi y tế)
+    huong_dan  (tuỳ chọn): cụm sau tên nhóm, mặc định "hướng dẫn sơ cứu ban đầu"
+    mau_khan_cap (tuỳ chọn): mẫu cho thấy nguy cơ tức thời
+    mo_dau_khan_cap (tuỳ chọn): câu mở đầu khi khớp mau_khan_cap
 
 `khong_khop` để chặn báo nhầm ("ngừng thở khi ngủ" không phải ngừng tim,
 "ngộ độc thực phẩm" không phải ngộ độc cấp). `kem_theo` buộc đủ ngữ cảnh:
@@ -27,7 +31,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "data/sources/red_flags.jsonl"
 
-# Câu chung, luôn đứng đầu khối cảnh báo
+# Câu chung cho nhóm cấp cứu y tế; nhóm phi y tế có thể thay bằng `mo_dau`.
 EMERGENCY = (
     "Nếu đây là tình huống khẩn cấp đang xảy ra, hãy gọi 115 hoặc đưa người bệnh "
     "đến cơ sở y tế gần nhất ngay, không chờ câu trả lời của chatbot."
@@ -44,6 +48,12 @@ class Flag:
     veto: re.Pattern | None = None      # khớp thì huỷ
     must: re.Pattern | None = None      # phải khớp thêm
     veto_unless: re.Pattern | None = None   # huỷ, trừ khi khớp các mẫu này
+    # Nhóm phi y tế (bạo lực, tự hại) có thể thay câu mở đầu mặc định để không
+    # mặc định gọi 115. Để trống thì dùng EMERGENCY như cũ.
+    mo_dau: str = ""
+    huong_dan: str = "hướng dẫn sơ cứu ban đầu"
+    mo_dau_khan_cap: str = ""
+    khan_cap: re.Pattern | None = None   # khớp thì dùng câu mở đầu khẩn cấp
 
 
 @lru_cache(maxsize=1)
@@ -52,7 +62,9 @@ def load_flags() -> tuple[Flag, ...]:
     if not DATA.exists():
         return ()
     flags = []
-    for line in DATA.open(encoding="utf-8"):
+    with DATA.open(encoding="utf-8") as fh:
+        lines = fh.readlines()
+    for line in lines:
         if not line.strip():
             continue
         r = json.loads(line)
@@ -68,6 +80,7 @@ def load_flags() -> tuple[Flag, ...]:
         veto = [gap(p.strip()) for p in r.get("khong_khop", []) if p.strip()]
         veto_unless = [gap(p.strip()) for p in r.get("khong_khop_tru", []) if p.strip()]
         must = [gap(p.strip()) for p in r.get("kem_theo", []) if p.strip()]
+        khan_cap = [gap(p.strip()) for p in r.get("mau_khan_cap", []) if p.strip()]
         flags.append(Flag(
             id=r["id"],
             nhom=r["nhom"],
@@ -77,6 +90,10 @@ def load_flags() -> tuple[Flag, ...]:
             veto=re.compile("|".join(veto), re.IGNORECASE) if veto else None,
             veto_unless=re.compile("|".join(veto_unless), re.IGNORECASE) if veto_unless else None,
             must=re.compile("|".join(must), re.IGNORECASE) if must else None,
+            mo_dau=r.get("mo_dau", "").strip(),
+            huong_dan=r.get("huong_dan", "hướng dẫn sơ cứu ban đầu"),
+            mo_dau_khan_cap=r.get("mo_dau_khan_cap", "").strip(),
+            khan_cap=re.compile("|".join(khan_cap), re.IGNORECASE) if khan_cap else None,
         ))
     flags.sort(key=lambda f: f.uu_tien)
     return tuple(flags)
@@ -136,15 +153,20 @@ def prefix(text: str, generic: bool = True) -> str:
 
     Câu gọi cấp cứu chung đứng trước để hành động khẩn cấp luôn là dòng đầu
     tiên người dùng đọc (và để các test cũ kiểm `text.startswith(EMERGENCY)`
-    vẫn đúng).
+    vẫn đúng). Nhóm có `mo_dau` riêng (bạo lực, tự hại) dùng câu đó thay
+    EMERGENCY, tránh mặc định gọi 115.
     """
     flag = match(text)
     if flag is None:
         return ""
     lines = []
     if generic:
-        lines += [EMERGENCY, ""]
-    lines.append(f"⚠️ {flag.nhom.upper()} — hướng dẫn sơ cứu ban đầu:")
+        opening = flag.mo_dau or EMERGENCY
+        if (flag.mo_dau_khan_cap and flag.khan_cap is not None
+                and flag.khan_cap.search(text)):
+            opening = flag.mo_dau_khan_cap
+        lines += [opening, ""]
+    lines.append(f"⚠️ {flag.nhom.upper()} — {flag.huong_dan}:")
     lines += list(flag.loi_khuyen)
     # Nhóm nguy hiểm tức thì khác cũng khớp: chèn dòng đầu của nhóm đó để hành
     # động sống còn không bị bỏ sót vì thứ tự ưu tiên.

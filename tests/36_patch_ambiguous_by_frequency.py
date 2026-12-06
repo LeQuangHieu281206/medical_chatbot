@@ -1,3 +1,13 @@
+"""SCRIPT VÁ MỘT LẦN (đã bị thay thế) — không phải test, đừng chạy lại.
+
+Ý định: thêm điều kiện tần suất cho `_ambiguous()` để teencode không đè lên âm
+tiết thật phổ biến.
+
+Hiện trạng: đã gộp vào `QueryNormalizer._shadowed()` (so tần suất + loại khoá
+nằm trong `TEEN`), và mục `"nhìu": "nhiều"` đã có trong bảng `TEEN`. Guard
+`"3 * k"` không còn khớp nên chạy lại sẽ dừng ở bước kiểm tra điểm neo, không
+sửa gì. Đề xuất chuyển về `scripts/oneoff/` khi được duyệt.
+"""
 import py_compile
 import shutil
 import sys

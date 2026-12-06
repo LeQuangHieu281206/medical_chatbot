@@ -1,4 +1,12 @@
-"""Kiểm tra câu trả lời có bám vào ngữ cảnh truy hồi hay không.
+"""Công cụ ĐO offline: câu trả lời có bám vào ngữ cảnh truy hồi hay không.
+
+**Chưa được nối vào pipeline.** Grounding đang chạy ở mức prompt: khi
+`GROUNDING_STRICT=1`, `pipeline.SYSTEM_PROMPT` có thêm `_GROUNDING_RULE` buộc
+model chỉ dùng tài liệu (đo bằng `tests/50_test_grounding_prompt.py`). Module này
+chỉ chấm điểm và cắt câu trên dữ liệu đã sinh, dùng cho phân tích/hiệu chỉnh
+ngưỡng; muốn dùng làm cổng chặn thật phải chấm lại 50 câu trên pipeline hiện tại
+rồi chọn ngưỡng (xem `data/DATA_CONTRACT.md` §3). Đừng import nó trong luồng trả
+lời khi chưa có bước hiệu chỉnh đó.
 
 Vì sao cần: bộ chấm 50 câu cho thấy 68% trả lời đúng nhưng **26% có thông tin bịa**.
 Đo lại truy hồi bằng thước đo ngữ nghĩa (`scripts/eval_retrieval_semantic.py`) thì
@@ -18,9 +26,13 @@ import unicodedata
 MIN_SUPPORT = 0.70      # tỉ lệ token của câu được ngữ cảnh bao phủ
 MIN_KEEP = 0.50         # giữ được dưới nửa số câu thì coi như không có ngữ cảnh
 
+# Không dấu, vì `tokens()` đã bỏ dấu trước khi so — để nguyên dấu như bản cũ thì
+# bộ lọc từ dừng không bao giờ khớp. Đổi chỗ này làm điểm coverage nhích lên, nên
+# các con số 0,41/0,62 trong DATA_CONTRACT §3 (đo trước khi sửa) phải đo lại nếu
+# muốn dùng ngưỡng làm cổng chặn.
 _STOP = frozenset(
-    "là gì có không nên khi nào như thế nào và của cho với thì mà ở ra vào "
-    "tôi bạn em mình bị được các những một hai ba người bệnh này đó".split()
+    "la gi co khong nen khi nao nhu the nao va cua cho voi thi ma o ra vao "
+    "toi ban em minh bi duoc cac nhung mot hai ba nguoi benh nay do".split()
 )
 
 

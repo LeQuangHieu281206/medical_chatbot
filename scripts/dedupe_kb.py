@@ -30,7 +30,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 
-from app.services.data_quality import find_duplicates, norm, pick_keeper  # noqa: E402
+from app.services.data_quality import (  # noqa: E402
+    JACCARD_MIN, find_duplicates, norm, pick_keeper, shingles,
+)
 
 AUDIT = ROOT / "data/audit"
 BACKUP = AUDIT / "backup"
@@ -43,6 +45,54 @@ def load(path: Path) -> list:
     return [json.loads(line) for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
 
 
+def near_similarity(rows: list, a: int, b: int) -> float:
+    """Jaccard trên shingle của hai câu hỏi — đúng thước đo `find_duplicates` dùng.
+
+    Jaccard **không bắc cầu**: A~B và B~C không có nghĩa A~C. Vì vậy kế hoạch gộp
+    luôn so trực tiếp từng bản với bản được giữ, không dựa vào quan hệ dây chuyền.
+    """
+    sa = shingles(rows[a].get("question") or "")
+    sb = shingles(rows[b].get("question") or "")
+    denom = len(sa | sb)
+    return len(sa & sb) / denom if denom else 0.0
+
+
+def _merge_groups(n: int, *group_lists) -> list:
+    """Gộp các nhóm chồng lấn thành thành phần liên thông (union-find).
+
+    Mỗi chỉ số dòng chỉ thuộc đúng một thành phần, nên không thể vừa bỏ sót quan
+    hệ (nếu hai nhóm có chung một id thì chúng là một nhóm) vừa không xoá trùng
+    một dòng hai lần. Trả về các thành phần có từ 2 dòng, sắp theo chỉ số nhỏ nhất.
+    """
+    parent = list(range(n))
+
+    def find(x):
+        while parent[x] != x:
+            parent[x] = parent[parent[x]]
+            x = parent[x]
+        return x
+
+    def union(a, b):
+        ra, rb = find(a), find(b)
+        if ra != rb:
+            parent[rb] = ra
+
+    touched = set()
+    for groups in group_lists:
+        for ids in groups:
+            if not ids:
+                continue
+            touched.update(ids)
+            for i in ids[1:]:
+                union(ids[0], i)
+
+    comps = defaultdict(list)
+    for i in sorted(touched):
+        comps[find(i)].append(i)
+    return sorted((ids for ids in comps.values() if len(ids) > 1),
+                  key=lambda ids: ids[0])
+
+
 def plan(rows: list, near: bool) -> list:
     """Trả về [(keep_id, [drop_id, ...], lý do)] cho từng nhóm trùng."""
     groups = defaultdict(list)
@@ -51,19 +101,46 @@ def plan(rows: list, near: bool) -> list:
     exact = [ids for key, ids in groups.items() if key and len(ids) > 1]
 
     if near:
+        # `find_duplicates` đã trả về thành phần liên thông của quan hệ Jaccard,
+        # nên các nhóm gần trùng rời nhau; chỗ chồng lấn duy nhất là với nhóm
+        # trùng khít. Gộp lại theo thành phần liên thông để một dòng nằm giữa hai
+        # nhóm vẫn được xử lý một lần, và phần còn lại của nhóm không bị bỏ sót.
         near_groups, _ = find_duplicates(rows)
-        covered = {i for ids in exact for i in ids}
-        extra = [ids for ids in near_groups.values() if not covered & set(ids)]
+        comps = _merge_groups(len(rows), exact, list(near_groups.values()))
     else:
-        extra = []
+        comps = _merge_groups(len(rows), exact)
 
     out = []
-    for ids in exact + extra:
-        if len(ids) < 2:
-            continue
+    for ids in comps:
+        # Bản giữ vẫn do pick_keeper() quyết định trên cả nhóm ứng viên.
         keep = pick_keeper(rows, ids)
-        out.append((keep, [i for i in ids if i != keep],
-                    "trùng khít" if ids in exact else "gần trùng"))
+        keep_key = norm(rows[keep].get("question") or "")
+        # Trùng khít: cùng câu sau chuẩn hoá. Luôn gộp, vì đây là bản sao thật.
+        subgroups: dict[str, list[int]] = {}
+        for i in ids:
+            subgroups.setdefault(norm(rows[i].get("question") or ""), []).append(i)
+
+        drops, hold = [], []
+        for key, group_ids in sorted(subgroups.items()):
+            if key == keep_key:
+                drops.extend(i for i in group_ids if i != keep)
+                continue
+            rep = pick_keeper(rows, group_ids)          # đại diện của nhóm trùng khít
+            drops.extend(i for i in group_ids if i != rep)
+            # Gần trùng chỉ bị xoá khi BẢN THÂN nó đủ giống bản giữ. Không dựa vào
+            # bắc cầu của thành phần liên thông, nên không mất dòng khác biệt.
+            if near_similarity(rows, rep, keep) >= JACCARD_MIN:
+                drops.append(rep)
+            else:
+                hold.append(rep)
+
+        if len(subgroups) == 1:
+            why = "trùng khít"
+        elif hold:
+            why = f"gần trùng (giữ {len(hold)} bản cần xem lại)"
+        else:
+            why = "gần trùng"
+        out.append((keep, sorted(drops), why, sorted(hold)))
     return out
 
 
@@ -72,7 +149,7 @@ def show(rows, drops, path: Path):
     if not drops:
         print("  không có câu trùng — không cần sửa")
         return
-    for gid, (keep, drop_ids, why) in enumerate(drops, 1):
+    for gid, (keep, drop_ids, why, hold) in enumerate(drops, 1):
         k = rows[keep]
         print(f"\n  [{gid}] {why}: giữ dòng {keep} "
               f"({len(k['answer'])} ký tự, {'có' if k['link'] else 'KHÔNG'} nguồn)")
@@ -83,6 +160,11 @@ def show(rows, drops, path: Path):
                   f"{'có' if d['link'] else 'KHÔNG'} nguồn): {d['question'][:80]}")
             if d["answer"].strip() != k["answer"].strip():
                 print(f"        đáp án khác 60 ký tự đầu: {d['answer'][:60]!r}")
+        for i in hold:
+            d = rows[i]
+            print(f"      ? GIỮ LẠI dòng {i} (giống bản giữ "
+                  f"{near_similarity(rows, i, keep):.2f} < {JACCARD_MIN:.2f}): "
+                  f"{d['question'][:80]}")
 
 
 def write_drops(path: Path, drops, rows):
@@ -92,7 +174,7 @@ def write_drops(path: Path, drops, rows):
         w = csv.writer(f)
         if new:
             w.writerow(DROP_COLUMNS)
-        for gid, (keep, drop_ids, _why) in enumerate(drops, 1):
+        for gid, (keep, drop_ids, _why, _hold) in enumerate(drops, 1):
             for i in drop_ids:
                 w.writerow([path.name, gid, keep, i, int(bool(rows[keep]["link"])),
                             len(rows[keep]["answer"]), len(rows[i]["answer"]),
@@ -100,7 +182,7 @@ def write_drops(path: Path, drops, rows):
 
 
 def apply(path: Path, rows, drops) -> int:
-    drop_ids = {i for _, ids, _ in drops for i in ids}
+    drop_ids = {i for _keep, ids, _why, _hold in drops for i in ids}
     keep_rows = [r for i, r in enumerate(rows) if i not in drop_ids]
 
     BACKUP.mkdir(parents=True, exist_ok=True)
@@ -133,6 +215,15 @@ def main():
         if args.apply:
             write_drops(path, drops, rows)
             apply(path, rows, drops)
+
+    held = [(keep, i) for keep, _ids, _why, hold in drops for i in hold]
+    if held:
+        print(f"\n{len(held)} dòng gần trùng nhưng KHÔNG đủ giống bản giữ "
+              f"(Jaccard < {JACCARD_MIN:.2f}) → giữ lại, cần người xem:")
+        for keep, i in held[:20]:
+            print(f"  dòng {i} ~ dòng {keep} = {near_similarity(rows, i, keep):.2f}")
+        if len(held) > 20:
+            print(f"  ... và {len(held) - 20} dòng nữa")
 
     print("\nBảng dòng đã xoá (để truy vết): data/audit/dropped_duplicates.csv")
     if not args.apply:
