@@ -291,19 +291,3 @@ Dockerfile.backend        Ảnh backend FastAPI
 frontend/Dockerfile       Ảnh giao diện Next.js
 docker-compose.yml        backend (:8000) + frontend (:3000)
 ```
-
-## Bản quyền và tác giả
-
-- Tác giả: **Lê Quang Hiếu** ([@LeQuangHieu281206](https://github.com/LeQuangHieu281206)),
-  đồ án cá nhân — Khoa Công nghệ thông tin.
-- Repository **chưa có file `LICENSE`**: chưa cấp giấy phép sử dụng lại. Muốn dùng code
-  hoặc dữ liệu cho mục đích khác, liên hệ tác giả trước.
-- Nội dung knowledge base lấy từ các nguồn công khai và giữ nguyên điều kiện của nguồn gốc —
-  xem [`data/DATA_CONTRACT.md`](data/DATA_CONTRACT.md).
-- Model NER fine-tune từ bộ dữ liệu **ViMQ**; xem điều kiện của bộ dữ liệu gốc trước khi
-  phát hành lại trọng số.
-
-## Ghi chú dữ liệu
-
-Repo chỉ chứa code, test và báo cáo. Model NER, ChromaDB và data runtime được phát hành
-riêng trong GitHub Release (tag `v0.1.0-demo`); không commit các thư mục này vào Git.
