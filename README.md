@@ -36,9 +36,12 @@ Cần: Windows 10/11 + [Docker Desktop](https://www.docker.com/products/docker-d
 **1. Clone repository**
 
 ```powershell
-git clone https://github.com/LeQuangHieu281206/medical_chatbot.git
+git clone -b LQH/test https://github.com/LeQuangHieu281206/medical_chatbot.git
 cd medical_chatbot
 ```
+
+> Bản có Docker + FastAPI + Next.js đang nằm trên nhánh **`LQH/test`**; nhánh `main` là bản
+> trước đó (chưa có `docker-compose.yml`). Vì vậy cần `-b LQH/test` như trên.
 
 Repo **không chứa** dữ liệu lớn (model NER, ChromaDB, data runtime) — các phần đó nằm trong
 GitHub Release.
