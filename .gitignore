@@ -84,3 +84,6 @@ Thumbs.db
 # ===== Kiểm tra trạng thái cuối 20261206 =====
 # Build output Next.js (mọi vị trí, ngoài frontend/.next/ đã khai báo ở trên)
 .next/
+
+# Gói dữ liệu runtime cho GitHub Release (không commit)
+release_dist/
