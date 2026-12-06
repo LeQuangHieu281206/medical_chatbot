@@ -1,0 +1,69 @@
+# Docker cho chatbot: backend FastAPI (app/) + giao diện Next.js (frontend/).
+# Ollama chạy trên Windows host (không nằm trong Docker).
+#
+# Chạy:  docker compose up --build
+# Mở:    http://localhost:3000      (API trực tiếp: http://localhost:8000/health)
+#
+# Model NER, ChromaDB và data được mount từ máy host:
+#   ./models/ner_model        -> /app/models/ner_model        (read-only)
+#   ./data                    -> /app/data                    (read-only)
+#   ./app/db/chroma_db        -> /app/app/db/chroma_db        (đọc-ghi, xem ghi chú)
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.backend
+    image: medbot-backend:local
+    container_name: medbot-backend
+    ports:
+      - "8000:8000"
+    environment:
+      # Gọi Ollama trên Windows host (Docker Desktop mở sẵn host.docker.internal)
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      OLLAMA_HOST: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3.5:4b}
+      LLM_PROVIDER: ollama
+      # Đường dẫn trong container (khớp volume bên dưới)
+      NER_MODEL_PATH: /app/models/ner_model
+      CHROMA_DB_PATH: /app/app/db/chroma_db
+    volumes:
+      # Model NER: chỉ đọc
+      - ./models/ner_model:/app/models/ner_model:ro
+      - ./data:/app/data:ro
+      # ChromaDB: phải mount đọc-ghi vì SQLite cần tạo WAL/journal khi mở.
+      # Backend chỉ query, không ingest, nên nội dung dữ liệu không đổi.
+      - ./app/db/chroma_db:/app/app/db/chroma_db
+      # Dấu model embedding đã dùng để nhúng KB (kb_store kiểm tra lệch model)
+      - ./app/db/embed_model.txt:/app/app/db/embed_model.txt:ro
+      # Cache model embedding (e5-small tải lần đầu, giữ cho lần sau)
+      - hf-cache:/root/.cache/huggingface
+    extra_hosts:
+      # Cần cho Linux; Windows/macOS Docker Desktop đã có sẵn host.docker.internal
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      # /health là liveness: trả lời ngay, không nạp model
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:8000/health"]
+      interval: 30s
+      timeout: 5s
+      start_period: 120s
+      retries: 3
+    restart: "no"
+
+  frontend:
+    build:
+      context: ./frontend
+    image: medbot-frontend:local
+    container_name: medbot-frontend
+    ports:
+      - "3000:3000"
+    environment:
+      # Route handler trong Next (frontend/src/app/api/*) gọi backend qua tên
+      # service trong cùng network. Trình duyệt chỉ nói chuyện với cổng 3000.
+      MEDBOT_API_URL: http://backend:8000
+    depends_on:
+      backend:
+        condition: service_healthy
+    restart: "no"
+
+volumes:
+  hf-cache:
