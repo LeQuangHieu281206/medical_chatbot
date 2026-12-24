@@ -1,0 +1,40 @@
+# Ảnh BACKEND: FastAPI (app/api/server.py) phục vụ giao diện Next.js trong frontend/.
+# Ollama chạy trên Windows host, KHÔNG nằm trong ảnh.
+FROM python:3.12-slim
+
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1 \
+    PIP_NO_CACHE_DIR=1 \
+    HF_HOME=/root/.cache/huggingface \
+    TOKENIZERS_PARALLELISM=false
+
+# System deps tối thiểu: build-essential cho vài gói chưa có wheel, curl để kiểm tra
+RUN apt-get update \
+    && apt-get install -y --no-install-recommends build-essential curl \
+    && rm -rf /var/lib/apt/lists/*
+
+WORKDIR /app
+
+# Copy requirements trước để tận dụng cache lớp pip
+COPY requirements.txt ./
+
+# Torch bản CPU trước: app không dùng GPU trong container (Ollama chạy ở host),
+# nếu cài mặc định pip sẽ kéo cả CUDA/triton (~5 GB thừa).
+# `torch==2.14.1` trong requirements vẫn được coi là thoả bởi bản 2.14.1+cpu.
+RUN pip install --no-cache-dir torch==2.14.1 \
+        --index-url https://download.pytorch.org/whl/cpu
+
+RUN pip install --no-cache-dir -r requirements.txt
+
+# Chỉ copy code cần cho app (model NER, ChromaDB, data được mount read-only)
+COPY app ./app
+
+EXPOSE 8000
+
+# Liveness: /health không nạp model nên trả lời ngay
+HEALTHCHECK --interval=30s --timeout=5s --start-period=120s --retries=3 \
+    CMD curl -fsS http://127.0.0.1:8000/health || exit 1
+
+# 0.0.0.0 để container nhận kết nối từ container frontend
+CMD ["python", "-m", "uvicorn", "app.api.server:app", \
+     "--host", "0.0.0.0", "--port", "8000"]

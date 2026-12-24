@@ -1,0 +1,30 @@
+{
+  "benchmark": "reports/evaluation/e2_2/benchmark_v2.jsonl",
+  "size": 168,
+  "kb": {
+    "file": "data/processed/kb_merged_v3.jsonl",
+    "rows": 25197,
+    "exact_duplicates": 0,
+    "shared_near_groups": 0,
+    "leaked_query_ids": []
+  },
+  "compared_with": {
+    "benchmark_v1": {
+      "rows": 150,
+      "exact_duplicates": 0,
+      "shared_near_groups": 0,
+      "leaked_query_ids": []
+    },
+    "H+T_50": {
+      "rows": 50,
+      "exact_duplicates": 0,
+      "shared_near_groups": 0,
+      "leaked_query_ids": []
+    }
+  },
+  "internal": {
+    "shared_near_groups": 0,
+    "duplicate_pairs": []
+  },
+  "passed": true
+}

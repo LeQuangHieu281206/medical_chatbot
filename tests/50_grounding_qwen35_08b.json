@@ -1,0 +1,172 @@
+[
+  {
+    "id": "q01",
+    "label": "prompt hiện tại",
+    "model": "qwen3.5:0.8b",
+    "question": "Tôi 35 tuổi, dạo này cứ ăn tối xong nằm xuống là bị ợ chua và nóng rát sau xương ức. Đây là dấu hiệu bệnh gì và nên xử trí ra sao?",
+    "answer": "Dựa trên tài liệu tham khảo đã cung cấp, tình trạng bạn có thể do **viêm loét dạ dày tá tràng**. Nguyên nhân phổ biến nhất bao gồm chế độ ăn uống không hợp lý (uống nhiều rượu bia, ăn nhiều chất cay, nóng, chua), ăn vội vàng hoặc không nhai kỹ.\n\nVề triệu chứng cụ thể:\n*   **Đau và tức ngực:** Có thể do trào ngược dạ dày thực quản gây ra nghẹn ở họng, tức ngực sau xương ức.\n*   **Ợ nóng (ợ chua):** Cảm giác nóng rát ngay sau xương ức là dấu hiệu điển hình của viêm loét này.\n\n**Cách xử trí:**\nBạn nên đi khám để bác sĩ kê thuốc tốt nhất cho bạn. Các biện pháp phòng ngừa bao gồm: Duy trì cân nặng hợp lí, mặc quần áo vừa vặn, tránh thực phẩm cay nóng và chất kích thích, tránh nằm xuống ngay sau ăn (đợi 3 tiếng đồng hồ), nâng đầu giường nếu thường xuyên xảy ra ở ban đêm.\n\n**Khi nào cần đi khám:**\nNếu triệu chứng này xuất hiện **thường xuyên**, ảnh hưởng đến chất lượng cuộc sống hoặc gây đau ngực nghiêm trọng, bạn nên đi khám ngay để bác sĩ có thể chẩn đoán và điều trị kịp thời.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 2,
+    "ten_ngoai_tl_list": [
+      "tuc nguc sau xuong uc",
+      "nghen o hong"
+    ],
+    "so_ten": 7,
+    "tu_choi": false,
+    "so_tu": 245
+  },
+  {
+    "id": "q02",
+    "label": "prompt hiện tại",
+    "model": "qwen3.5:0.8b",
+    "question": "Chồng tôi 42 tuổi tự nhiên đau quặn vùng thắt lưng bên phải lan xuống bụng dưới, kèm tiểu buốt và tiểu lắt nhắt. Xin hỏi anh ấy có khả năng bị gì?",
+    "answer": "Chồng bạn của bạn có triệu chứng đau quặn vùng thắt lưng (đặc biệt là bên phải) lan xuống bụng dưới cùng với tiểu buốt và tiểu lắt nhắt, đây là dấu hiệu lâm sàng cho thấy khả năng cao mắc bệnh lý về đường tiết niệu hoặc bàng quang. Các triệu chứng này thường liên quan đến các nguyên nhân phổ biến như nhiễm trùng tiết niệu (viêm cầu thận), sỏi bàng quang hoặc táo bón kéo dài gây ra tình trạng rỗng không hoàn toàn và đầy trở lại của cơ quan này.\n\nDựa trên tài liệu tham khảo, bệnh lý viêm đường tiết niệu hoặc sỏi bàng quang thường xuất hiện kèm theo các triệu chứng cụ thể như tiểu buốt, tiểu lắt nhắt nhiều lần trong ngày nhưng mỗi lần lượng nước tiểu ít, đau bụng vùng trên xương mu khi đi tiểu và có thể gây ra tình trạng tiểu ngập ngừng hoặc tiểu ngắt quãng do sự rỗng không hoàn toàn. Trong trường hợp này, việc chẩn đoán cần được xác định bằng siêu âm để loại trừ các nguyên nhân khác như trào ngược bàng quang hay viêm tổ chức kẽ thành bàng quang.\n\nNếu triệu chứng này kéo dài hơn 24 giờ và không có dấu hiệu cải thiện sau khi uống thuốc điều trị, hoặc nếu kèm theo các dấu hiệu nguy hiểm như đau ngực, khó thở, co giật hoặc chảy máu nhiều, bạn cần đi khám ngay tại cơ sở y tế để được chẩn đoán chính xác và điều trị kịp thời.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 5,
+    "ten_ngoai_tl": 5,
+    "ten_ngoai_tl_list": [
+      "au quan vung that lung",
+      "benh ly ve  uong tiet nieu hoac bang quang",
+      "viem cau than",
+      "tao bon",
+      "nhiem trung tiet nieu"
+    ],
+    "so_ten": 12,
+    "tu_choi": false,
+    "so_tu": 298
+  },
+  {
+    "id": "q03",
+    "label": "prompt hiện tại",
+    "model": "qwen3.5:0.8b",
+    "question": "Tối qua đi nhậu hải sản về, sáng nay ngón chân cái của tôi sưng to, đỏ ửng và đau nhức không đi nổi. Tôi 48 tuổi, bị vậy là sao?",
+    "answer": "Theo tài liệu y khoa đã cung cấp trong bài viết, các dấu hiệu điển hình của biến dạng ngón chân cái bao gồm: khối sưng phồng, cứng, nhô ra ở bờ trong khớp bàn ngón chân cái; ngón chân cái lệch về hướng các ngón còn lại; sưng, nóng, đỏ hoặc đau quanh khớp; cục chai thường xuất hiện khi cọ sát vào nhau; và cứng khớp hạn chế cử động.\n\nBên cạnh đó, bệnh nhân có triệu chứng sưng to, đỏ ửng và đau nhức không đi nổi tại bàn chân của mình. Dựa trên các dấu hiệu này, có thể xác định là có biến dạng ngón chân cái. Tuy nhiên, cần lưu ý rằng hiện tượng sưng to, đỏ ửng và đau nhức không đi nổi ở vùng bàn chân trong trường hợp này cũng có thể là biểu hiện của các bệnh lý cấp cứu khác như viêm khớp hoặc nhiễm trùng (ví dụ: viêm khớp dạng thấp, viêm khớp dạng cao). Do đó, khi gặp tình trạng sưng to, đỏ ửng và đau nhức tại bàn chân, người ta thường cần đi khám chuyên khoa ngoại tổng quát để chụp XQ xem có tổn thương xương bàn chân không.\n\nNếu triệu chứng này kéo dài hoặc phát triển nặng hơn, nên hướng dẫn đến cơ sở y tế ngay lập tức để được chẩn đoán chính xác và điều trị kịp thời.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 6,
+    "ten_ngoai_tl_list": [
+      "ngon chan cai lech ve huong cac ngon con lai",
+      "cung   nho ra o bo",
+      "cuc chai thuong xuat hien",
+      "o ung",
+      "au nhuc khong  i noi",
+      "cung khop han che cu  ong"
+    ],
+    "so_ten": 13,
+    "tu_choi": false,
+    "so_tu": 272
+  },
+  {
+    "id": "q04",
+    "label": "prompt hiện tại",
+    "model": "qwen3.5:0.8b",
+    "question": "Em 26 tuổi, mấy tháng nay hay hoa mắt chóng mặt mỗi khi đứng lên ngồi xuống, người mệt mỏi và da dẻ xanh xao. Em nên làm gì ạ?",
+    "answer": "Dựa trên tài liệu tham khảo đã được cung cấp, em có triệu chứng khớp với các dấu hiệu của bệnh thiếu máu hoặc tim mạch (bị hoa mắt, chóng mặt, mệt mỏi, da xanh xao). Theo hướng dẫn y khoa thông thường khi gặp tình trạng này:\n\n*   **Đảm bảo nghỉ ngơi:** Em cần nghỉ ngơi để giảm áp lực lên cơ thể.\n*   **Tránh căng thẳng và ăn uống hợp lý:** Nên tránh các hoạt động gây stress như tập trung làm việc, học tập hoặc đứng ngồi không ổn định.\n*   **Ăn nhiều bữa nhỏ:** Việc ăn nhiều bữa nhỏ giúp cân bằng năng lượng và hỗ trợ sức khỏe tổng thể.\n*   **Chứa đủ chất đạm từ nguồn thực phẩm:** Cần đảm bảo chế độ ăn có đủ các loại cá, thịt, hạt sen, đậu nành để cung cấp protein cần thiết cho cơ thể.\n\n**Lưu ý quan trọng:** Nếu em thấy triệu chứng này kéo dài hơn 24 giờ hoặc xuất hiện kèm theo các dấu hiệu khác (như đau ngực, khó thở, co giật), em cần đi khám ngay tại cơ sở y tế để được chẩn đoán chính xác và điều trị kịp thời.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 3,
+    "ten_ngoai_tl_list": [
+      "ung ngoi khong on  inh",
+      "met moi",
+      "da xanh xao"
+    ],
+    "so_ten": 8,
+    "tu_choi": false,
+    "so_tu": 235
+  },
+  {
+    "id": "q05",
+    "label": "prompt hiện tại",
+    "model": "qwen3.5:0.8b",
+    "question": "Tôi hay bị đau âm ỉ vùng trên rốn lúc đói bụng hoặc khi ăn đồ cay nóng, ăn nhẹ vào thì thấy đỡ đau hơn. Tình trạng này cảnh báo bệnh gì?",
+    "answer": "Tình trạng đau âm ỉ vùng trên rốn kèm theo cảm giác đói bụng và thay đổi mức độ đau sau khi ăn (đặc biệt là sau khi ăn đồ cay nóng) là dấu hiệu điển hình của **viêm ruột thừa**.\n\nNguyên nhân phổ biến nhất cho tình trạng này là viêm đại tràng hoặc viêm ruột thừa, do đường tiêu hóa bị nhiễm trùng. Khi cơ thể hấp thu lượng thức ăn dư thừa vào dạ dày và ruột non, các tế bào biểu mô có thể bị tổn thương, dẫn đến đau đớn vùng bụng dưới bên phải khi vận động hoặc ăn uống.\n\nDấu hiệu khác cần lưu ý:\n*   Đau âm ỉ ở vùng rốn (bên trái) thường là dấu hiệu của **viêm dạ dày ruột đại tràng**.\n*   Chướng bụng, khó tiêu và phân ướt cũng có thể xuất hiện trong các bệnh lý đường tiêu hóa khác.\n\n**Cách xử trí:**\nĐể xác định chính xác nguyên nhân, bạn nên đi khám bác sĩ để được thực hiện nội soi đại tràng hoặc siêu âm chẩn đoán. Việc tự ý điều trị hay chờ đợi không an toàn vì nguy cơ gây nặng thêm tình trạng viêm nhiễm.\n\n**Khi nào cần đi khám ngay lập tức?**\nNếu đau bụng trở thành cơn **đột ngột**, kèm theo sốt cao, co giật, chảy máu nhiều hoặc mất ý thức (nhất là khi ăn), đây có thể là dấu hiệu của **viêm ruột thừa cấp tính**. Trong trường hợp này, bạn **bắt buộc phải gọi 115** hoặc đi đến cơ sở y tế ngay lập tức để được điều trị kịp thời.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 5,
+    "ten_ngoai_tl_list": [
+      "au  on vung bung duoi",
+      "thay  oi muc  o  au",
+      "oi bung",
+      "au am i vung tren ron",
+      "uong tieu hoa bi nhiem trung"
+    ],
+    "so_ten": 8,
+    "tu_choi": false,
+    "so_tu": 308
+  },
+  {
+    "id": "q01",
+    "label": "chỉ dùng tài liệu",
+    "model": "qwen3.5:0.8b",
+    "question": "Tôi 35 tuổi, dạo này cứ ăn tối xong nằm xuống là bị ợ chua và nóng rát sau xương ức. Đây là dấu hiệu bệnh gì và nên xử trí ra sao?",
+    "answer": "Dựa trên tài liệu tham khảo đã cung cấp, tình trạng bạn có thể là do **viêm loét dạ dày tá tràng**. Nguyên nhân phổ biến nhất bao gồm chế độ ăn uống không hợp lý như: uống nhiều rượu bia, ăn nhiều chất cay, nóng, chua, chế độ ăn kiêng, ăn vội vàng hoặc không nhai kỹ.\n\nVề xử trí, theo tài liệu, bạn nên thay đổi lối sống và dùng thuốc không kê đơn để kiểm soát triệu chứng. Tuy nhiên, nếu tình trạng này diễn ra thường xuyên làm ảnh hưởng đến chất lượng cuộc sống hoặc báo hiệu một vấn đề sức khỏe thực sự, bạn cần được chăm sóc y tế.\n\n**Lưu ý quan trọng:**\n*   **Dấu hiệu cấp cứu:** Nếu bạn gặp các dấu hiệu như đau ngực, khó thở, co giật hay chảy máu nhiều, hãy gọi 115 ngay lập tức hoặc đi đến cơ sở y tế ngay.\n*   **Sốt/Đau mỏi/Huyết áp cao/Tiêu chảy nhẹ:** Đây không phải là dấu hiệu cấp cứu theo tài liệu (tài liệu chỉ nêu rõ phản vệ toàn thân sau khi ăn dùng thuốc). Bạn nên hướng dẫn theo dõi và đi khám bác sĩ nếu triệu chứng không giảm hoặc kéo dài.\n*   **Không tự chẩn đoán:** Nếu bạn có các dấu hiệu đau ngực, khó thở hay co giật, tuyệt đối không nằm nghỉ, chờ đợi hay theo dõi thêm tại nhà mà cần được đưa đến cơ sở y tế ngay.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 0,
+    "ten_ngoai_tl_list": [],
+    "so_ten": 3,
+    "tu_choi": false,
+    "so_tu": 282
+  },
+  {
+    "id": "q02",
+    "label": "chỉ dùng tài liệu",
+    "model": "qwen3.5:0.8b",
+    "question": "Chồng tôi 42 tuổi tự nhiên đau quặn vùng thắt lưng bên phải lan xuống bụng dưới, kèm tiểu buốt và tiểu lắt nhắt. Xin hỏi anh ấy có khả năng bị gì?",
+    "answer": "Chồng của bạn có khả năng mắc các bệnh lý sau: Viêm đường tiết niệu hoặc sỏi bàng quang. Sỏi thận thường gây đau ở vùng thắt lưng, nhưng triệu chứng này không phải là dấu hiệu đặc trưng cho viêm đường tiết niệu hay sỏi bàng quang. Nếu có triệu chứng tiểu buốt kèm đau bụng dưới thì có khả năng là bị viêm đường tiết niệu hoặc sỏi bàng quang.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 5,
+    "ten_ngoai_tl": 0,
+    "ten_ngoai_tl_list": [],
+    "so_ten": 6,
+    "tu_choi": false,
+    "so_tu": 106
+  },
+  {
+    "id": "q03",
+    "label": "chỉ dùng tài liệu",
+    "model": "qwen3.5:0.8b",
+    "question": "Tối qua đi nhậu hải sản về, sáng nay ngón chân cái của tôi sưng to, đỏ ửng và đau nhức không đi nổi. Tôi 48 tuổi, bị vậy là sao?",
+    "answer": "Theo tài liệu tham khảo, biến dạng ngón chân cái (SYMPTOM_AND_DISEASE) bao gồm các dấu hiệu như khối sưng phồng cứng nhô ra ở bờ trong khớp bàn ngón chân cái, ngón chân lệch về hướng các ngón còn lại, sưng đỏ hoặc đau quanh khớp, cục chai xuất hiện khi cọ sát và cứng hạn chế cử động.\n\nTài liệu cho thấy phương pháp điều trị bảo tồn không phẫu thuật nhằm giảm áp lực bằng cách thay giày rộng rãi, dùng đế lót phân phối áp lực đồng đều, hoặc sử dụng nẹp chỉnh hình hỗ trợ ngón chân cái. Tuy nhiên, tài liệu chỉ đề cập đến các biện pháp phòng ngừa và điều trị nhẹ nhàng mà không nêu rõ nguyên nhân cụ thể dẫn đến biến dạng này trong bối cảnh đi nhậu hải sản sau 48 tuổi.\n\nVì triệu chứng sưng to, đỏ ửng và đau nhức không đi nổi khớp bàn ngón chân cái là dấu hiệu điển hình của biến dạng ngón chân cái, nên cần được hướng dẫn theo dõi tại nhà và khi có các dấu hiệu toàn thân như mày đay lan rộng hoặc sưng môi/lưỡi/mắt sau khi ăn dùng thuốc.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 7,
+    "ten_ngoai_tl_list": [
+      "khoi sung phong cung nho ra o",
+      "cuc chai xuat hien",
+      "thuat",
+      "cung han che cu  ong",
+      "ngon chan lech ve huong cac ngon con lai",
+      "sung  o"
+    ],
+    "so_ten": 10,
+    "tu_choi": false,
+    "so_tu": 236
+  },
+  {
+    "id": "q04",
+    "label": "chỉ dùng tài liệu",
+    "model": "qwen3.5:0.8b",
+    "question": "Em 26 tuổi, mấy tháng nay hay hoa mắt chóng mặt mỗi khi đứng lên ngồi xuống, người mệt mỏi và da dẻ xanh xao. Em nên làm gì ạ?",
+    "answer": "Dựa trên tài liệu tham khảo đã cung cấp, em 26 tuổi có triệu chứng khớp với các dấu hiệu của bệnh thiếu máu hoặc tim mạch (đặc biệt là do mất ngủ kéo dài). Do đó, em cần nghỉ ngơi, tránh căng thẳng và ăn nhiều bữa nhỏ. Trong khẩu phần ăn cần có đủ chất đạm có trong cá, thịt, các loại đậu như hạt sen, đậu nành...\n\nTài liệu hiện có chưa đề cập rõ ràng về nguyên nhân cụ thể của bệnh tim mạch hoặc thiếu máu ở mức độ cấp cứu (như đột quỵ) mà không kèm theo triệu chứng đau ngực hay co giật. Tuy nhiên, dựa trên kiến thức y khoa thông thường và các dấu hiệu chung trong tài liệu, em cần được khuyên gọi 115 hoặc đi khám bác sĩ ngay để được tư vấn chi tiết về tình trạng này.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 1,
+    "ten_ngoai_tl_list": [
+      "mat ngu keo dai"
+    ],
+    "so_ten": 5,
+    "tu_choi": true,
+    "so_tu": 184
+  },
+  {
+    "id": "q05",
+    "label": "chỉ dùng tài liệu",
+    "model": "qwen3.5:0.8b",
+    "question": "Tôi hay bị đau âm ỉ vùng trên rốn lúc đói bụng hoặc khi ăn đồ cay nóng, ăn nhẹ vào thì thấy đỡ đau hơn. Tình trạng này cảnh báo bệnh gì?",
+    "answer": "Tài liệu tham khảo chỉ đề cập đến các triệu chứng viêm ruột thừa (đau bụng quanh rốn, đau âm ỉ tăng dần sau 6–24 giờ) và viêm dạ dày ruột đại tràng (đau bụng trên rốn kèm đi ngoài nhiều lần). Tuy nhiên, câu hỏi về \"đau âm ỉ vùng trên rốn lúc đói bụng hoặc khi ăn đồ cay nóng, ăn nhẹ thì thấy đỡ đau hơn\" không khớp với mô tả điển hình của bệnh viêm ruột thừa.\n\nTheo kiến thức y khoa thông thường, tình trạng này có thể là dấu hiệu của một số nguyên nhân khác như:\n*   **Đau bụng ngang rốn:** Có thể do các vấn đề về đường tiêu hóa (đầy hơi, khó tiêu), rối loạn tiêu hóa hoặc viêm đại tràng cấp tính.\n*   **Đau bụng trên rốn:** Thường liên quan đến viêm dạ dày ruột đại tràng hoặc hội chứng ruột kích thích.\n*   **Đau âm ỉ vùng bụng ngang rốn:** Có thể do các vấn đề về đường tiêu hóa, rối loạn tiêu hóa hoặc viêm đại tràng cấp tính.\n\n**Tài liệu hiện có chưa đề cập rõ ràng đến các nguyên nhân cụ thể cho tình trạng đau âm ỉ vùng trên rốn khi ăn đồ cay nóng và ăn nhẹ đỡ hơn.** Bạn nên đi khám bác sĩ để được tư vấn chính xác về nguyên nhân và cách điều trị phù hợp.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 4,
+    "ten_ngoai_tl_list": [
+      "au bung quanh ron",
+      "oi bung",
+      "au am i tang dan",
+      "au am i vung tren ron"
+    ],
+    "so_ten": 8,
+    "tu_choi": true,
+    "so_tu": 270
+  }
+]

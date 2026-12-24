@@ -1,0 +1,40 @@
+# Ngữ cảnh build chỉ cần code Python + requirements.
+# Model NER, ChromaDB và data được mount bằng volume trong docker-compose.yml.
+
+.git/
+.github/
+.venv/
+venv/
+node_modules/
+frontend/
+reports/
+tests/
+docs/
+share_kb/
+artifacts/
+graphify-out/
+.zcode/
+training/
+models/
+data/
+app/db/chroma_db/
+app/db/chroma_db.bak/
+# app/db/embed_model.txt được giữ lại: kb_store dùng để phát hiện lệch model embedding
+
+# Rác build / cache
+**/__pycache__/
+**/*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+
+# File nén và tài liệu không cần trong ảnh
+*.zip
+*.tar.gz
+*.pdf
+AGENTS.md
+frontend/AGENTS.md
+.env
+.env.*
+ollama_model.txt

@@ -1,0 +1,220 @@
+{
+  "benchmark": "H+T 50 câu",
+  "collection": "medical_kb_v3",
+  "encyc": "medical_kb_vimedaqa",
+  "pool": "POOL=20/collection (dense)",
+  "variant_1_same_pool_prefix": {
+    "description": "cùng pool dense, chỉ cắt top K ⇒ phải giữ tính prefix",
+    "counts": {
+      "top1_equal_k1_k5": 50,
+      "top3_equal_k3_k5": 50,
+      "top5_equal_k5_k10": 50
+    },
+    "n": 50,
+    "violations": [],
+    "metrics": {
+      "K=1": {
+        "hit@1": 0.2,
+        "mrr@1": 0.2,
+        "ndcg@1": 0.2,
+        "hit@3": 0.2,
+        "mrr@3": 0.2,
+        "ndcg@3": 0.09385574520455131,
+        "hit@5": 0.2,
+        "mrr@5": 0.2,
+        "ndcg@5": 0.06783204105472321,
+        "hit@10": 0.2,
+        "mrr@10": 0.2,
+        "ndcg@10": 0.04632558493302223
+      },
+      "K=3": {
+        "hit@1": 0.2,
+        "mrr@1": 0.2,
+        "ndcg@1": 0.2,
+        "hit@3": 0.28,
+        "mrr@3": 0.2366666666666667,
+        "ndcg@3": 0.20653606369886218,
+        "hit@5": 0.28,
+        "mrr@5": 0.2366666666666667,
+        "ndcg@5": 0.1520418357182086,
+        "hit@10": 0.28,
+        "mrr@10": 0.2366666666666667,
+        "ndcg@10": 0.10783502286661081
+      },
+      "K=5": {
+        "hit@1": 0.2,
+        "mrr@1": 0.2,
+        "ndcg@1": 0.2,
+        "hit@3": 0.28,
+        "mrr@3": 0.2366666666666667,
+        "ndcg@3": 0.20653606369886218,
+        "hit@5": 0.34,
+        "mrr@5": 0.24966666666666665,
+        "ndcg@5": 0.20457515419236408,
+        "hit@10": 0.34,
+        "mrr@10": 0.24966666666666665,
+        "ndcg@10": 0.14434891373186717
+      },
+      "K=10": {
+        "hit@1": 0.2,
+        "mrr@1": 0.2,
+        "ndcg@1": 0.2,
+        "hit@3": 0.28,
+        "mrr@3": 0.2366666666666667,
+        "ndcg@3": 0.20653606369886218,
+        "hit@5": 0.34,
+        "mrr@5": 0.24966666666666665,
+        "ndcg@5": 0.20457515419236408,
+        "hit@10": 0.42,
+        "mrr@10": 0.26046031746031745,
+        "ndcg@10": 0.19548764169417357
+      }
+    }
+  },
+  "variant_2_pool_depends_on_k": {
+    "description": "production: mỗi collection truy vấn n=K, bách khoa trước",
+    "metrics": {
+      "K=1": {
+        "hit@1": 0.26,
+        "mrr@1": 0.26,
+        "ndcg@1": 0.26,
+        "hit@3": 0.26,
+        "mrr@3": 0.26,
+        "ndcg@3": 0.1326268942454616,
+        "hit@5": 0.26,
+        "mrr@5": 0.26,
+        "ndcg@5": 0.10139844926566786,
+        "hit@10": 0.26,
+        "mrr@10": 0.26,
+        "ndcg@10": 0.07578627431433699
+      },
+      "K=3": {
+        "hit@1": 0.26,
+        "mrr@1": 0.26,
+        "ndcg@1": 0.26,
+        "hit@3": 0.36,
+        "mrr@3": 0.3,
+        "ndcg@3": 0.24938557452045512,
+        "hit@5": 0.36,
+        "mrr@5": 0.3,
+        "ndcg@5": 0.18578305008736173,
+        "hit@10": 0.36,
+        "mrr@10": 0.3,
+        "ndcg@10": 0.13389846523686796
+      },
+      "K=5": {
+        "hit@1": 0.26,
+        "mrr@1": 0.26,
+        "ndcg@1": 0.26,
+        "hit@3": 0.36,
+        "mrr@3": 0.3,
+        "ndcg@3": 0.24938557452045512,
+        "hit@5": 0.48,
+        "mrr@5": 0.32899999999999996,
+        "ndcg@5": 0.2507430630596611,
+        "hit@10": 0.48,
+        "mrr@10": 0.32899999999999996,
+        "ndcg@10": 0.18124619981478818
+      },
+      "K=10": {
+        "hit@1": 0.26,
+        "mrr@1": 0.26,
+        "ndcg@1": 0.26,
+        "hit@3": 0.36,
+        "mrr@3": 0.3,
+        "ndcg@3": 0.24938557452045512,
+        "hit@5": 0.48,
+        "mrr@5": 0.32899999999999996,
+        "ndcg@5": 0.2507430630596611,
+        "hit@10": 0.56,
+        "mrr@10": 0.33772222222222226,
+        "ndcg@10": 0.23790768806529136
+      }
+    },
+    "queries_whose_top1_changes": [],
+    "n_changed": 0,
+    "n": 50
+  },
+  "order_effect": {
+    "description": "top-1 khi xếp bách khoa trước (E2) khác với gộp theo khoảng cách (E2.1)",
+    "n_diff": 45,
+    "n": 50,
+    "examples": [
+      {
+        "query_id": "q02",
+        "production_top1": "Các bệnh lý liên quan đến tuyến tiền liệt - Phì đại lành tính tuyến tiền liệt",
+        "merged_top1": "chồng em bị tắc ống dẫn nước tiểu, nhiều đêm phải ngồi đi tiểu, có khi muốn đi mà không đi được, bí "
+      },
+      {
+        "query_id": "q03",
+        "production_top1": "Bệnh khớp - Một số bệnh lý khớp thường gặp - Gout8",
+        "merged_top1": "bác sĩ cho e hỏi: e bị bệnh gút khoảng 8 năm, do cviec nên có uống rượu bia và thỉnh thoảng bị đau n"
+      },
+      {
+        "query_id": "q04",
+        "production_top1": "Hội chứng Sjogren - Điều trị tình trạng này như thế nào? - Điều chỉnh lối sống và điều trị tại nhà",
+        "merged_top1": "Năm nay cháu 26 tuổi.\nCông việc làm khu công nghiệp 2 tuần ngày xong đổi 2 tuần đêm. Trong công việc"
+      },
+      {
+        "query_id": "q05",
+        "production_top1": "Viêm ruột thừa - Đau bụng",
+        "merged_top1": "e có người nhà bị đau bụng vùng quanh rốn lúc 4h sáng nay, ấn đau quanh rốn, phản ứng thành bụng âm "
+      },
+      {
+        "query_id": "q06",
+        "production_top1": "Nhiễm khuẩn đường hô hấp trên - Các loại nhiễm trùng hô hấp trên - Cảm cúm",
+        "merged_top1": "Vì em o voi thời tiết rất lạnh vì thế cu nhà em sổ mũi và kèm theo ho như vậy cu nhà em khám và uốn"
+      },
+      {
+        "query_id": "q07",
+        "production_top1": "Viêm họng do liên cầu khuẩn - Xử lý tại nhà có được không?",
+        "merged_top1": "Xin hỏi bác sĩ, tôi có triệu chứng mới đầu là sốt lạnh về chiều, đến tối ngủ thì sốt nóng và đau đầu"
+      },
+      {
+        "query_id": "q08",
+        "production_top1": "Các bệnh lý liên quan đến tuyến tiền liệt - Phì đại lành tính tuyến tiền liệt",
+        "merged_top1": "Bố cháu có hiện tượng tiểu đau buốt nhưng bố lại không chịu đi khám vì bảo bệnh này ở tuổi bố ai cũn"
+      },
+      {
+        "query_id": "q09",
+        "production_top1": "Cần làm gì khi bạn phát hiện mình mắc bệnh thận đa nang?",
+        "merged_top1": "mẹ em đang bị cao huyết áp. Nên em muốn bác sĩ khuyên phải làm như thế nào để huyết áp ở mức độ ổn đ"
+      },
+      {
+        "query_id": "q10",
+        "production_top1": "Burnout - Nguyên nhân gây kiệt sức - Kiệt sức do lối sống",
+        "merged_top1": "cả tháng nay trong người cháu cảm thấy mệt mỏi , lo lắng bất an, nghĩ về cái chết , ảo giác ma quỷ ,"
+      },
+      {
+        "query_id": "q11",
+        "production_top1": "Triệu chứng của bệnh khổng lồ",
+        "merged_top1": "em muốn bác sĩ tư vấn giúp mẹ em: bà năm nay 69 tuổi, đã từng phẫu thuật cắt bỏ túi mật được 1 năm. "
+      },
+      {
+        "query_id": "q12",
+        "production_top1": "Di chứng sau đột quỵ",
+        "merged_top1": "Một tuần nay tôi cứ ngồi dậy là thấy quay cuồng chóng mặt, buồn nôn. Trước đây cũng có lần tôi bị nh"
+      },
+      {
+        "query_id": "q13",
+        "production_top1": "Thói quen sinh hoạt để bảo vệ đầu gối",
+        "merged_top1": "Dạo này tôi hay bị đau các khớp cổ tay, khớp vai, khớp đầu gối và khớp cổ chân. Khi ngồi làm việc lâ"
+      },
+      {
+        "query_id": "q14",
+        "production_top1": "Triệu chứng cảm cúm - Tại sao cảm cúm lại chảy nước mũi?",
+        "merged_top1": "Em bị cảm với các biểu hiện: ho, sốt nhẹ kéo dài, sổ nghẹt mũi, khó thở, hơi đau họng. Em đã uống th"
+      },
+      {
+        "query_id": "q15",
+        "production_top1": "Cách chăm sóc bệnh viêm dạ dày ruột",
+        "merged_top1": "từ hôm qua đến nay em đi ngoài 1 ngày 1 lần khi đi thì có máu dính nơi giấy vệ sinh em ăn uống bình "
+      },
+      {
+        "query_id": "q16",
+        "production_top1": "Hội chứng Sjogren - Điều trị tình trạng này như thế nào? - Điều chỉnh lối sống và điều trị tại nhà",
+        "merged_top1": "Bác sĩ ơi, cứ tối tầm 8h30 là người em nổi mẫn đỏ như này khắp người. Xong đến khoảng 11h là bắt đầu"
+      }
+    ]
+  }
+}

@@ -1,7 +1,29 @@
+"""NẠP CŨ — KHÔNG DÙNG NỮA (deprecated).
+
+Script này là bản nạp đầu tiên: đọc mọi file `.txt`/`.md` trong `data/raw/`,
+tự tách đoạn rồi **xoá collection `medical_kb` trước khi nhúng lại**. Nếu
+collection đó đang là bản pipeline đọc (hoặc bị trỏ tới bởi `KB_COLLECTION`),
+chạy script là mất KB đang phục vụ cho tới khi nhúng xong (hàng chục phút).
+
+Thay bằng quy trình có staging, kiểm tra và rollback:
+
+    .venv/bin/python app/services/ingest_kb.py \\
+        --kb data/processed/kb_merged_v3.jsonl --collection medical_kb_v3
+    .venv/bin/python app/services/ingest_kb.py --status
+    .venv/bin/python app/services/ingest_kb.py --rollback
+
+Script vẫn được giữ để tham khảo (nó xử lý định dạng .txt/.md thô mà
+`ingest_kb.py` không nhận), nhưng sẽ từ chối chạy nếu không có `--force-legacy`,
+và luôn từ chối khi collection đích đang là collection runtime.
+"""
+
+import sys
 from pathlib import Path
 
-import chromadb
-from sentence_transformers import SentenceTransformer
+if __package__ in (None, ""):
+    sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+
+from app.services import kb_store  # noqa: E402
 
 DATA_DIR = Path("data/raw")
 DB_DIR = "app/db/chroma_db"
@@ -9,6 +31,13 @@ COLLECTION = "medical_kb"
 EMBED_MODEL = "intfloat/multilingual-e5-small"
 CHUNK_SIZE = 800   # số ký tự tối đa mỗi đoạn
 OVERLAP = 100      # chỉ dùng khi một đoạn văn dài hơn CHUNK_SIZE
+
+LEGACY_WARNING = (
+    "CẢNH BÁO: ingest.py là script NẠP CŨ đã ngừng dùng.\n"
+    "Nó XOÁ toàn bộ collection đích trước khi nhúng lại, không có staging và\n"
+    "không rollback được. Dùng app/services/ingest_kb.py thay thế.\n"
+    "Nếu thật sự cần chạy bản cũ, thêm --force-legacy."
+)
 
 
 def split_text(text, size=CHUNK_SIZE, overlap=OVERLAP):
@@ -30,11 +59,23 @@ def split_text(text, size=CHUNK_SIZE, overlap=OVERLAP):
     return chunks
 
 
-def main():
+def main(argv=None) -> int:
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if "--force-legacy" not in argv:
+        print(LEGACY_WARNING)
+        return 2
+    if kb_store.is_active_name(COLLECTION):
+        print(
+            f"DỪNG: '{COLLECTION}' đang là collection runtime "
+            f"(KB_COLLECTION hoặc con trỏ active). Script cũ sẽ xoá nó trước khi "
+            f"nhúng lại. Đổi tên collection trong script hoặc dùng ingest_kb.py."
+        )
+        return 3
+
     files = sorted(list(DATA_DIR.glob("*.txt")) + list(DATA_DIR.glob("*.md")))
     if not files:
         print("Không tìm thấy file .txt hoặc .md trong thư mục data/")
-        return
+        return 1
 
     documents, ids, metadatas = [], [], []
     for f in files:
@@ -44,6 +85,10 @@ def main():
             ids.append(f"{f.stem}-{i}")
             metadatas.append({"source": f.name, "chunk": i})
         print(f"{f.name}: {len(chunks)} đoạn")
+
+    # Import nặng đặt trong main() để kiểm tra guard không phải nạp torch.
+    import chromadb
+    from sentence_transformers import SentenceTransformer
 
     print("Đang nạp model embedding (lần đầu sẽ tải về khoảng 470 MB)...")
     model = SentenceTransformer(EMBED_MODEL)
@@ -55,7 +100,8 @@ def main():
     ).tolist()
 
     client = chromadb.PersistentClient(path=DB_DIR)
-    # xoá collection cũ để chạy lại ingest không bị trùng
+    # xoá collection cũ để chạy lại ingest không bị trùng (đã chặn ở trên nếu
+    # collection này đang được pipeline dùng)
     try:
         client.delete_collection(COLLECTION)
     except Exception:
@@ -70,7 +116,8 @@ def main():
         metadatas=metadatas,
     )
     print(f"Xong. Đã lưu {collection.count()} đoạn vào {DB_DIR}/")
+    return 0
 
 
 if __name__ == "__main__":
-    main()
+    raise SystemExit(main())

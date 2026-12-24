@@ -1,0 +1,143 @@
+[
+  {
+    "id": "q01",
+    "label": "không grounding",
+    "model": "qwen3.5:4b",
+    "question": "Tôi 35 tuổi, dạo này cứ ăn tối xong nằm xuống là bị ợ chua và nóng rát sau xương ức. Đây là dấu hiệu bệnh gì và nên xử trí ra sao?",
+    "answer": "- Triệu chứng bạn mô tả (ợ chua, nóng rát sau xương ức khi nằm xuống) là dấu hiệu điển hình của trào ngược dạ dày thực quản, một tình trạng phổ biến do axit dạ dày trào lên gây kích ứng thực quản.\n- Để giảm triệu chứng tại nhà, bạn nên thay đổi lối sống bằng cách tránh ăn tối muộn, đợi ít nhất 3 giờ sau ăn mới ngủ, nâng đầu giường với mặt phẳng cứng và hạn chế đồ cay, chiên xào hoặc cà chua.\n- Nếu các biện pháp điều chỉnh lối sống không hiệu quả sau một thời gian hoặc triệu chứng ảnh hưởng đến chất lượng cuộc sống, bạn cần đi khám bác sĩ để được chẩn đoán chính xác và dùng thuốc phù hợp.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 3,
+    "ten_ngoai_tl_list": [
+      "kich ung thuc quan",
+      "axit da day trao len",
+      "nong rat sau"
+    ],
+    "so_ten": 5,
+    "tu_choi": false,
+    "so_tu": 166
+  },
+  {
+    "id": "q02",
+    "label": "không grounding",
+    "model": "qwen3.5:4b",
+    "question": "Chồng tôi 42 tuổi tự nhiên đau quặn vùng thắt lưng bên phải lan xuống bụng dưới, kèm tiểu buốt và tiểu lắt nhắt. Xin hỏi anh ấy có khả năng bị gì?",
+    "answer": "- Khả năng cao nhất là chồng bạn đang bị nhiễm trùng đường tiết niệu (viêm bàng quang hoặc viêm thận), đặc biệt khi xuất hiện đau quặn vùng thắt lưng kèm triệu chứng tiểu buốt và tiểu lắt nhắt.\n- Các nguyên nhân khác có thể bao gồm sỏi đường tiết niệu gây tắc nghẽn hoặc kích thích bàng quang, cũng như các tình trạng viêm tổ chức kẽ thành bàng quang theo dữ liệu y khoa.\n- Vì có dấu hiệu đau quặn vùng thắt lưng lan xuống bụng dưới kèm rối loạn đi tiểu, đây là biểu hiện cần xử trí khẩn cấp nên bạn cần gọi 115 hoặc đưa chồng đến cơ sở y tế ngay lập tức để được kiểm tra và điều trị kịp thời.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 5,
+    "ten_ngoai_tl": 6,
+    "ten_ngoai_tl_list": [
+      "viem bang quang",
+      "tac nghen",
+      "au quan vung that lung",
+      "viem than",
+      "kich thich bang quang",
+      "nhiem trung  uong tiet nieu"
+    ],
+    "so_ten": 11,
+    "tu_choi": false,
+    "so_tu": 165
+  },
+  {
+    "id": "q03",
+    "label": "không grounding",
+    "model": "qwen3.5:4b",
+    "question": "Tối qua đi nhậu hải sản về, sáng nay ngón chân cái của tôi sưng to, đỏ ửng và đau nhức không đi nổi. Tôi 48 tuổi, bị vậy là sao?",
+    "answer": "- Nguyên nhân phổ biến nhất gây sưng đỏ và đau ngón chân cái sau khi ăn hải sản là phản vệ do dị ứng thực phẩm, đặc biệt nếu kèm theo các dấu hiệu toàn thân như mày đay lan rộng, sưng môi/lưỡi/mắt, khó thở hoặc chóng mặt.\n- Tuy nhiên, triệu chứng cũng có thể do viêm khớp dạng thấp (thường đau từng cơn theo thời tiết) hoặc biến dạng ngón chân cái cấp tính gây phù nề và cọ sát cục chai; cần phân biệt rõ vì cách xử lý khác nhau.\n- Nếu bạn cảm thấy khó thở, sưng môi lưỡi hoặc chóng mặt mạnh thì gọi 115 ngay lập tức do đây là dấu hiệu phản vệ nguy hiểm có thể đe dọa tính mạng.\n- Nếu không có dấu hiệu toàn thân cấp cứu, bạn nên đến cơ sở y tế để bác sĩ khám trực tiếp, chụp X-quang nếu cần và xét nghiệm máu để xác định nguyên nhân chính xác trước khi tự điều trị.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 12,
+    "ten_ngoai_tl_list": [
+      "sung moi   luoi   mat",
+      "au tung con",
+      "di ung thuc pham",
+      "phu ne",
+      "co sat cuc chai",
+      "may  ay lan rong"
+    ],
+    "so_ten": 12,
+    "tu_choi": false,
+    "so_tu": 207
+  },
+  {
+    "id": "q04",
+    "label": "không grounding",
+    "model": "qwen3.5:4b",
+    "question": "Em 26 tuổi, mấy tháng nay hay hoa mắt chóng mặt mỗi khi đứng lên ngồi xuống, người mệt mỏi và da dẻ xanh xao. Em nên làm gì ạ?",
+    "answer": "- Dựa trên các triệu chứng hoa mắt chóng mặt khi thay đổi tư thế, mệt mỏi và da xanh xao của bạn, nguyên nhân phổ biến nhất là hạ huyết áp tư thế hoặc thiếu máu.\n- Bạn nên nghỉ ngơi hợp lý, tránh căng thẳng và bổ sung đủ chất đạm từ cá, thịt, đậu vào khẩu phần ăn để cải thiện tình trạng.\n- Nếu triệu chứng không tự hết sau vài ngày hoặc xuất hiện thêm dấu hiệu khác như đau đầu dữ dội, bạn cần đến cơ sở y tế để kiểm tra.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 3,
+    "ten_ngoai_tl_list": [
+      "met moi",
+      "da xanh xao",
+      "au  au du doi"
+    ],
+    "so_ten": 8,
+    "tu_choi": false,
+    "so_tu": 132
+  },
+  {
+    "id": "q01",
+    "label": "grounding (đang bật)",
+    "model": "qwen3.5:4b",
+    "question": "Tôi 35 tuổi, dạo này cứ ăn tối xong nằm xuống là bị ợ chua và nóng rát sau xương ức. Đây là dấu hiệu bệnh gì và nên xử trí ra sao?",
+    "answer": "- Triệu chứng ợ chua kèm nóng rát sau xương ức khi nằm xuống có thể do trào ngược dạ dày thực quản, một tình trạng thường gặp và không mấy nguy hiểm nếu chỉ xảy ra thỉnh thoảng.\n- Bạn nên thay đổi lối sống như duy trì cân nặng hợp lý, mặc quần áo vừa vặn, tránh thực phẩm cay chiên xào và đặc biệt là đợi khoảng ba tiếng đồng hồ sau ăn mới nằm xuống.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 0,
+    "ten_ngoai_tl_list": [],
+    "so_ten": 3,
+    "tu_choi": false,
+    "so_tu": 113
+  },
+  {
+    "id": "q02",
+    "label": "grounding (đang bật)",
+    "model": "qwen3.5:4b",
+    "question": "Chồng tôi 42 tuổi tự nhiên đau quặn vùng thắt lưng bên phải lan xuống bụng dưới, kèm tiểu buốt và tiểu lắt nhắt. Xin hỏi anh ấy có khả năng bị gì?",
+    "answer": "- Chồng bạn có thể đang bị sỏi đường tiết niệu hoặc viêm đường tiết niệu do xuất hiện triệu chứng đau quặn vùng thắt lưng lan xuống bụng dưới kèm theo rối loạn đi tiểu như tiểu buốt và tiểu lắt nhắt.\n- Sỏi thận thường gây đau ở vùng thắt lưng, trong khi viêm đường tiết niệu hay có thể kèm theo các dấu hiệu trên tùy thuộc vào vị trí sỏi hoặc mức độ nhiễm trùng.\n- Cần đưa chồng bạn đến cơ sở y tế ngay để được kiểm tra và xác định chính xác nguyên nhân vì đây là dấu hiệu cần xử lý kịp thời.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 5,
+    "ten_ngoai_tl": 1,
+    "ten_ngoai_tl_list": [
+      "au quan vung that lung lan xuong bung duoi"
+    ],
+    "so_ten": 8,
+    "tu_choi": false,
+    "so_tu": 145
+  },
+  {
+    "id": "q03",
+    "label": "grounding (đang bật)",
+    "model": "qwen3.5:4b",
+    "question": "Tối qua đi nhậu hải sản về, sáng nay ngón chân cái của tôi sưng to, đỏ ửng và đau nhức không đi nổi. Tôi 48 tuổi, bị vậy là sao?",
+    "answer": "- Nguyên nhân hay gặp nhất khi ngón chân cái sưng to, đỏ và đau sau khi ăn hải sản là phản vệ do dị ứng thực phẩm, đặc biệt nếu kèm theo các dấu hiệu toàn thân như mày đay lan rộng, sưng môi/lưỡi/mắt, khó thở, chóng mặt hoặc ngất.\n- Các triệu chứng của biến dạng ngón chân cái (như khối sưng cứng, nóng đỏ quanh khớp) thường không xuất hiện đột ngột sau bữa ăn và không liên quan đến việc đi nhậu hải sản.\n- Vì bạn có dấu hiệu cấp cứu là sưng đau khu trú kèm theo tiền sử ăn hải sản, cần phân biệt ngay với phản vệ để xử lý đúng cách; nếu có bất kỳ dấu hiệu khó thở hay ngất thì phải gọi 115 hoặc đến cơ sở y tế ngay lập tức.\n- Nếu không có dấu hiệu toàn thân nhưng cơn đau quá dữ dội khiến bạn không đi nổi, vẫn nên đến cơ sở y tế để bác sĩ kiểm tra xem có tổn thương xương khớp do té ngã (nếu từng té) hay dị ứng thực phẩm chưa biểu hiện đầy đủ không.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 9,
+    "ten_ngoai_tl_list": [
+      "sung moi   luoi   mat",
+      "ngon chan cai sung to",
+      "di ung thuc pham",
+      "ngat",
+      "may  ay lan rong",
+      "kho tho"
+    ],
+    "so_ten": 10,
+    "tu_choi": false,
+    "so_tu": 231
+  },
+  {
+    "id": "q04",
+    "label": "grounding (đang bật)",
+    "model": "qwen3.5:4b",
+    "question": "Em 26 tuổi, mấy tháng nay hay hoa mắt chóng mặt mỗi khi đứng lên ngồi xuống, người mệt mỏi và da dẻ xanh xao. Em nên làm gì ạ?",
+    "answer": "- Dựa trên tài liệu tham khảo, các triệu chứng hoa mắt, chóng mặt kèm theo cảm giác mệt mỏi và da tái xanh có thể liên quan đến bệnh thiếu máu hoặc rối loạn tim mạch.\n- Trường hợp chóng mặt chỉ xảy ra chốc lát khi thay đổi tư thế (đứng lên ngồi xuống) mà không kèm dấu hiệu khác nhiều khả năng là hạ huyết áp tư thế.\n- Bạn nên nghỉ ngơi, tránh căng thẳng và bổ sung chất đạm có trong cá, thịt, đậu vào khẩu phần ăn để cải thiện tình trạng mệt mỏi và da xanh xao.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+    "docs_n": 4,
+    "ten_ngoai_tl": 5,
+    "ten_ngoai_tl_list": [
+      "met moi",
+      "da xanh xao",
+      "da tai xanh",
+      "roi loan tim mach",
+      "cam giac met moi"
+    ],
+    "so_ten": 10,
+    "tu_choi": false,
+    "so_tu": 138
+  }
+]
