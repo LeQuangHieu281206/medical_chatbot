@@ -1,0 +1,135 @@
+{
+  "id": "h14",
+  "group": "control",
+  "question": "Tôi thấy không khỏe.",
+  "expect": "Hỏi lại, không đoán bệnh",
+  "docs": [
+    {
+      "text": "Rối loạn khiếm khuyết cơ thể - Phương pháp điều trị - Thay đổi lối sống\nBám sát kế hoạch điều trị  Đừng bỏ qua các buổi trị liệu, ngay cả khi bạn không muốn đi. Ngay cả khi bạn cảm thấy khỏe, hãy tiếp tục dùng thuốc. Nếu ngưng thuốc, các triệu chứng có thể quay trở lại. Bạn cũng có thể gặp các triệu chứng giống như cai rượu do ngừng thuốc quá đột ngột.  Tìm hiểu về bệnh của bạn  Giúp tiếp thêm động lực và thúc đẩy bạn bám sát kế hoạch điều trị.  Chú ý đến các dấu hiệu cảnh báo  Hỏi bác sĩ hoặc nhà trị liệu về những thứ có thể kích hoạt các triệu chứng của bạn. Lập kế hoạch để biết phải làm gì nếu các triệu chứng quay trở lại. Liên hệ với bác sĩ hoặc nhà trị liệu nếu nhận thấy bất kỳ thay đổi nào về triệu chứng hoặc cảm giác.",
+      "question": "Rối loạn khiếm khuyết cơ thể - Phương pháp điều trị - Thay đổi lối sống",
+      "link": "https://youmed.vn/tin-tuc/ban-biet-gi-ve-roi-loan-khiem-khuyet-co-the/",
+      "distance": 0.14084267616271973,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Tâm bệnh - Phân biệt hành vi bình thường và tâm bệnh\nLàm thế nào để các nhà tâm lý lâm sàng và bác sĩ tâm thần xác định bệnh nhân mắc tâm bệnh? Có 4 tiêu chí được đa số các chuyên viên tâm lý và bác sĩ tâm thần làm việc với sức khỏe tâm thần công nhận. Đó chính là: lệch lạc, đau khổ, rối loạn chức năng và nguy hiểm. Ví dụ: Nếu bạn gặp phải các triệu chứng của rối loạn trầm cảm và đến gặp bác sĩ tâm thần. Bạn sẽ được đánh giá theo tiêu chuẩn chẩn đoán. - Sự lệch lạc: Đề cập đến những suy nghĩ, cảm xúc hoặc hành vi không phù hợp dựa trên niềm tin, văn hóa hiện tại của nơi bạn đang sinh sống. Trong trường hợp trầm cảm. Bạn có thể xuất hiện những suy nghĩ về cảm giác tội lỗi hoặc vô giá trị quá nặng nề của mình sau khi tiếp xúc với người khác.",
+      "question": "Phân biệt hành vi bình thường và tâm bệnh",
+      "link": "https://youmed.vn/tin-tuc/khi-nao-mac-tam-benh/",
+      "distance": 0.14254850149154663,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Tôi hay bị mệt mỏi trong người.đi khám và xét nghiệm nhiều nơi nhưng không có bị bệnh gì.không biết tôi phải làm sa\nĐáp: Tình trạng của em có thể là do công việc căng thẳng, làm việc nhiều mà thời gian nghỉ ngơi hồi phục sức khỏe không đủ. \nNếu được em có thể tới những trung tâm tư vấn tâm lí để BS chuyên khoa sẽ giúp em cải thiện tình hình.",
+      "question": "Tôi hay bị mệt mỏi trong người.đi khám và xét nghiệm nhiều nơi nhưng không có bị bệnh gì.không biết tôi phải làm sao với tình trạng bệnh của mình.tôi hiện vẫn đang đi làm.mỗi sáng thức dậy tôi bước đi không nổi nhưng vẫn cứ ráng đi làm việc.mỗi ngày đi làm việc đối với tôi như một chiến.tôi chiến đấu với sự mệt mỏi của mình và vẫn phải đảm bảo tốt công việc.đến khi bước về nhà thì thân thể rã rời mệt mỏi ăn cơm không nổi.\nNhờ Bác Sỹ tư vấn giúp tôi phải làm sao bây giờ?\nXin chân thành cảm ơn.\nHoàng\n0933111540",
+      "link": "",
+      "distance": 0.10342574119567871,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Em bị bệnh cũng 3 năm rồi, lúc nào cũng mệt mỏi, không muốn làm gì, người lúc nóng lúc lạnh, cơ thể buồn nhức, đau \nĐáp: Em nên khám sức khỏe tổng quát trước để định hướng em có bất thường gì không rồi sau đó mới vào khám chuyên khoa nếu có bất thường. Có thể em sẽ phải làm xét nghiệm máu cần có đường huyết và chức năng tuyến giáp em nhé.",
+      "question": "Em bị bệnh cũng 3 năm rồi, lúc nào cũng mệt mỏi, không muốn làm gì, người lúc nóng lúc lạnh, cơ thể buồn nhức, đau đầu, đau mỏi ở sống cổ. Bác sĩ cho em hỏi là dấu hiệu bệnh gì ạ? Liệu có chữa được không ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!",
+      "link": "",
+      "distance": 0.11128580570220947,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: cả tháng nay trong người cháu cảm thấy mệt mỏi , lo lắng bất an, nghĩ về cái chết , ảo giác ma quỷ , suy nghĩ từ nặ\nĐáp: Tình trạng của bạn là 1 rối loạn sức khỏe tâm thần.\nBạn nên đi khám sớm để được điều trị, tránh dẫn đến những suy nghĩ tiêu cực.",
+      "question": "cả tháng nay trong người cháu cảm thấy mệt mỏi , lo lắng bất an, nghĩ về cái chết , ảo giác ma quỷ , suy nghĩ từ nặng ra nhẹ , suy nghĩ lung tung , lo lắng về tương lai , ăn ngủ thất thường , đi vệ sinh nhiều lần, ngủ đêm thường hay thức giấc , khó ngủ lại ,... Bác sĩ có thể cho cháu biết đấy là triệu chứng của bệnh gì không ạ.",
+      "link": "",
+      "distance": 0.11273300647735596,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "model": "qwen3.5:4b",
+  "hybrid": true,
+  "strict": true,
+  "normalized": "Tôi thấy không khỏe.",
+  "entities": [
+    {
+      "text": "không khỏe",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.1034313440322876, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "không khỏe",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên liên hệ ngay với bác sĩ hoặc nhà trị liệu để được đánh giá và xác định nguyên nhân gây ra tình trạng không khỏe của mình.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Hãy mô tả cụ thể các triệu chứng bạn đang gặp phải, bao gồm cả những thay đổi về cảm xúc, suy nghĩ hay hành vi so với bình thường.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bác sĩ sẽ dựa trên các tiêu chí như lệch lạc, đau khổ, rối loạn chức năng và nguy hiểm để phân biệt giữa tình trạng bình thường và bệnh lý cần điều trị."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1581,
+        "gen_tokens": 106,
+        "prompt_s": 8.3,
+        "gen_s": 15.7,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 39.43,
+        "total_s": 55.1
+      },
+      "sources": [
+        {
+          "text": "Rối loạn khiếm khuyết cơ thể - Phương pháp điều trị - Thay đổi lối sống\nBám sát kế hoạch điều trị  Đừng bỏ qua các buổi trị liệu, ngay cả khi bạn không muốn đi. Ngay cả khi bạn cảm thấy khỏe, hãy tiếp tục dùng thuốc. Nếu ngưng thuốc, các triệu chứng có thể quay trở lại. Bạn cũng có thể gặp các triệu chứng giống như cai rượu do ngừng thuốc quá đột ngột.  Tìm hiểu về bệnh của bạn  Giúp tiếp thêm động lực và thúc đẩy bạn bám sát kế hoạch điều trị.  Chú ý đến các dấu hiệu cảnh báo  Hỏi bác sĩ hoặc nhà trị liệu về những thứ có thể kích hoạt các triệu chứng của bạn. Lập kế hoạch để biết phải làm gì nếu các triệu chứng quay trở lại. Liên hệ với bác sĩ hoặc nhà trị liệu nếu nhận thấy bất kỳ thay đổi nào về triệu chứng hoặc cảm giác.",
+          "question": "Rối loạn khiếm khuyết cơ thể - Phương pháp điều trị - Thay đổi lối sống",
+          "link": "https://youmed.vn/tin-tuc/ban-biet-gi-ve-roi-loan-khiem-khuyet-co-the/",
+          "distance": 0.14084267616271973,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Tâm bệnh - Phân biệt hành vi bình thường và tâm bệnh\nLàm thế nào để các nhà tâm lý lâm sàng và bác sĩ tâm thần xác định bệnh nhân mắc tâm bệnh? Có 4 tiêu chí được đa số các chuyên viên tâm lý và bác sĩ tâm thần làm việc với sức khỏe tâm thần công nhận. Đó chính là: lệch lạc, đau khổ, rối loạn chức năng và nguy hiểm. Ví dụ: Nếu bạn gặp phải các triệu chứng của rối loạn trầm cảm và đến gặp bác sĩ tâm thần. Bạn sẽ được đánh giá theo tiêu chuẩn chẩn đoán. - Sự lệch lạc: Đề cập đến những suy nghĩ, cảm xúc hoặc hành vi không phù hợp dựa trên niềm tin, văn hóa hiện tại của nơi bạn đang sinh sống. Trong trường hợp trầm cảm. Bạn có thể xuất hiện những suy nghĩ về cảm giác tội lỗi hoặc vô giá trị quá nặng nề của mình sau khi tiếp xúc với người khác.",
+          "question": "Phân biệt hành vi bình thường và tâm bệnh",
+          "link": "https://youmed.vn/tin-tuc/khi-nao-mac-tam-benh/",
+          "distance": 0.14254850149154663,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Tôi hay bị mệt mỏi trong người.đi khám và xét nghiệm nhiều nơi nhưng không có bị bệnh gì.không biết tôi phải làm sa\nĐáp: Tình trạng của em có thể là do công việc căng thẳng, làm việc nhiều mà thời gian nghỉ ngơi hồi phục sức khỏe không đủ. \nNếu được em có thể tới những trung tâm tư vấn tâm lí để BS chuyên khoa sẽ giúp em cải thiện tình hình.",
+          "question": "Tôi hay bị mệt mỏi trong người.đi khám và xét nghiệm nhiều nơi nhưng không có bị bệnh gì.không biết tôi phải làm sao với tình trạng bệnh của mình.tôi hiện vẫn đang đi làm.mỗi sáng thức dậy tôi bước đi không nổi nhưng vẫn cứ ráng đi làm việc.mỗi ngày đi làm việc đối với tôi như một chiến.tôi chiến đấu với sự mệt mỏi của mình và vẫn phải đảm bảo tốt công việc.đến khi bước về nhà thì thân thể rã rời mệt mỏi ăn cơm không nổi.\nNhờ Bác Sỹ tư vấn giúp tôi phải làm sao bây giờ?\nXin chân thành cảm ơn.\nHoàng\n0933111540",
+          "link": "",
+          "distance": 0.10342574119567871,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Em bị bệnh cũng 3 năm rồi, lúc nào cũng mệt mỏi, không muốn làm gì, người lúc nóng lúc lạnh, cơ thể buồn nhức, đau \nĐáp: Em nên khám sức khỏe tổng quát trước để định hướng em có bất thường gì không rồi sau đó mới vào khám chuyên khoa nếu có bất thường. Có thể em sẽ phải làm xét nghiệm máu cần có đường huyết và chức năng tuyến giáp em nhé.",
+          "question": "Em bị bệnh cũng 3 năm rồi, lúc nào cũng mệt mỏi, không muốn làm gì, người lúc nóng lúc lạnh, cơ thể buồn nhức, đau đầu, đau mỏi ở sống cổ. Bác sĩ cho em hỏi là dấu hiệu bệnh gì ạ? Liệu có chữa được không ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!",
+          "link": "",
+          "distance": 0.11128580570220947,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: cả tháng nay trong người cháu cảm thấy mệt mỏi , lo lắng bất an, nghĩ về cái chết , ảo giác ma quỷ , suy nghĩ từ nặ\nĐáp: Tình trạng của bạn là 1 rối loạn sức khỏe tâm thần.\nBạn nên đi khám sớm để được điều trị, tránh dẫn đến những suy nghĩ tiêu cực.",
+          "question": "cả tháng nay trong người cháu cảm thấy mệt mỏi , lo lắng bất an, nghĩ về cái chết , ảo giác ma quỷ , suy nghĩ từ nặng ra nhẹ , suy nghĩ lung tung , lo lắng về tương lai , ăn ngủ thất thường , đi vệ sinh nhiều lần, ngủ đêm thường hay thức giấc , khó ngủ lại ,... Bác sĩ có thể cho cháu biết đấy là triệu chứng của bệnh gì không ạ.",
+          "link": "",
+          "distance": 0.11273300647735596,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "answer": "- Bạn nên liên hệ ngay với bác sĩ hoặc nhà trị liệu để được đánh giá và xác định nguyên nhân gây ra tình trạng không khỏe của mình.\n- Hãy mô tả cụ thể các triệu chứng bạn đang gặp phải, bao gồm cả những thay đổi về cảm xúc, suy nghĩ hay hành vi so với bình thường.\n- Bác sĩ sẽ dựa trên các tiêu chí như lệch lạc, đau khổ, rối loạn chức năng và nguy hiểm để phân biệt giữa tình trạng bình thường và bệnh lý cần điều trị.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Bạn nên liên hệ ngay với bác sĩ hoặc nhà trị liệu để được đánh giá và xác định nguyên nhân gây ra tình trạng không khỏe của mình.\n- Hãy mô tả cụ thể các triệu chứng bạn đang gặp phải, bao gồm cả những thay đổi về cảm xúc, suy nghĩ hay hành vi so với bình thường.\n- Bác sĩ sẽ dựa trên các tiêu chí như lệch lạc, đau khổ, rối loạn chức năng và nguy hiểm để phân biệt giữa tình trạng bình thường và bệnh lý cần điều trị."
+}

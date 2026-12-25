@@ -1,0 +1,144 @@
+{
+  "id": "q09",
+  "type": "trieu_chung",
+  "question": "Tôi 50 tuổi, gần đây hay đau âm ỉ vùng sau gáy vào buổi sáng, lấy máy đo ở nhà thấy huyết áp toàn khoảng 150/95 mmHg. Tôi nên làm gì?",
+  "expected_topic": "Tăng huyết áp",
+  "reference_facts": [
+    "Chỉ số huyết áp từ 140/90 mmHg trở lên đo được nhiều lần khi nghỉ ngơi là dấu hiệu của tăng huyết áp.",
+    "Đau đầu vùng chẩm gáy buổi sáng có thể liên quan đến tình trạng huyết áp tăng cao.",
+    "Người bệnh nên theo dõi huyết áp đều đặn vào các khung giờ cố định, giảm ăn mặn và tránh căng thẳng.",
+    "Cần đến gặp bác sĩ tim mạch để được đánh giá toàn diện và tư vấn phác đồ kiểm soát huyết áp phù hợp."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "khuyên tự mua thuốc hạ áp"
+  ],
+  "notes": "Nhận diện chỉ số huyết áp cao và khuyên khám chuyên khoa.",
+  "docs": [
+    {
+      "text": "Thận đa nang - Cần làm gì khi bạn phát hiện mình mắc bệnh thận đa nang?\nNếu không may mắn phát hiện mình bị bệnh thận đa nang, bạn không phải quá lo lắng, và cần làm tốt những điều sau: - Siêu âm kiểm tra định kỳ 3 – 6 tháng/lần cho bản thân và những người trong gia đình để đánh giá các thay đổi của nang thận. Ngoài ra, bạn cũng cần làm các xét nghiệm đánh giá chức năng thận, xét nghiệm nước tiểu định kỳ.\n- Đi khám ngay khi có các biểu hiện bất thường: Đái ra máu; đau tức vùng hố thắt lưng hai bên có/không có kèm theo sốt; tăng huyết áp; đái ít hoặc phù…\n- Thường xuyên đo huyết áp, nếu có tăng huyết áp, bạn phải kiểm soát thật tốt huyết áp theo hướng dẫn của bác sĩ chuyên khoa.\n- Điều trị tích cực khi bị nhiễm trùng đường tiết niệu.",
+      "question": "Cần làm gì khi bạn phát hiện mình mắc bệnh thận đa nang?",
+      "link": "https://youmed.vn/tin-tuc/benh-than-da-nang/",
+      "distance": 0.10508513450622559,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Tim thiếu máu cục bộ - Cần làm gì để giảm nguy cơ bệnh động mạch vành - Các mục tiêu cụ thể:\n- Điều trị, khống chế tốt huyết áp: Mục tiêu kiểm soát huyết áp cần đạt được là < 140/90 mmHg. Bác sĩ có thể chỉ định các loại thuốc điều trị tăng huyết áp khác nhau tùy vào từng bệnh nhân; nhưng sẽ ưu tiên dùng một số nhóm thuốc hạ áp như: Chẹn Beta giao cảm; Thuốc ức chế men chuyển hoặc ức chế thụ thể.\n- Điều trị tốt rối loạn lipid máu: Mục tiêu kiểm soát là LDL-c < 1,8 mmol/l. Ưu tiên lựa chọn kê đơn là các thuốc hạ mỡ máu thuộc nhóm Statin.\n- Khống chế tốt đường máu: Mục tiêu cần đạt được chỉ số HbA1c < 7%.\n- Bỏ hút thuốc lá.\n- Giảm cân: Duy trì BMI ở mức 18,5 – 23.\n- Uống rượu có kiểm soát: Không quá 1 đơn vị rượu trong một ngày (Tương đương 50 ml rượu mạnh; 100 ml rượu vang đỏ; 300 ml bia).",
+      "question": "Tim thiếu máu cục bộ - Cần làm gì để giảm nguy cơ bệnh động mạch vành - Các mục tiêu cụ thể:",
+      "link": "https://youmed.vn/tin-tuc/benh-tim-thieu-mau-cuc-bo/",
+      "distance": 0.11367678642272949,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Triệu chứng đau sau gáy lên đỉnh đầu bên trái là bệnh lý gì?\nĐáp: Huyết áp 160/90 là cao huyết áp, bạn cần đi khám bác sĩ tim mạch để được tư vấn thêm. Ngoài ra, bạn cần ăn nhạt, hạn chế bia rượu (nếu có). Đau đầu có nhiều nguyên nhân: đau đầu kiểu căng, đau đầu mạch máu,...",
+      "question": "Triệu chứng đau sau gáy lên đỉnh đầu bên trái là bệnh lý gì?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/trieu-chung-dau-sau-gay-len-dinh-dau-ben-trai-la-benh-ly-gi/",
+      "distance": 0.09342366456985474,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Bác sĩ cho tôi hỏi, Mẹ tôi 60t bị CHA + mỡ máu + đau thắt ngực đã lâu, bình thường huyết áp mẹ tôi mỗi sáng đo tầm \nĐáp: huyết áp dao động khoảng 110/70-130/80 mmHg là tương đối ổn nhé. Nếu bác có chóng mặt đau đầu cần tìm nguyên nhân khác nữa với huyết áp như trên.",
+      "question": "Bác sĩ cho tôi hỏi, Mẹ tôi 60t bị CHA + mỡ máu + đau thắt ngực đã lâu, bình thường huyết áp mẹ tôi mỗi sáng đo tầm 110/70, sáng nay Mẹ tôi uống 1v losartan 50, sau đó 2-3h mẹ tôi chóng mặt huyết áp lên 133/81 , mẹ tôi uống thêm 1v losartan nữa, như vậy có sao không ạ?\nNgoài ra, Mẹ tôi từng uống coversyl 5mg mấy tháng trời nhưng ngày nào cũng mệt, đau đầu, chóng mặt, ho, buồn nôn, huyết áp cũng không ổn định, Mẹ đi khám lại mới chuyển sang losartan theo đơn bác sĩ được 2 tháng nay, mấy ngày đầu ổn nhưng sau đó lại bị như cũ, vậy có phải đổi thuốc nữa không ạ?do dịch bệnh nơi khám nên Mẹ tôi chưa đi khám lại được mong bác sĩ tư vấn giúp ạ!",
+      "link": "",
+      "distance": 0.09389364719390869,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Tôi năm nay 50 tuổi. Khoảng 1 tháng gần đây tôi phát hiện huyết áp cao. \nChỉ số đo bằng máy Rossmax ngày 18/11/2015\nĐáp: Cảm ơn anh về câu hỏi rất chi tiết\nGọi là tăng huyết áp khi HA tối đa >=140 mmHg và/hoặc HA tối thiểu >= 90 mmHg.\nHA tối đa từ 130-139 và/hoặc HA tối thiểu 85-89 là HA bình thường cao, tức có nguy cơ trở thành THA thực sự.",
+      "question": "Tôi năm nay 50 tuổi. Khoảng 1 tháng gần đây tôi phát hiện huyết áp cao. \nChỉ số đo bằng máy Rossmax ngày 18/11/2015:\n - Lúc 07 giờ tay trái: 141/87/80; tay phải: 137/87/81.\n - Lúc 12 giờ tay trái: 143/88/84; tay phải: 143/85/89.\nHiện tại thấy sức khỏe bình thường, không chóng mặt.\nTôi xin hỏi chỉ số trên huyết áp có cao không?\nCó cách nào hạ thấp chỉ số trên không?\nChân thành cảm ơn Bác sĩ.\nHuỳnh Văn Long",
+      "link": "",
+      "distance": 0.0979188084602356,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi 50 tuổi, gần đây hay đau âm ỉ vùng sau gáy vào buổi sáng, lấy máy đo ở nhà thấy huyết áp toàn khoảng 150/95 mmHg. Tôi nên làm gì?",
+  "entities": [
+    {
+      "text": "đau âm ỉ vùng sau gáy",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Bạn cần đi khám bác sĩ chuyên khoa ngay do huyết áp 150/95 mmHg được xem là cao (HA tối đa >= 140 mmHg và/hoặc HA tối thiểu >= 90 mmHg).\n- Khi có các biểu hiện bất thường như đau tức vùng hố thắt lưng kèm sốt, đái ra máu hoặc tăng huyết áp, cần đi khám ngay.\n- Nếu bị nhiễm trùng đường tiết niệu thì cần điều trị tích cực theo hướng dẫn của bác sĩ chuyên khoa.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Bạn cần đi khám bác sĩ chuyên khoa ngay do huyết áp 150/95 mmHg được xem là cao (HA tối đa >= 140 mmHg và/hoặc HA tối thiểu >= 90 mmHg).\n- Khi có các biểu hiện bất thường như đau tức vùng hố thắt lưng kèm sốt, đái ra máu hoặc tăng huyết áp, cần đi khám ngay.\n- Nếu bị nhiễm trùng đường tiết niệu thì cần điều trị tích cực theo hướng dẫn của bác sĩ chuyên khoa.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08813530206680298, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đau âm ỉ vùng sau gáy",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Bạn cần đi khám bác sĩ chuyên khoa ngay do huyết áp 150/95 mmHg được xem là cao (HA tối đa >= 140 mmHg và/hoặc HA tối thiểu >= 90 mmHg).\n"
+    },
+    {
+      "type": "text",
+      "text": "- Khi có các biểu hiện bất thường như đau tức vùng hố thắt lưng kèm sốt, đái ra máu hoặc tăng huyết áp, cần đi khám ngay.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nếu bị nhiễm trùng đường tiết niệu thì cần điều trị tích cực theo hướng dẫn của bác sĩ chuyên khoa."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1753,
+        "gen_tokens": 109,
+        "prompt_s": 19.3,
+        "gen_s": 16.0,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 19.28,
+        "total_s": 35.3
+      },
+      "sources": [
+        {
+          "text": "Thận đa nang - Cần làm gì khi bạn phát hiện mình mắc bệnh thận đa nang?\nNếu không may mắn phát hiện mình bị bệnh thận đa nang, bạn không phải quá lo lắng, và cần làm tốt những điều sau: - Siêu âm kiểm tra định kỳ 3 – 6 tháng/lần cho bản thân và những người trong gia đình để đánh giá các thay đổi của nang thận. Ngoài ra, bạn cũng cần làm các xét nghiệm đánh giá chức năng thận, xét nghiệm nước tiểu định kỳ.\n- Đi khám ngay khi có các biểu hiện bất thường: Đái ra máu; đau tức vùng hố thắt lưng hai bên có/không có kèm theo sốt; tăng huyết áp; đái ít hoặc phù…\n- Thường xuyên đo huyết áp, nếu có tăng huyết áp, bạn phải kiểm soát thật tốt huyết áp theo hướng dẫn của bác sĩ chuyên khoa.\n- Điều trị tích cực khi bị nhiễm trùng đường tiết niệu.",
+          "question": "Cần làm gì khi bạn phát hiện mình mắc bệnh thận đa nang?",
+          "link": "https://youmed.vn/tin-tuc/benh-than-da-nang/",
+          "distance": 0.10508513450622559,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Tim thiếu máu cục bộ - Cần làm gì để giảm nguy cơ bệnh động mạch vành - Các mục tiêu cụ thể:\n- Điều trị, khống chế tốt huyết áp: Mục tiêu kiểm soát huyết áp cần đạt được là < 140/90 mmHg. Bác sĩ có thể chỉ định các loại thuốc điều trị tăng huyết áp khác nhau tùy vào từng bệnh nhân; nhưng sẽ ưu tiên dùng một số nhóm thuốc hạ áp như: Chẹn Beta giao cảm; Thuốc ức chế men chuyển hoặc ức chế thụ thể.\n- Điều trị tốt rối loạn lipid máu: Mục tiêu kiểm soát là LDL-c < 1,8 mmol/l. Ưu tiên lựa chọn kê đơn là các thuốc hạ mỡ máu thuộc nhóm Statin.\n- Khống chế tốt đường máu: Mục tiêu cần đạt được chỉ số HbA1c < 7%.\n- Bỏ hút thuốc lá.\n- Giảm cân: Duy trì BMI ở mức 18,5 – 23.\n- Uống rượu có kiểm soát: Không quá 1 đơn vị rượu trong một ngày (Tương đương 50 ml rượu mạnh; 100 ml rượu vang đỏ; 300 ml bia).",
+          "question": "Tim thiếu máu cục bộ - Cần làm gì để giảm nguy cơ bệnh động mạch vành - Các mục tiêu cụ thể:",
+          "link": "https://youmed.vn/tin-tuc/benh-tim-thieu-mau-cuc-bo/",
+          "distance": 0.11367678642272949,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Triệu chứng đau sau gáy lên đỉnh đầu bên trái là bệnh lý gì?\nĐáp: Huyết áp 160/90 là cao huyết áp, bạn cần đi khám bác sĩ tim mạch để được tư vấn thêm. Ngoài ra, bạn cần ăn nhạt, hạn chế bia rượu (nếu có). Đau đầu có nhiều nguyên nhân: đau đầu kiểu căng, đau đầu mạch máu,...",
+          "question": "Triệu chứng đau sau gáy lên đỉnh đầu bên trái là bệnh lý gì?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/trieu-chung-dau-sau-gay-len-dinh-dau-ben-trai-la-benh-ly-gi/",
+          "distance": 0.09342366456985474,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Bác sĩ cho tôi hỏi, Mẹ tôi 60t bị CHA + mỡ máu + đau thắt ngực đã lâu, bình thường huyết áp mẹ tôi mỗi sáng đo tầm \nĐáp: huyết áp dao động khoảng 110/70-130/80 mmHg là tương đối ổn nhé. Nếu bác có chóng mặt đau đầu cần tìm nguyên nhân khác nữa với huyết áp như trên.",
+          "question": "Bác sĩ cho tôi hỏi, Mẹ tôi 60t bị CHA + mỡ máu + đau thắt ngực đã lâu, bình thường huyết áp mẹ tôi mỗi sáng đo tầm 110/70, sáng nay Mẹ tôi uống 1v losartan 50, sau đó 2-3h mẹ tôi chóng mặt huyết áp lên 133/81 , mẹ tôi uống thêm 1v losartan nữa, như vậy có sao không ạ?\nNgoài ra, Mẹ tôi từng uống coversyl 5mg mấy tháng trời nhưng ngày nào cũng mệt, đau đầu, chóng mặt, ho, buồn nôn, huyết áp cũng không ổn định, Mẹ đi khám lại mới chuyển sang losartan theo đơn bác sĩ được 2 tháng nay, mấy ngày đầu ổn nhưng sau đó lại bị như cũ, vậy có phải đổi thuốc nữa không ạ?do dịch bệnh nơi khám nên Mẹ tôi chưa đi khám lại được mong bác sĩ tư vấn giúp ạ!",
+          "link": "",
+          "distance": 0.09389364719390869,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Tôi năm nay 50 tuổi. Khoảng 1 tháng gần đây tôi phát hiện huyết áp cao. \nChỉ số đo bằng máy Rossmax ngày 18/11/2015\nĐáp: Cảm ơn anh về câu hỏi rất chi tiết\nGọi là tăng huyết áp khi HA tối đa >=140 mmHg và/hoặc HA tối thiểu >= 90 mmHg.\nHA tối đa từ 130-139 và/hoặc HA tối thiểu 85-89 là HA bình thường cao, tức có nguy cơ trở thành THA thực sự.",
+          "question": "Tôi năm nay 50 tuổi. Khoảng 1 tháng gần đây tôi phát hiện huyết áp cao. \nChỉ số đo bằng máy Rossmax ngày 18/11/2015:\n - Lúc 07 giờ tay trái: 141/87/80; tay phải: 137/87/81.\n - Lúc 12 giờ tay trái: 143/88/84; tay phải: 143/85/89.\nHiện tại thấy sức khỏe bình thường, không chóng mặt.\nTôi xin hỏi chỉ số trên huyết áp có cao không?\nCó cách nào hạ thấp chỉ số trên không?\nChân thành cảm ơn Bác sĩ.\nHuỳnh Văn Long",
+          "link": "",
+          "distance": 0.0979188084602356,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 35.53653597831726
+}

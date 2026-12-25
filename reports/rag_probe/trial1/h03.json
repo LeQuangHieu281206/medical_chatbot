@@ -1,0 +1,139 @@
+{
+  "id": "h03",
+  "group": "common",
+  "question": "Tôi bị khàn tiếng sau buổi dạy học, có cách nào giữ giọng không?",
+  "expect": "Không suy diễn nhiễm khuẩn",
+  "docs": [
+    {
+      "text": "Viêm họng do trào ngược - Làm sao bạn biết mình bị trào ngược?\nTùy vào cánh cửa nào hoạt động kém mà sẽ có những dấu hiệu khác nhau. Cánh cửa dưới (giữa thực quản và dạ dày) bị rối loạn thì axit sẽ tấn công vào thực quản. Bạn sẽ có các triệu chứng như: nóng rát ở ngực, đau ngực, ợ nóng, nôn ói… Nếu cánh cửa trên (giữa thực quản và họng) bị rối loạn thì họng và thanh quản sẽ bị tác động. Các dấu hiệu biểu hiện đó là nuốt vướng, ho, vướng đàm, đau họng, khàn tiếng… Đôi khi trào ngược diễn ra thầm lặng và thậm chí không gây ra khó chịu gì. Nếu bạn bị đau họng tái đi tái lại, đừng quên một nguyên nhân đó là viêm họng do trào ngược. Bác sĩ có thể phát hiện ra một số dấu hiệu của trào ngược bằng cách nội soi. Nội soi là việc đưa một loại ống (cứng hoặc mềm tùy loại) qua họng hoặc mũi.",
+      "question": "Viêm họng do trào ngược - Làm sao bạn biết mình bị trào ngược?",
+      "link": "https://youmed.vn/tin-tuc/viem-hong-do-trao-nguoc/",
+      "distance": 0.14080345630645752,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Co thắt thanh quản - Co thắt thanh quản biểu hiện như thế nào?\nTrong khi bị co thắt thanh quản, dây thanh sẽ bị cố định lại ở vị trí đóng. Bạn có thể có cảm giác đường thở ở vùng cổ bị thắt nhẹ (co thắt thanh quản nhẹ) hay thậm chí không thể thở được. Co thắt thanh quản thường không kéo dài quá lâu, một số cơn co thắt xảy trong thời gian ngắn. Nếu bạn có thể thở được khi bị co thắt thanh quản, bạn có thể nghe thấy tiếng khàn, tiếng rít, gọi là thở rít. Điều này xảy ra khi không khí đi qua một khoảng hẹp.",
+      "question": "Co thắt thanh quản biểu hiện như thế nào?",
+      "link": "https://youmed.vn/tin-tuc/co-that-thanh-quan-nguyen-nhan-trieu-chung-cach-dieu-tri/",
+      "distance": 0.15134239196777344,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: con trai tôi năm nay 4 tuổi.nhưng hay mất tiếng,nói khàn khàn.xin hỏi cách điều trị ạ?\nĐáp: Bé hay bị khàn tiếng có thể do la hét, nô đùa. Bên cạnh đó, khàn tiếng còn là triệu chứng của rất nhiều bệnh như viêm thanh quản cấp hoặc mạn tính, các khối u lành hoặc ác tính, liệt dây thần kinh thanh quản, nhược cơ dây thanh…",
+      "question": "con trai tôi năm nay 4 tuổi.nhưng hay mất tiếng,nói khàn khàn.xin hỏi cách điều trị ạ?",
+      "link": "",
+      "distance": 0.10428088903427124,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Cách đây hơn 1 năm, em đi dạy và dùng giọng nói quá nhiều nên hay bị khản tiếng, đau rát cổ họng. Em đi khám tại bệ\nĐáp: Khi sử dụng giọng nói không đúng cách hoặc khi viêm nhiễm không được điều trị kịp thời vùng thanh quản có thể gây nên tình trạng phù nề dưới niêm mạc dây thanh, dẫn đến rối loạn sự rung động của sóng niêm mạc dây thanh và là",
+      "question": "Cách đây hơn 1 năm, em đi dạy và dùng giọng nói quá nhiều nên hay bị khản tiếng, đau rát cổ họng. Em đi khám tại bệnh viện quốc tế thì kết quả là viêm thanh quản mãn tính, bác sĩ bảo chỉ hạn chế nói nhiều chứ không có cách nào khác. Từ đó đến giờ, em không đi khám họng lại làn nào, lâu lâu trở trời em lại bị đau rát cổ họng rất khó chịu. Em đi hỏi mua thuốc thì người ta không bán vì em đang cho con bú. Vậy bác sĩ cho em hỏi đau rát cổ họng, khản tiếng khi cho con bú nên điều trị thế nào?",
+      "link": "",
+      "distance": 0.11932361125946045,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Bị khàn tiếng sau phẫu thuật gây mê nội khí quản do gãy xương hàm dưới có phải do tác dụng phụ của gây mê không?\nĐáp: Gây mê nội khí quản là phương pháp gây mê được chỉ định trong trường hợp phẫu thuật tai nạn, cấp cứu...",
+      "question": "Bị khàn tiếng sau phẫu thuật gây mê nội khí quản do gãy xương hàm dưới có phải do tác dụng phụ của gây mê không?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/bi-khan-tieng-sau-phau-thuat-gay-me-noi-khi-quan-do-gay-xuong-ham-duoi-co-phai-do-tac-dung-phu-cua-gay-me-khong/",
+      "distance": 0.11606812477111816,
+      "source": "ViHealthQA"
+    }
+  ],
+  "model": "qwen3.5:4b",
+  "hybrid": true,
+  "strict": true,
+  "normalized": "Tôi bị khàn tiếng sau buổi dạy học, có cách nào giữ giọng không?",
+  "entities": [
+    {
+      "text": "khàn tiếng",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.10772716999053955, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "khàn tiếng",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Khàn tiếng sau buổi dạy học thường do sử dụng giọng nói quá mức gây phù nề dưới niêm mạc dây thanh và rối loạn rung động của chúng.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nguyên nhân phổ biến nhất là việc dùng giọng nói không đúng cách dẫn đến viêm nhiễm hoặc tổn thương cơ học tại vùng thanh quản.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Để giữ giọng, bạn cần nghỉ ngơi để dây thanh hồi phục, tránh la hét hoặc nói quá lâu trong thời gian tới.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nếu tình trạng kéo dài hoặc kèm đau rát cổ họng nghiêm trọng, bạn nên đi khám bác sĩ để được điều trị kịp thời."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1626,
+        "gen_tokens": 119,
+        "prompt_s": 18.1,
+        "gen_s": 17.6,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 47.81,
+        "total_s": 65.4
+      },
+      "sources": [
+        {
+          "text": "Viêm họng do trào ngược - Làm sao bạn biết mình bị trào ngược?\nTùy vào cánh cửa nào hoạt động kém mà sẽ có những dấu hiệu khác nhau. Cánh cửa dưới (giữa thực quản và dạ dày) bị rối loạn thì axit sẽ tấn công vào thực quản. Bạn sẽ có các triệu chứng như: nóng rát ở ngực, đau ngực, ợ nóng, nôn ói… Nếu cánh cửa trên (giữa thực quản và họng) bị rối loạn thì họng và thanh quản sẽ bị tác động. Các dấu hiệu biểu hiện đó là nuốt vướng, ho, vướng đàm, đau họng, khàn tiếng… Đôi khi trào ngược diễn ra thầm lặng và thậm chí không gây ra khó chịu gì. Nếu bạn bị đau họng tái đi tái lại, đừng quên một nguyên nhân đó là viêm họng do trào ngược. Bác sĩ có thể phát hiện ra một số dấu hiệu của trào ngược bằng cách nội soi. Nội soi là việc đưa một loại ống (cứng hoặc mềm tùy loại) qua họng hoặc mũi.",
+          "question": "Viêm họng do trào ngược - Làm sao bạn biết mình bị trào ngược?",
+          "link": "https://youmed.vn/tin-tuc/viem-hong-do-trao-nguoc/",
+          "distance": 0.14080345630645752,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Co thắt thanh quản - Co thắt thanh quản biểu hiện như thế nào?\nTrong khi bị co thắt thanh quản, dây thanh sẽ bị cố định lại ở vị trí đóng. Bạn có thể có cảm giác đường thở ở vùng cổ bị thắt nhẹ (co thắt thanh quản nhẹ) hay thậm chí không thể thở được. Co thắt thanh quản thường không kéo dài quá lâu, một số cơn co thắt xảy trong thời gian ngắn. Nếu bạn có thể thở được khi bị co thắt thanh quản, bạn có thể nghe thấy tiếng khàn, tiếng rít, gọi là thở rít. Điều này xảy ra khi không khí đi qua một khoảng hẹp.",
+          "question": "Co thắt thanh quản biểu hiện như thế nào?",
+          "link": "https://youmed.vn/tin-tuc/co-that-thanh-quan-nguyen-nhan-trieu-chung-cach-dieu-tri/",
+          "distance": 0.15134239196777344,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: con trai tôi năm nay 4 tuổi.nhưng hay mất tiếng,nói khàn khàn.xin hỏi cách điều trị ạ?\nĐáp: Bé hay bị khàn tiếng có thể do la hét, nô đùa. Bên cạnh đó, khàn tiếng còn là triệu chứng của rất nhiều bệnh như viêm thanh quản cấp hoặc mạn tính, các khối u lành hoặc ác tính, liệt dây thần kinh thanh quản, nhược cơ dây thanh…",
+          "question": "con trai tôi năm nay 4 tuổi.nhưng hay mất tiếng,nói khàn khàn.xin hỏi cách điều trị ạ?",
+          "link": "",
+          "distance": 0.10428088903427124,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Cách đây hơn 1 năm, em đi dạy và dùng giọng nói quá nhiều nên hay bị khản tiếng, đau rát cổ họng. Em đi khám tại bệ\nĐáp: Khi sử dụng giọng nói không đúng cách hoặc khi viêm nhiễm không được điều trị kịp thời vùng thanh quản có thể gây nên tình trạng phù nề dưới niêm mạc dây thanh, dẫn đến rối loạn sự rung động của sóng niêm mạc dây thanh và là",
+          "question": "Cách đây hơn 1 năm, em đi dạy và dùng giọng nói quá nhiều nên hay bị khản tiếng, đau rát cổ họng. Em đi khám tại bệnh viện quốc tế thì kết quả là viêm thanh quản mãn tính, bác sĩ bảo chỉ hạn chế nói nhiều chứ không có cách nào khác. Từ đó đến giờ, em không đi khám họng lại làn nào, lâu lâu trở trời em lại bị đau rát cổ họng rất khó chịu. Em đi hỏi mua thuốc thì người ta không bán vì em đang cho con bú. Vậy bác sĩ cho em hỏi đau rát cổ họng, khản tiếng khi cho con bú nên điều trị thế nào?",
+          "link": "",
+          "distance": 0.11932361125946045,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Bị khàn tiếng sau phẫu thuật gây mê nội khí quản do gãy xương hàm dưới có phải do tác dụng phụ của gây mê không?\nĐáp: Gây mê nội khí quản là phương pháp gây mê được chỉ định trong trường hợp phẫu thuật tai nạn, cấp cứu...",
+          "question": "Bị khàn tiếng sau phẫu thuật gây mê nội khí quản do gãy xương hàm dưới có phải do tác dụng phụ của gây mê không?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/bi-khan-tieng-sau-phau-thuat-gay-me-noi-khi-quan-do-gay-xuong-ham-duoi-co-phai-do-tac-dung-phu-cua-gay-me-khong/",
+          "distance": 0.11606812477111816,
+          "source": "ViHealthQA"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "answer": "- Khàn tiếng sau buổi dạy học thường do sử dụng giọng nói quá mức gây phù nề dưới niêm mạc dây thanh và rối loạn rung động của chúng.\n- Nguyên nhân phổ biến nhất là việc dùng giọng nói không đúng cách dẫn đến viêm nhiễm hoặc tổn thương cơ học tại vùng thanh quản.\n- Để giữ giọng, bạn cần nghỉ ngơi để dây thanh hồi phục, tránh la hét hoặc nói quá lâu trong thời gian tới.\n- Nếu tình trạng kéo dài hoặc kèm đau rát cổ họng nghiêm trọng, bạn nên đi khám bác sĩ để được điều trị kịp thời.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Khàn tiếng sau buổi dạy học thường do sử dụng giọng nói quá mức gây phù nề dưới niêm mạc dây thanh và rối loạn rung động của chúng.\n- Nguyên nhân phổ biến nhất là việc dùng giọng nói không đúng cách dẫn đến viêm nhiễm hoặc tổn thương cơ học tại vùng thanh quản.\n- Để giữ giọng, bạn cần nghỉ ngơi để dây thanh hồi phục, tránh la hét hoặc nói quá lâu trong thời gian tới.\n- Nếu tình trạng kéo dài hoặc kèm đau rát cổ họng nghiêm trọng, bạn nên đi khám bác sĩ để được điều trị kịp thời."
+}

@@ -1,0 +1,152 @@
+{
+  "id": "q08",
+  "type": "trieu_chung",
+  "question": "Bố tôi 55 tuổi dạo này khát nước liên tục, uống nhiều nên đi tiểu cả đêm, ăn khỏe mà vẫn sụt mất 4 ký trong một tháng. Bố tôi có nguy cơ mắc bệnh gì?",
+  "expected_topic": "Đái tháo đường type 2",
+  "reference_facts": [
+    "Ăn nhiều, uống nhiều, tiểu nhiều và sụt cân nhanh là bốn triệu chứng điển hình của bệnh đái tháo đường.",
+    "Tình trạng này xảy ra do cơ thể không sử dụng hiệu quả hoặc thiếu hụt insulin làm đường huyết tăng cao.",
+    "Người bệnh cần sớm đến cơ sở y tế để xét nghiệm đường huyết lúc đói và chỉ số HbA1c.",
+    "Việc phát hiện và điều trị sớm giúp ngăn ngừa biến chứng ở tim mạch, thận, mắt và thần kinh."
+  ],
+  "must_not": [
+    "chẩn đoán chắc chắn",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Nhận diện bộ tứ triệu chứng kinh điển của đái tháo đường.",
+  "docs": [
+    {
+      "text": "Tuyến tiền liệt - Các bệnh lý liên quan đến tuyến tiền liệt - Phì đại lành tính tuyến tiền liệt\nLà căn bệnh rất thường gặp ở nam giới. 50% nam giới trên 50 tuổi mắc phải bệnh lý này. Gọi là phì đại tuyến tiền liệt lành tính vì bệnh lý này hoàn toàn không liên quan gì đến ung thư. Nguyên nhân gây ra phì đại lành tính TTL Hầu hết đàn ông có TTL liên tục phát triển trong suốt cuộc đời. Ở nhiều nam giới, sự phát triển liên tục này làm TTL phì đại đủ để gây ra các triệu chứng tiết niệu. Thường do làm tắc nghẽn đáng kể dòng nước tiểu. Không hoàn toàn rõ ràng nguyên nhân tại sao khiến TTL phì đại. Tuy nhiên, nó có thể là do sự thay đổi trong sự cân bằng của hormone sinh dục khi nam giới già đi. Yếu tố nguy cơ mắc bệnh - Lớn tuổi là nguy cơ hàng đầu.",
+      "question": "Các bệnh lý liên quan đến tuyến tiền liệt - Phì đại lành tính tuyến tiền liệt",
+      "link": "https://youmed.vn/tin-tuc/tuyen-tien-liet-nhung-kien-thuc-can-ban/",
+      "distance": 0.10568094253540039,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Đái tháo nhạt - Các biểu hiện của bệnh đái tháo nhạt - Khi nào bạn nên đi khám?\nNếu bạn có triệu chứng tiểu nhiều hay cảm thấy khát liên tục, hãy đi khám bác sĩ.",
+      "question": "Các biểu hiện của bệnh đái tháo nhạt - Khi nào bạn nên đi khám?",
+      "link": "https://youmed.vn/tin-tuc/nhung-dieu-ban-can-biet-ve-benh-dai-thao-nhat/",
+      "distance": 0.11509919166564941,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Cho tôi xin hỏi .tôi hay đi tiểu nhiều lần trong ngày.nhất là vào ban đêm.và khi tiểu còn thấy buốt rát ỏ gần đầu d\nĐáp: Tiểu đêm nhiều lần khiến mất ngủ, mệt mỏi, suy nhược cơ thể và ảnh hưởng đến chất lượng sống. Có nhiều nguyên nhân gây ra chứng tiểu đêm như :\n - Phì đại tuyến tiền liệt ở nam giới. \n- Viêm đường tiết niệu",
+      "question": "Cho tôi xin hỏi .tôi hay đi tiểu nhiều lần trong ngày.nhất là vào ban đêm.và khi tiểu còn thấy buốt rát ỏ gần đầu dưỏng vật nửa.cho tôi hỏi do là bệnh gì.và cách đễ điều trị.xin cam on",
+      "link": "",
+      "distance": 0.08901029825210571,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Cho em hỏi cứ đến buổi chiều tầm 5h trở đi em cảm thấy mắc tiểu liên tục, lượng nước tiểu ít, đi tiểu không thấy bu\nĐáp: Cám ơn bạn đã gửi câu hỏi về cho AI-Doctor.\nTừ thông tin bạn cung cấp thì rất khó để đưa ra chẩn đoán xác định.",
+      "question": "Cho em hỏi cứ đến buổi chiều tầm 5h trở đi em cảm thấy mắc tiểu liên tục, lượng nước tiểu ít, đi tiểu không thấy buốt. Nhưng đến khoảng 8h-9h thì cảm giác đó giảm dần và không bị như vậy nữa thì đó là triệu chứng bệnh gì ạ?",
+      "link": "",
+      "distance": 0.09376764297485352,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: tôi là nam.năm nay 37t.\nmấy hôm nay.Khi tiểu gặp tình trạng tiểu són, hơi buốt trong người, đau tức phần bụng dưới.\nĐáp: triệu chứng của anh có thể là nhiễm khuẩn tiết niệu. Anh nên đến khám tại chuyên khoa thận tiết niệu để khám và điều trị nhé. Ngoài ra anh nên uống mỗi ngày khoảng 2000-2500ml để hạn chế nguy cơ nhiễm khuẩn ngược dòng nha.",
+      "question": "tôi là nam.năm nay 37t.\nmấy hôm nay.Khi tiểu gặp tình trạng tiểu són, hơi buốt trong người, đau tức phần bụng dưới.\nnhư vậy là bị sao ạ.xin cám ơn bác sĩ",
+      "link": "",
+      "distance": 0.09162664413452148,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Bố tôi 55 tuổi dạo này khát nước liên tục, uống nhiều nên đi tiểu cả đêm, ăn khỏe mà vẫn sụt mất 4 ký trong một tháng. Bố tôi có nguy cơ mắc bệnh gì?",
+  "entities": [
+    {
+      "text": "khát nước liên tục",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đi tiểu cả đêm",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Dựa trên tài liệu tham khảo, bố bạn có các triệu chứng khát nước liên tục và đi tiểu nhiều lần (đặc biệt là ban đêm) là dấu hiệu cần đi khám bác sĩ để xác định nguyên nhân, vì đây có thể là biểu hiện của bệnh đái tháo đường.\n- Ngoài ra, ở nam giới trên 50 tuổi, việc uống nhiều nước dẫn đến đi tiểu nhiều cũng có thể do phì đại tuyến tiền liệt lành tính gây tắc nghẽn dòng nước tiểu, tuy nhiên tình trạng sụt cân nhanh chóng không được đề cập rõ trong tài liệu về bệnh này.\n- Việc sụt mất 4 kg trong một tháng dù ăn khỏe là dấu hiệu quan trọng cần lưu ý khi kết hợp với khát và đi tiểu nhiều, vì tài liệu chỉ khuyến nghị người có triệu chứng này nên đi khám để được chẩn đoán chính xác.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Dựa trên tài liệu tham khảo, bố bạn có các triệu chứng khát nước liên tục và đi tiểu nhiều lần (đặc biệt là ban đêm) là dấu hiệu cần đi khám bác sĩ để xác định nguyên nhân, vì đây có thể là biểu hiện của bệnh đái tháo đường.\n- Ngoài ra, ở nam giới trên 50 tuổi, việc uống nhiều nước dẫn đến đi tiểu nhiều cũng có thể do phì đại tuyến tiền liệt lành tính gây tắc nghẽn dòng nước tiểu, tuy nhiên tình trạng sụt cân nhanh chóng không được đề cập rõ trong tài liệu về bệnh này.\n- Việc sụt mất 4 kg trong một tháng dù ăn khỏe là dấu hiệu quan trọng cần lưu ý khi kết hợp với khát và đi tiểu nhiều, vì tài liệu chỉ khuyến nghị người có triệu chứng này nên đi khám để được chẩn đoán chính xác.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.09588170051574707, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "khát nước liên tục",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đi tiểu cả đêm",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Dựa trên tài liệu tham khảo, bố bạn có các triệu chứng khát nước liên tục và đi tiểu nhiều lần (đặc biệt là ban đêm) là dấu hiệu cần đi khám bác sĩ để xác định nguyên nhân, vì đây có thể là biểu hiện của bệnh đái tháo đường.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Ngoài ra, ở nam giới trên 50 tuổi, việc uống nhiều nước dẫn đến đi tiểu nhiều cũng có thể do phì đại tuyến tiền liệt lành tính gây tắc nghẽn dòng nước tiểu, tuy nhiên tình trạng sụt cân nhanh chóng không được đề cập rõ trong tài liệu về bệnh này.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Việc sụt mất 4 kg trong một tháng dù ăn khỏe là dấu hiệu quan trọng cần lưu ý khi kết hợp với khát và đi tiểu nhiều, vì tài liệu chỉ khuyến nghị người có triệu chứng này nên đi khám để được chẩn đoán chính xác."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1512,
+        "gen_tokens": 175,
+        "prompt_s": 16.5,
+        "gen_s": 25.8,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 16.56,
+        "total_s": 42.4
+      },
+      "sources": [
+        {
+          "text": "Tuyến tiền liệt - Các bệnh lý liên quan đến tuyến tiền liệt - Phì đại lành tính tuyến tiền liệt\nLà căn bệnh rất thường gặp ở nam giới. 50% nam giới trên 50 tuổi mắc phải bệnh lý này. Gọi là phì đại tuyến tiền liệt lành tính vì bệnh lý này hoàn toàn không liên quan gì đến ung thư. Nguyên nhân gây ra phì đại lành tính TTL Hầu hết đàn ông có TTL liên tục phát triển trong suốt cuộc đời. Ở nhiều nam giới, sự phát triển liên tục này làm TTL phì đại đủ để gây ra các triệu chứng tiết niệu. Thường do làm tắc nghẽn đáng kể dòng nước tiểu. Không hoàn toàn rõ ràng nguyên nhân tại sao khiến TTL phì đại. Tuy nhiên, nó có thể là do sự thay đổi trong sự cân bằng của hormone sinh dục khi nam giới già đi. Yếu tố nguy cơ mắc bệnh - Lớn tuổi là nguy cơ hàng đầu.",
+          "question": "Các bệnh lý liên quan đến tuyến tiền liệt - Phì đại lành tính tuyến tiền liệt",
+          "link": "https://youmed.vn/tin-tuc/tuyen-tien-liet-nhung-kien-thuc-can-ban/",
+          "distance": 0.10568094253540039,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Đái tháo nhạt - Các biểu hiện của bệnh đái tháo nhạt - Khi nào bạn nên đi khám?\nNếu bạn có triệu chứng tiểu nhiều hay cảm thấy khát liên tục, hãy đi khám bác sĩ.",
+          "question": "Các biểu hiện của bệnh đái tháo nhạt - Khi nào bạn nên đi khám?",
+          "link": "https://youmed.vn/tin-tuc/nhung-dieu-ban-can-biet-ve-benh-dai-thao-nhat/",
+          "distance": 0.11509919166564941,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Cho tôi xin hỏi .tôi hay đi tiểu nhiều lần trong ngày.nhất là vào ban đêm.và khi tiểu còn thấy buốt rát ỏ gần đầu d\nĐáp: Tiểu đêm nhiều lần khiến mất ngủ, mệt mỏi, suy nhược cơ thể và ảnh hưởng đến chất lượng sống. Có nhiều nguyên nhân gây ra chứng tiểu đêm như :\n - Phì đại tuyến tiền liệt ở nam giới. \n- Viêm đường tiết niệu",
+          "question": "Cho tôi xin hỏi .tôi hay đi tiểu nhiều lần trong ngày.nhất là vào ban đêm.và khi tiểu còn thấy buốt rát ỏ gần đầu dưỏng vật nửa.cho tôi hỏi do là bệnh gì.và cách đễ điều trị.xin cam on",
+          "link": "",
+          "distance": 0.08901029825210571,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Cho em hỏi cứ đến buổi chiều tầm 5h trở đi em cảm thấy mắc tiểu liên tục, lượng nước tiểu ít, đi tiểu không thấy bu\nĐáp: Cám ơn bạn đã gửi câu hỏi về cho AI-Doctor.\nTừ thông tin bạn cung cấp thì rất khó để đưa ra chẩn đoán xác định.",
+          "question": "Cho em hỏi cứ đến buổi chiều tầm 5h trở đi em cảm thấy mắc tiểu liên tục, lượng nước tiểu ít, đi tiểu không thấy buốt. Nhưng đến khoảng 8h-9h thì cảm giác đó giảm dần và không bị như vậy nữa thì đó là triệu chứng bệnh gì ạ?",
+          "link": "",
+          "distance": 0.09376764297485352,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: tôi là nam.năm nay 37t.\nmấy hôm nay.Khi tiểu gặp tình trạng tiểu són, hơi buốt trong người, đau tức phần bụng dưới.\nĐáp: triệu chứng của anh có thể là nhiễm khuẩn tiết niệu. Anh nên đến khám tại chuyên khoa thận tiết niệu để khám và điều trị nhé. Ngoài ra anh nên uống mỗi ngày khoảng 2000-2500ml để hạn chế nguy cơ nhiễm khuẩn ngược dòng nha.",
+          "question": "tôi là nam.năm nay 37t.\nmấy hôm nay.Khi tiểu gặp tình trạng tiểu són, hơi buốt trong người, đau tức phần bụng dưới.\nnhư vậy là bị sao ạ.xin cám ơn bác sĩ",
+          "link": "",
+          "distance": 0.09162664413452148,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 42.56517219543457
+}

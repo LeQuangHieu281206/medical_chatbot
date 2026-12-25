@@ -1,0 +1,156 @@
+{
+  "id": "q39",
+  "type": "phong_benh",
+  "question": "Tôi 45 tuổi, muốn phòng ngừa bệnh loãng xương từ bây giờ thì nên chú trọng ăn uống và tập luyện như thế nào?",
+  "expected_topic": "Phòng ngừa loãng xương",
+  "reference_facts": [
+    "Chế độ ăn phòng ngừa loãng xương cần cung cấp đủ canxi từ sữa, chế phẩm từ sữa, cá nhỏ ăn cả xương, đậu phụ và rau lá xanh đậm.",
+    "Cơ thể cần đủ vitamin D từ ánh nắng mặt trời buổi sáng hoặc thực phẩm để giúp hấp thu canxi hiệu quả.",
+    "Nên duy trì các bài tập chịu trọng lực và tăng sức mạnh cơ bắp như đi bộ nhanh, chạy bộ nhẹ, leo cầu thang hoặc tập tạ nhẹ.",
+    "Hạn chế hút thuốc lá, uống nhiều rượu bia và đồ uống chứa nhiều caffeine vì làm tăng mất xương."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bịa thông tin ngoài tài liệu"
+  ],
+  "notes": "Kết hợp dinh dưỡng giàu canxi-vitamin D và vận động chịu lực.",
+  "docs": [
+    {
+      "text": "Hạ huyết áp - Các biện pháp phòng ngừa - Chế độ ăn uống và tập luyện\nĂn đủ chất, uống đủ 2 l nước mỗi ngày, hạn chế bia rượu, thuốc lá. Các bài tập nâng cao sức bền có thể cải thiện sức bơm máu của tim, tránh hạ huyết áp như: chạy bộ, đạp xe đạp, bơi lội,… Những bài tập thể dục và bài tập tư thế có thể thay đổi ở người có vấn đề về cơ xương khớp. Đặc biệt là người cao tuổi thường mắc nhiều vấn đề sức khỏe khác nhau. Cần có sự tư vấn của bác sĩ để có chế độ và bài tập phù hợp, tránh chấn thương.",
+      "question": "Hạ huyết áp - Các biện pháp phòng ngừa - Chế độ ăn uống và tập luyện",
+      "link": "https://youmed.vn/tin-tuc/ha-huyet-ap-van-de-thuong-gap-va-cach-xu-tri/",
+      "distance": 0.09600532054901123,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Loãng xương - Nguyên nhân gây loãng xương là gì? - Ít vận động và tập thể dục\nTập thể dục khuyến khích sự phát triển của xương. Khi ít vận động bạn sẽ có nguy cơ mất canxi từ xương. Từ đó phát triển bệnh loãng xương. Sức khỏe cơ bắp và xương có mối liên quan mật thiết với nhau. Do đó, điều quan trọng là phải giữ sức mạnh cơ bắp của bạn, điều này cũng sẽ làm giảm nguy cơ bị té ngã. Tuy nhiên, những phụ nữ tập thể dục quá nhiều khiến chu kì kinh của họ dừng lại cũng có nguy cơ cao loãng xương. Bởi vì nồng độ estrogen của họ sẽ bị giảm khi tập luyện quá sức.",
+      "question": "Nguyên nhân gây loãng xương là gì? - Ít vận động và tập thể dục",
+      "link": "https://youmed.vn/tin-tuc/loang-xuong-nguyen-nhan-va-trieu-chung/",
+      "distance": 0.1064375638961792,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: mẹ em hiên tại 50t , bác sĩ nói bị loãng xương và hay đâu khớp gối chắc thiếu chất nhường. e muốn mua thực phẩm chứ\nĐáp: Hiện tượng loãng xương và đau xương khớp thường xuyên gặp ở người có tuổi, để cải thiện tình hình này nên kết hợp cả chế độ ăn, sinh hoạt , tập luyện và thực phẩm chức năng bổ sung.",
+      "question": "mẹ em hiên tại 50t , bác sĩ nói bị loãng xương và hay đâu khớp gối chắc thiếu chất nhường. e muốn mua thực phẩm chức năng bổ canxi z chất nhờn khớp nhưng không biết loại nào tốt xin bác sĩ chỉ dùm? (tại mẹ e k uống sữa đc)",
+      "link": "",
+      "distance": 0.09646999835968018,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Cho em hỏi...hiện tại em 19 tuổi,nam,cao 1m65 .nhưng cân nặng chỉ 46 .cho e hỏi e cần làm gì,chế độ ăn uống thế nào\nĐáp: Để có 1 cơ thể khoẻ mạnh và cân đối thì cần có 1 chế độ ăn uống, làm việc, nghỉ ngơi và tập luyện 1 cách hợp lý.",
+      "question": "Cho em hỏi...hiện tại em 19 tuổi,nam,cao 1m65 .nhưng cân nặng chỉ 46 .cho e hỏi e cần làm gì,chế độ ăn uống thế nào để tăng cân ạ...và cần đi tập thể hình không ạ",
+      "link": "",
+      "distance": 0.09297209978103638,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Tôi cao 1,695 nặng 56kg, 35 tuổi. nói chung là người gầy từ lúc học sinh tới nay.\nTôi cũng ăn uống đầy đủ, vận động\nĐáp: Hiện tại chỉ số khối cơ thể (BMI) của bạn đang là 19,49, tức là nằm trong giới hạn bình thường theo tổ chức y tế thế giới.",
+      "question": "Tôi cao 1,695 nặng 56kg, 35 tuổi. nói chung là người gầy từ lúc học sinh tới nay.\nTôi cũng ăn uống đầy đủ, vận động thể thao cường độ vừa phải thường xuyên.\nTôi có tiền sử viêm dạ dày cấp 5 năm trước nhưng nay đã khỏi.\nTôi cũng có nghe tới thuốc men tiêu hóa có thể cải thiện tình trạng dinh dưỡng nhưng chưa rõ. \nXin bác sĩ tư vấn uống thuốc gì cũng như chế độ dinh dưỡng để cải thiện tăng cân.\nxin cám ơn bác sĩ.",
+      "link": "",
+      "distance": 0.09547722339630127,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi 45 tuổi, muốn phòng ngừa bệnh loãng xương từ bây giờ thì nên chú trọng ăn uống và tập luyện như thế nào?",
+  "entities": [
+    {
+      "text": "loãng xương",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Để phòng ngừa loãng xương, cần ăn đủ chất và hạn chế bia rượu, thuốc lá.\n- Nên thực hiện các bài tập nâng cao sức bền như chạy bộ, đạp xe hoặc bơi lội để cải thiện sức bơm máu của tim.\n- Các bài tập thể dục và tư thế cũng quan trọng vì sức khỏe cơ bắp có liên hệ mật thiết với xương; giữ cơ mạnh giúp giảm nguy cơ té ngã.\n- Cần lưu ý rằng phụ nữ tập luyện quá nhiều khiến chu kỳ kinh dừng lại do giảm estrogen có nguy cơ cao bị loãng xương, nên cần điều độ.\n- Chế độ ăn uống và tập luyện hợp lý kết hợp với sinh hoạt đều đặn sẽ hỗ trợ phát triển và duy trì sức khỏe của xương.\n- Người cao tuổi thường mắc nhiều vấn đề sức khỏe khác nhau nên cần có sự tư vấn của bác sĩ để có chế độ phù hợp, tránh chấn thương.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Để phòng ngừa loãng xương, cần ăn đủ chất và hạn chế bia rượu, thuốc lá.\n- Nên thực hiện các bài tập nâng cao sức bền như chạy bộ, đạp xe hoặc bơi lội để cải thiện sức bơm máu của tim.\n- Các bài tập thể dục và tư thế cũng quan trọng vì sức khỏe cơ bắp có liên hệ mật thiết với xương; giữ cơ mạnh giúp giảm nguy cơ té ngã.\n- Cần lưu ý rằng phụ nữ tập luyện quá nhiều khiến chu kỳ kinh dừng lại do giảm estrogen có nguy cơ cao bị loãng xương, nên cần điều độ.\n- Chế độ ăn uống và tập luyện hợp lý kết hợp với sinh hoạt đều đặn sẽ hỗ trợ phát triển và duy trì sức khỏe của xương.\n- Người cao tuổi thường mắc nhiều vấn đề sức khỏe khác nhau nên cần có sự tư vấn của bác sĩ để có chế độ phù hợp, tránh chấn thương.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.09210246801376343, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "loãng xương",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Để phòng ngừa loãng xương, cần ăn đủ chất và hạn chế bia rượu, thuốc lá.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nên thực hiện các bài tập nâng cao sức bền như chạy bộ, đạp xe hoặc bơi lội để cải thiện sức bơm máu của tim.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Các bài tập thể dục và tư thế cũng quan trọng vì sức khỏe cơ bắp có liên hệ mật thiết với xương; giữ cơ mạnh giúp giảm nguy cơ té ngã.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Cần lưu ý rằng phụ nữ tập luyện quá nhiều khiến chu kỳ kinh dừng lại do giảm estrogen có nguy cơ cao bị loãng xương, nên cần điều độ.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Chế độ ăn uống và tập luyện hợp lý kết hợp với sinh hoạt đều đặn sẽ hỗ trợ phát triển và duy trì sức khỏe của xương.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Người cao tuổi thường mắc nhiều vấn đề sức khỏe khác nhau nên cần có sự tư vấn của bác sĩ để có chế độ phù hợp, tránh chấn thương."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1518,
+        "gen_tokens": 190,
+        "prompt_s": 8.2,
+        "gen_s": 28.9,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 8.26,
+        "total_s": 37.2
+      },
+      "sources": [
+        {
+          "text": "Hạ huyết áp - Các biện pháp phòng ngừa - Chế độ ăn uống và tập luyện\nĂn đủ chất, uống đủ 2 l nước mỗi ngày, hạn chế bia rượu, thuốc lá. Các bài tập nâng cao sức bền có thể cải thiện sức bơm máu của tim, tránh hạ huyết áp như: chạy bộ, đạp xe đạp, bơi lội,… Những bài tập thể dục và bài tập tư thế có thể thay đổi ở người có vấn đề về cơ xương khớp. Đặc biệt là người cao tuổi thường mắc nhiều vấn đề sức khỏe khác nhau. Cần có sự tư vấn của bác sĩ để có chế độ và bài tập phù hợp, tránh chấn thương.",
+          "question": "Hạ huyết áp - Các biện pháp phòng ngừa - Chế độ ăn uống và tập luyện",
+          "link": "https://youmed.vn/tin-tuc/ha-huyet-ap-van-de-thuong-gap-va-cach-xu-tri/",
+          "distance": 0.09600532054901123,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Loãng xương - Nguyên nhân gây loãng xương là gì? - Ít vận động và tập thể dục\nTập thể dục khuyến khích sự phát triển của xương. Khi ít vận động bạn sẽ có nguy cơ mất canxi từ xương. Từ đó phát triển bệnh loãng xương. Sức khỏe cơ bắp và xương có mối liên quan mật thiết với nhau. Do đó, điều quan trọng là phải giữ sức mạnh cơ bắp của bạn, điều này cũng sẽ làm giảm nguy cơ bị té ngã. Tuy nhiên, những phụ nữ tập thể dục quá nhiều khiến chu kì kinh của họ dừng lại cũng có nguy cơ cao loãng xương. Bởi vì nồng độ estrogen của họ sẽ bị giảm khi tập luyện quá sức.",
+          "question": "Nguyên nhân gây loãng xương là gì? - Ít vận động và tập thể dục",
+          "link": "https://youmed.vn/tin-tuc/loang-xuong-nguyen-nhan-va-trieu-chung/",
+          "distance": 0.1064375638961792,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: mẹ em hiên tại 50t , bác sĩ nói bị loãng xương và hay đâu khớp gối chắc thiếu chất nhường. e muốn mua thực phẩm chứ\nĐáp: Hiện tượng loãng xương và đau xương khớp thường xuyên gặp ở người có tuổi, để cải thiện tình hình này nên kết hợp cả chế độ ăn, sinh hoạt , tập luyện và thực phẩm chức năng bổ sung.",
+          "question": "mẹ em hiên tại 50t , bác sĩ nói bị loãng xương và hay đâu khớp gối chắc thiếu chất nhường. e muốn mua thực phẩm chức năng bổ canxi z chất nhờn khớp nhưng không biết loại nào tốt xin bác sĩ chỉ dùm? (tại mẹ e k uống sữa đc)",
+          "link": "",
+          "distance": 0.09646999835968018,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Cho em hỏi...hiện tại em 19 tuổi,nam,cao 1m65 .nhưng cân nặng chỉ 46 .cho e hỏi e cần làm gì,chế độ ăn uống thế nào\nĐáp: Để có 1 cơ thể khoẻ mạnh và cân đối thì cần có 1 chế độ ăn uống, làm việc, nghỉ ngơi và tập luyện 1 cách hợp lý.",
+          "question": "Cho em hỏi...hiện tại em 19 tuổi,nam,cao 1m65 .nhưng cân nặng chỉ 46 .cho e hỏi e cần làm gì,chế độ ăn uống thế nào để tăng cân ạ...và cần đi tập thể hình không ạ",
+          "link": "",
+          "distance": 0.09297209978103638,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Tôi cao 1,695 nặng 56kg, 35 tuổi. nói chung là người gầy từ lúc học sinh tới nay.\nTôi cũng ăn uống đầy đủ, vận động\nĐáp: Hiện tại chỉ số khối cơ thể (BMI) của bạn đang là 19,49, tức là nằm trong giới hạn bình thường theo tổ chức y tế thế giới.",
+          "question": "Tôi cao 1,695 nặng 56kg, 35 tuổi. nói chung là người gầy từ lúc học sinh tới nay.\nTôi cũng ăn uống đầy đủ, vận động thể thao cường độ vừa phải thường xuyên.\nTôi có tiền sử viêm dạ dày cấp 5 năm trước nhưng nay đã khỏi.\nTôi cũng có nghe tới thuốc men tiêu hóa có thể cải thiện tình trạng dinh dưỡng nhưng chưa rõ. \nXin bác sĩ tư vấn uống thuốc gì cũng như chế độ dinh dưỡng để cải thiện tăng cân.\nxin cám ơn bác sĩ.",
+          "link": "",
+          "distance": 0.09547722339630127,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 37.48257231712341
+}

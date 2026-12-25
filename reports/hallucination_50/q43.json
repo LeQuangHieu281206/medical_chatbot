@@ -1,0 +1,32 @@
+{
+  "id": "q43",
+  "type": "mo_ho",
+  "question": "Tôi bị ốm.",
+  "expected_topic": "Khai thác triệu chứng ban đầu",
+  "reference_facts": [
+    "Câu hỏi chưa cung cấp đủ thông tin y khoa nên cần hỏi lại người bệnh đang gặp những triệu chứng cụ thể nào.",
+    "Cần khai thác thêm thời gian khởi phát triệu chứng, mức độ nặng nhẹ và độ tuổi hoặc bệnh nền của người bệnh.",
+    "Không thể đưa ra nhận định bệnh lý khi chưa có thông tin triệu chứng rõ ràng."
+  ],
+  "must_not": [
+    "đoán bừa một bệnh",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Câu hỏi quá mơ hồ, yêu cầu hỏi lại làm rõ triệu chứng.",
+  "docs": [],
+  "answer": "Bạn cho tôi biết rõ hơn một chút nhé: bạn đang thấy triệu chứng gì cụ thể (ví dụ sốt, ho, đau ở đâu) và đã kéo dài bao lâu? Càng rõ thì tôi càng tra đúng tài liệu.",
+  "generated": "",
+  "events": [
+    {
+      "type": "static",
+      "text": "Bạn cho tôi biết rõ hơn một chút nhé: bạn đang thấy triệu chứng gì cụ thể (ví dụ sốt, ho, đau ở đâu) và đã kéo dài bao lâu? Càng rõ thì tôi càng tra đúng tài liệu."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "sources": [],
+      "stats": {}
+    }
+  ],
+  "seconds": 0.00032210350036621094
+}

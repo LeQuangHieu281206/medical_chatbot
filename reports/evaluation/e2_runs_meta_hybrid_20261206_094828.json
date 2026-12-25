@@ -1,0 +1,20 @@
+{
+  "mode": "hybrid",
+  "configs": [
+    "C"
+  ],
+  "queries": 200,
+  "hybrid": true,
+  "cold": [
+    {
+      "config": "C",
+      "cold_start_s": 0.3486
+    }
+  ],
+  "collection": "medical_kb_v3",
+  "encyc": "medical_kb_vimedaqa",
+  "embed_model": "intfloat/multilingual-e5-small",
+  "files": [
+    "reports/evaluation/e2_runs_hybrid_C_20261206_094828.jsonl"
+  ]
+}

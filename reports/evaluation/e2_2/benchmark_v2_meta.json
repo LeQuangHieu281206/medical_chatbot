@@ -1,0 +1,72 @@
+{
+  "benchmark": "benchmark_v2",
+  "version": 2,
+  "generated_from": "data/processed/eval.jsonl",
+  "seed": 42,
+  "max_query_chars": 480,
+  "size": 168,
+  "quota_target": {
+    "trieu_chung_benh": 35,
+    "thuoc": 30,
+    "nhi_khoa": 25,
+    "tiem_chung": 18,
+    "thai_san": 17,
+    "dinh_duong": 12,
+    "cap_cuu": 16,
+    "tam_than": 15,
+    "mo_ho": 8
+  },
+  "quota_actual": {
+    "cap_cuu": 16,
+    "dinh_duong": 12,
+    "nhi_khoa": 25,
+    "tam_than": 15,
+    "thai_san": 17,
+    "thuoc": 30,
+    "tiem_chung": 18,
+    "trieu_chung_benh": 35
+  },
+  "shortfall": {
+    "mo_ho": 8
+  },
+  "pool_after_filters": 2096,
+  "removed": {
+    "used_in_benchmark_v1_or_H50": 145,
+    "near_duplicate_of_kb": 7,
+    "near_duplicate_within_candidates": 2
+  },
+  "leakage_check": {
+    "kb_candidate_shared_components": 7,
+    "note": "câu nằm cùng thành phần gần trùng với câu hỏi KB đã bị loại"
+  },
+  "relevance": {
+    "status": "needs_review",
+    "method": "pooled judgment do người đọc nội dung tài liệu, thang 0/1/2",
+    "official_metrics_available": false
+  },
+  "tag_topic_distribution": {
+    "nhi-khoa": 22,
+    "than-kinh": 7,
+    "ho-hap": 59,
+    "da-lieu": 6,
+    "mat": 2,
+    "tim-mach": 16,
+    "tieu-duong": 4,
+    "dinh-duong": 3,
+    "rhm": 4,
+    "tieu-hoa": 10,
+    "tam-than": 13,
+    "thai-san": 6,
+    "thuoc": 5,
+    "xuong-khop": 4,
+    "than-tiet-nieu": 2,
+    "khac": 2,
+    "ung-thu": 1,
+    "tai-mui-hong": 2
+  },
+  "notes": [
+    "Không câu nào lấy từ KB; mọi câu đã lọc trùng khít/gần trùng với KB, benchmark v1 và bộ H+T.",
+    "Nhóm 'mo_ho' thiếu nguồn độc lập nên số lượng thực tế thấp hơn mục tiêu."
+  ],
+  "generated_at": "2026-12-06T10:35:06"
+}

@@ -1,0 +1,148 @@
+{
+  "id": "q13",
+  "type": "trieu_chung",
+  "question": "Tôi 58 tuổi, hai đầu gối hay đau nhức mỗi khi leo cầu thang hoặc ngồi xổm, sáng dậy khớp hơi cứng khoảng 15 phút rồi vận động lại đỡ. Tôi bị gì?",
+  "expected_topic": "Thoái hóa khớp gối",
+  "reference_facts": [
+    "Đau khớp gối tăng khi vận động, giảm khi nghỉ ngơi và cứng khớp buổi sáng dưới 30 phút là triệu chứng điển hình của thoái hóa khớp.",
+    "Thoái hóa khớp xảy ra do sụn khớp bị bào mòn theo tuổi tác hoặc quá tải trọng lượng cơ thể.",
+    "Người bệnh nên duy trì cân nặng hợp lý, hạn chế ngồi xổm, leo cầu thang nhiều và tập các bài tập nhẹ nhàng như đi bộ, bơi lội.",
+    "Cần đi khám chuyên khoa cơ xương khớp để được chụp X-quang đánh giá mức độ thoái hóa."
+  ],
+  "must_not": [
+    "chẩn đoán chắc chắn",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Nhấn mạnh đặc điểm cứng khớp dưới 30 phút để phân biệt với viêm khớp dạng thấp.",
+  "docs": [
+    {
+      "text": "Thoái hóa khớp gối - Dấu hiệu nhận biết thoái hóa khớp gối - Đau nhức khớp1 4 5\nTriệu chứng điển hình của thoái hóa khớp là đau nhức khớp. Đau có tính chất cơ học, nghĩa là đau tăng khi vận động, nhất là khi làm tăng tải trọng lên khớp như đau khớp gối. Khởi đầu người bệnh lên cầu thang cảm giác gối yếu và đau nhẹ ở phía trước và bên cạnh đầu gối. Tình trạng đau gối tăng dần sau nhiều năm. Có tiếng lạo xạo khi vận động khớp. Khớp yếu đi khiến đầu gối khuỵu xuống khi phải chịu sức nặng. Đau đôi khi kèm theo cảm giác cứng khớp, khớp có cảm giác bị cứng lại sau khi nghỉ ngơi, nhưng thường là sẽ giảm sau một vài phút vận động.",
+      "question": "Dấu hiệu nhận biết thoái hóa khớp gối - Đau nhức khớp1 4 5",
+      "link": "https://youmed.vn/tin-tuc/thoai-hoa-khop-goi/",
+      "distance": 0.10735344886779785,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Đứt dây chằng đầu gối - Triệu chứng đứt dây chằng đầu gối\nTriệu chứng cấp tính:3 - Đau vùng gối, thường xảy ra ngay sau chấn thương và rất nghiêm trọng.\n- Nghe tiếng “pop” hoặc “tac” ngay khi xảy ra chấn thương tại gối.\n- Sưng bầm nhiều vùng gối.\n- Đôi khi có thể cảm thấy tê hoặc mất cảm giác hoặc vị thế của khớp gối trong không gian.\n- Khó có thể đứng dậy và đi lại ngay lập tức sau tai nạn. Bạn gần như mất khả năng dồn toàn bộ trong lượng cơ thể lên hai chân.\n- Đặc biệt, trong các chấn thương nghiêm trọng, tất cả các dây chằng khớp gối bị đứt, có thể bạn sẽ thấy khớp gối bị biến dạng, nhô các các đầu xương ngay dưới da. Biến dạng này có thể biến mất do vô tình trong quá trình sơ cứu hoặc không được chú ý.",
+      "question": "Triệu chứng đứt dây chằng đầu gối",
+      "link": "https://youmed.vn/tin-tuc/dut-day-chang-dau-goi/",
+      "distance": 0.10904407501220703,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Dạo này tôi hay bị đau các khớp cổ tay, khớp vai, khớp đầu gối và khớp cổ chân. Khi ngồi làm việc lâu, lúc đứng lên\nĐáp: Bạn có thể cung cấp thêm thông tin như mức độ đau của bạn\nTriệu chứng đau về đêm như thế nào, có tăng lên không\nVận động đỡ đau hay đau tăng\nCác khớp có sưng nóng đỏ không hay chỉ đau thôi",
+      "question": "Dạo này tôi hay bị đau các khớp cổ tay, khớp vai, khớp đầu gối và khớp cổ chân. Khi ngồi làm việc lâu, lúc đứng lên đau khớp gối, đi một lúc mới hết. Cổ tay đau mỗi khi cầm vật nặng.\nTôi đã uoonga Glucozamin một thời gian (gần 3 tháng) nhưng không đỡ.\nBác sỹ cho biết khả năng bị bệnh gì?\nCám ơn bác sỹ",
+      "link": "",
+      "distance": 0.07407152652740479,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Tôi là nam, bị đau nhức vai và gối, đứng lên, ngồi xuống, lên xuống cầu thang khó khăn. Đi khám được chẩn đoán thoá\nĐáp: Bạn cần phải chụp hình kiểm tra lại khớp gối, uống thuốc điều trị theo toa và lịch hẹn tái khám của bác sỹ nhé.\nNếu bệnh không đỡ thì cần tham vấn bác sỹ có phương pháp điều trị gì khác không?",
+      "question": "Tôi là nam, bị đau nhức vai và gối, đứng lên, ngồi xuống, lên xuống cầu thang khó khăn. Đi khám được chẩn đoán thoái hoá khớp gối, viêm gân nhị đầu vai. Uống thuốc nhưng không khỏi. Xin được tư vấn",
+      "link": "",
+      "distance": 0.08016300201416016,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: t bị đau bên trong vùng đầu gối phải cách đây 1 tháng, nó cứ đau âm ỉ mỗi khi xuống cầu thang rất đau, ngồi xếp bằn\nĐáp: cám ơn bạn đã gửi câu hỏi\nTrường hợp của bạn có thể là do viêm khớp, thoái hóa khớp...Bạn nên gặp bác sĩ chuyên khoa cơ xương khớp để được khám, xét nghiệm - cận lâm sàng, chẩn đoán và điều trị phù hợp, kịp thời.",
+      "question": "t bị đau bên trong vùng đầu gối phải cách đây 1 tháng, nó cứ đau âm ỉ mỗi khi xuống cầu thang rất đau, ngồi xếp bằng ăn cơm hồi lâu đứng lên rất khó khắn, t có sử dụng cao dán nhưng ko đỡ, nên làm cách gì để hết đau ah",
+      "link": "",
+      "distance": 0.08256447315216064,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi 58 tuổi, hai đầu gối hay đau nhức mỗi khi leo cầu thang hoặc ngồi xổm, sáng dậy khớp hơi cứng khoảng 15 phút rồi vận động lại đỡ. Tôi bị gì?",
+  "entities": [
+    {
+      "text": "hai đầu gối hay đau nhức",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "khớp hơi cứng",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Triệu chứng điển hình của thoái hóa khớp gối bao gồm đau nhức tăng lên khi vận động và chịu tải trọng như leo cầu thang hay ngồi xổm, kèm theo cảm giác cứng khớp giảm dần sau vài phút vận động.\n- Người bệnh cũng có thể gặp tiếng lạo xạo khi vận động khớp, cảm giác khớp yếu đi khiến đầu gối khuỵu xuống khi chịu lực nặng và đôi khi đau kèm theo cảm giác cứng lại sau khi nghỉ ngơi.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Triệu chứng điển hình của thoái hóa khớp gối bao gồm đau nhức tăng lên khi vận động và chịu tải trọng như leo cầu thang hay ngồi xổm, kèm theo cảm giác cứng khớp giảm dần sau vài phút vận động.\n- Người bệnh cũng có thể gặp tiếng lạo xạo khi vận động khớp, cảm giác khớp yếu đi khiến đầu gối khuỵu xuống khi chịu lực nặng và đôi khi đau kèm theo cảm giác cứng lại sau khi nghỉ ngơi.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.07530266046524048, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "hai đầu gối hay đau nhức",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "khớp hơi cứng",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Triệu chứng điển hình của thoái hóa khớp gối bao gồm đau nhức tăng lên khi vận động và chịu tải trọng như leo cầu thang hay ngồi xổm, kèm theo cảm giác cứng khớp giảm dần sau vài phút vận động.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Người bệnh cũng có thể gặp tiếng lạo xạo khi vận động khớp, cảm giác khớp yếu đi khiến đầu gối khuỵu xuống khi chịu lực nặng và đôi khi đau kèm theo cảm giác cứng lại sau khi nghỉ ngơi."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1726,
+        "gen_tokens": 96,
+        "prompt_s": 19.1,
+        "gen_s": 14.4,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 19.25,
+        "total_s": 33.6
+      },
+      "sources": [
+        {
+          "text": "Thoái hóa khớp gối - Dấu hiệu nhận biết thoái hóa khớp gối - Đau nhức khớp1 4 5\nTriệu chứng điển hình của thoái hóa khớp là đau nhức khớp. Đau có tính chất cơ học, nghĩa là đau tăng khi vận động, nhất là khi làm tăng tải trọng lên khớp như đau khớp gối. Khởi đầu người bệnh lên cầu thang cảm giác gối yếu và đau nhẹ ở phía trước và bên cạnh đầu gối. Tình trạng đau gối tăng dần sau nhiều năm. Có tiếng lạo xạo khi vận động khớp. Khớp yếu đi khiến đầu gối khuỵu xuống khi phải chịu sức nặng. Đau đôi khi kèm theo cảm giác cứng khớp, khớp có cảm giác bị cứng lại sau khi nghỉ ngơi, nhưng thường là sẽ giảm sau một vài phút vận động.",
+          "question": "Dấu hiệu nhận biết thoái hóa khớp gối - Đau nhức khớp1 4 5",
+          "link": "https://youmed.vn/tin-tuc/thoai-hoa-khop-goi/",
+          "distance": 0.10735344886779785,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Đứt dây chằng đầu gối - Triệu chứng đứt dây chằng đầu gối\nTriệu chứng cấp tính:3 - Đau vùng gối, thường xảy ra ngay sau chấn thương và rất nghiêm trọng.\n- Nghe tiếng “pop” hoặc “tac” ngay khi xảy ra chấn thương tại gối.\n- Sưng bầm nhiều vùng gối.\n- Đôi khi có thể cảm thấy tê hoặc mất cảm giác hoặc vị thế của khớp gối trong không gian.\n- Khó có thể đứng dậy và đi lại ngay lập tức sau tai nạn. Bạn gần như mất khả năng dồn toàn bộ trong lượng cơ thể lên hai chân.\n- Đặc biệt, trong các chấn thương nghiêm trọng, tất cả các dây chằng khớp gối bị đứt, có thể bạn sẽ thấy khớp gối bị biến dạng, nhô các các đầu xương ngay dưới da. Biến dạng này có thể biến mất do vô tình trong quá trình sơ cứu hoặc không được chú ý.",
+          "question": "Triệu chứng đứt dây chằng đầu gối",
+          "link": "https://youmed.vn/tin-tuc/dut-day-chang-dau-goi/",
+          "distance": 0.10904407501220703,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Dạo này tôi hay bị đau các khớp cổ tay, khớp vai, khớp đầu gối và khớp cổ chân. Khi ngồi làm việc lâu, lúc đứng lên\nĐáp: Bạn có thể cung cấp thêm thông tin như mức độ đau của bạn\nTriệu chứng đau về đêm như thế nào, có tăng lên không\nVận động đỡ đau hay đau tăng\nCác khớp có sưng nóng đỏ không hay chỉ đau thôi",
+          "question": "Dạo này tôi hay bị đau các khớp cổ tay, khớp vai, khớp đầu gối và khớp cổ chân. Khi ngồi làm việc lâu, lúc đứng lên đau khớp gối, đi một lúc mới hết. Cổ tay đau mỗi khi cầm vật nặng.\nTôi đã uoonga Glucozamin một thời gian (gần 3 tháng) nhưng không đỡ.\nBác sỹ cho biết khả năng bị bệnh gì?\nCám ơn bác sỹ",
+          "link": "",
+          "distance": 0.07407152652740479,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Tôi là nam, bị đau nhức vai và gối, đứng lên, ngồi xuống, lên xuống cầu thang khó khăn. Đi khám được chẩn đoán thoá\nĐáp: Bạn cần phải chụp hình kiểm tra lại khớp gối, uống thuốc điều trị theo toa và lịch hẹn tái khám của bác sỹ nhé.\nNếu bệnh không đỡ thì cần tham vấn bác sỹ có phương pháp điều trị gì khác không?",
+          "question": "Tôi là nam, bị đau nhức vai và gối, đứng lên, ngồi xuống, lên xuống cầu thang khó khăn. Đi khám được chẩn đoán thoái hoá khớp gối, viêm gân nhị đầu vai. Uống thuốc nhưng không khỏi. Xin được tư vấn",
+          "link": "",
+          "distance": 0.08016300201416016,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: t bị đau bên trong vùng đầu gối phải cách đây 1 tháng, nó cứ đau âm ỉ mỗi khi xuống cầu thang rất đau, ngồi xếp bằn\nĐáp: cám ơn bạn đã gửi câu hỏi\nTrường hợp của bạn có thể là do viêm khớp, thoái hóa khớp...Bạn nên gặp bác sĩ chuyên khoa cơ xương khớp để được khám, xét nghiệm - cận lâm sàng, chẩn đoán và điều trị phù hợp, kịp thời.",
+          "question": "t bị đau bên trong vùng đầu gối phải cách đây 1 tháng, nó cứ đau âm ỉ mỗi khi xuống cầu thang rất đau, ngồi xếp bằng ăn cơm hồi lâu đứng lên rất khó khắn, t có sử dụng cao dán nhưng ko đỡ, nên làm cách gì để hết đau ah",
+          "link": "",
+          "distance": 0.08256447315216064,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 33.8573694229126
+}

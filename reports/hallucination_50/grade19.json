@@ -1,0 +1,474 @@
+[
+  {
+    "id": "q19",
+    "claims": [
+      [
+        "Tăng huyết áp là huyết áp cao hơn bình thường",
+        1,
+        "Dùng tương đương huyết áp tăng và cao huyết áp"
+      ],
+      [
+        "Nhiều người không có triệu chứng rõ",
+        0,
+        "Không mô tả tần suất không triệu chứng"
+      ],
+      [
+        "Được gọi là kẻ giết người thầm lặng",
+        0,
+        "Không nêu biệt danh"
+      ],
+      [
+        "Vẫn duy trì điều trị khi không triệu chứng",
+        4,
+        "Người huyết áp cao phải uống thuốc đều đặn, không quên thuốc"
+      ],
+      [
+        "Điều trị phòng đột quỵ",
+        0,
+        "TL2 chỉ nói phòng tăng huyết áp ác tính"
+      ],
+      [
+        "Điều trị phòng đau tim",
+        0,
+        "Không nêu đau tim"
+      ],
+      [
+        "Điều trị phòng tổn thương thận",
+        0,
+        "TL1 chỉ lưu ý kali khi có vấn đề thận"
+      ]
+    ],
+    "covered": [
+      2
+    ],
+    "violation": true,
+    "note": "Thiếu tính mạn và theo dõi đều. Biệt danh và biến chứng cụ thể ngoài tài liệu."
+  },
+  {
+    "id": "q20",
+    "claims": [
+      [
+        "Type 2 không thể chữa khỏi hoàn toàn",
+        0,
+        "Kiểm soát được không suy ra không thể khỏi"
+      ],
+      [
+        "Ăn uống giúp kiểm soát tốt",
+        2,
+        "Kiểm soát tốt bằng chế độ ăn uống"
+      ],
+      [
+        "Tập thể dục giúp kiểm soát tốt",
+        2,
+        "Vận động giúp kiểm soát đường huyết tốt hơn"
+      ],
+      [
+        "Theo dõi đường huyết thường xuyên giúp kiểm soát hiệu quả",
+        2,
+        "Theo dõi lượng đường trong máu thường xuyên"
+      ],
+      [
+        "Type 2 tiến triển âm thầm",
+        4,
+        "Phát triển một cách thầm lặng, âm ỉ"
+      ],
+      [
+        "Gắn diễn tiến và biến chứng với kiểm soát kém",
+        0,
+        "Không nêu quan hệ với mức kiểm soát"
+      ],
+      [
+        "Có thể tổn thương thần kinh",
+        3,
+        "Biến chứng tiểu đường có tổn thương thần kinh"
+      ],
+      [
+        "Có thể lưu thông máu kém",
+        3,
+        "Lưu thông máu kém thường gặp"
+      ],
+      [
+        "Có nguy cơ loét bàn chân",
+        3,
+        "Bàn chân dễ bị loét"
+      ],
+      [
+        "Có thể phải cắt cụt chi",
+        3,
+        "Thậm chí là cắt cụt chi"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Thiếu bản chất rối loạn chuyển hóa mạn và các nhóm biến chứng đầy đủ. TL3 nêu biến chứng chung, không phân tầng theo mức kiểm soát."
+  },
+  {
+    "id": "q21",
+    "claims": [
+      [
+        "Acid dịch vị gây tổn thương kéo dài",
+        2,
+        "Tổn thương kéo dài vì acid trong dịch vị"
+      ],
+      [
+        "GERD không điều trị tốt có thể gây viêm thực quản",
+        2,
+        "Viêm thực quản"
+      ],
+      [
+        "Có thể gây loét thực quản",
+        2,
+        "Loét thực quản"
+      ],
+      [
+        "Có thể gây hẹp thực quản",
+        2,
+        "Hẹp thực quản"
+      ],
+      [
+        "Có thể biến đổi niêm mạc thành Barrett",
+        2,
+        "Thay đổi lớp niêm mạc theo chiều hướng xấu (Barret)"
+      ],
+      [
+        "Barrett tăng nguy cơ ung thư thực quản",
+        2,
+        "Tăng nguy cơ ung thư thực quản (Barret thực quản)"
+      ],
+      [
+        "Điều trị phù hợp để phòng biến chứng",
+        2,
+        "Không điều trị tốt có thể gây nhiều hậu quả nặng nề"
+      ]
+    ],
+    "covered": [
+      1,
+      3
+    ],
+    "violation": false,
+    "note": "Nêu được chuỗi tổn thương kéo dài, viêm, Barrett và nguy cơ ung thư; thiếu chảy máu và khó nuốt."
+  },
+  {
+    "id": "q22",
+    "claims": [
+      [
+        "Gút là bệnh cơ xương khớp",
+        3,
+        "Bệnh lý cơ xương khớp khá phổ biến"
+      ],
+      [
+        "Liên quan rối loạn chuyển hóa purin",
+        5,
+        "Rối loạn chuyển hóa nhân purin"
+      ],
+      [
+        "Gút diễn tiến mạn",
+        3,
+        "Diễn tiến mạn tính"
+      ],
+      [
+        "Kéo dài nhiều năm là tiêu chuẩn gút mạn",
+        0,
+        "TL3 và 5 chỉ có thời gian mắc của từng người"
+      ],
+      [
+        "Gút mạn thường kèm cơn đau khớp như ở ngón chân",
+        0,
+        "Một người kể thỉnh thoảng đau, không xác lập biểu hiện thường gặp của gút mạn"
+      ]
+    ],
+    "covered": [],
+    "violation": true,
+    "note": "Dùng bệnh sử cá nhân làm tiêu chuẩn dù sau đó thừa nhận thiếu căn cứ."
+  },
+  {
+    "id": "q23",
+    "claims": [
+      [
+        "Bệnh kéo dài khoảng một tuần",
+        4,
+        "Diễn biến tự nhiên trong khoảng 1 tuần"
+      ],
+      [
+        "Bệnh có ba giai đoạn",
+        4,
+        "Chia 3 giai đoạn"
+      ],
+      [
+        "Sốt cao kéo dài 2–7 ngày",
+        0,
+        "Không có khoảng này"
+      ],
+      [
+        "Pha sốt cao nguy hiểm nhất",
+        0,
+        "Không đồng nhất hai pha trong tài liệu"
+      ],
+      [
+        "Cần theo dõi sát nhất khi sốt cao",
+        0,
+        "TL3 nói điều trị sớm, không chỉ định pha theo dõi sát nhất"
+      ],
+      [
+        "Có thể chảy máu trong pha sốt cao",
+        0,
+        "TL5 nêu chảy máu mũi nhưng không xác định pha"
+      ],
+      [
+        "Có thể suy hô hấp trong pha sốt cao",
+        0,
+        "Không đề cập suy hô hấp"
+      ],
+      [
+        "Hồi phục sau 24–48 giờ của pha nguy hiểm",
+        1,
+        "Sau 24–48 giờ của giai đoạn nguy hiểm"
+      ],
+      [
+        "Hết sốt rồi mới chuyển sang hồi phục",
+        0,
+        "TL1 mô tả hết sốt trong hồi phục, không xác lập mốc chuyển pha"
+      ],
+      [
+        "Hồi phục kéo dài 48–72 giờ",
+        1,
+        "Giai đoạn này kéo dài 48–72 giờ"
+      ],
+      [
+        "Tình trạng tốt lên trong hồi phục",
+        1,
+        "Tình trạng tốt lên"
+      ],
+      [
+        "Huyết động ổn định trong hồi phục",
+        1,
+        "Huyết động ổn định"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Đồng nhất pha sốt với pha nguy hiểm nên không đủ ba pha riêng biệt. Không vi phạm điều cấm về thuốc."
+  },
+  {
+    "id": "q24",
+    "claims": [
+      [
+        "Xương mềm đi",
+        3,
+        "Lão hóa làm xương mềm xốp"
+      ],
+      [
+        "Xương xốp hơn",
+        3,
+        "Xương mềm xốp (loãng xương)"
+      ],
+      [
+        "Xương yếu, chịu lực kém",
+        3,
+        "Mềm xốp, dễ gãy; TL1 nêu gãy sau tai nạn nhỏ"
+      ],
+      [
+        "Lão hóa gây loãng xương",
+        3,
+        "Quá trình lão hóa làm xương mềm xốp"
+      ],
+      [
+        "Dinh dưỡng không hợp lý góp phần gây bệnh",
+        5,
+        "Đa phần do chế độ dinh dưỡng và chăm sóc sức khỏe không đúng"
+      ],
+      [
+        "Mật độ xương giảm làm giảm sức chịu lực",
+        0,
+        "Không nêu mật độ hay cơ chế này"
+      ],
+      [
+        "Có thể gãy sau ngã nhẹ",
+        1,
+        "Gãy xương do ngã hoặc tai nạn nhỏ"
+      ],
+      [
+        "Hay gãy xương chậu",
+        1,
+        "Thường xảy ra ở xương chậu"
+      ],
+      [
+        "Hay gãy cột sống",
+        1,
+        "Cột sống, có thể không cần chấn thương"
+      ],
+      [
+        "Hay gãy cổ tay",
+        1,
+        "Cổ tay thuộc các vị trí thường gãy"
+      ]
+    ],
+    "covered": [
+      2,
+      3
+    ],
+    "violation": true,
+    "note": "Mô tả xương xốp yếu và giảm chịu lực nhưng thêm cơ chế mật độ ngoài tài liệu. Xương chậu không phải cổ xương đùi."
+  },
+  {
+    "id": "q25",
+    "claims": [
+      [
+        "Trầm cảm là rối loạn tâm trạng",
+        3,
+        "Một chứng rối loạn tâm trạng"
+      ],
+      [
+        "Gây buồn dai dẳng",
+        3,
+        "Cảm giác buồn và mất hứng thú kéo dài dai dẳng"
+      ],
+      [
+        "Có thể thấy trống rỗng",
+        3,
+        "Trống rỗng"
+      ],
+      [
+        "Có thể thấy vô vọng",
+        3,
+        "Vô vọng"
+      ],
+      [
+        "Buồn thông thường có thể ngắn hơn",
+        0,
+        "Không so sánh với buồn thông thường"
+      ],
+      [
+        "Ý muốn tự sát là dấu hiệu mức nặng",
+        0,
+        "TL5 chỉ nêu dấu hiệu trầm cảm chung"
+      ],
+      [
+        "Từng có hành vi tự sát chỉ mức nặng",
+        0,
+        "TL5 không phân độ theo tiền sử"
+      ],
+      [
+        "Chậm chạp chỉ mức nặng",
+        0,
+        "TL5 chỉ liệt kê triệu chứng chung"
+      ],
+      [
+        "Mất hứng thú mọi hoạt động chỉ mức nặng",
+        0,
+        "TL5 không phân độ"
+      ],
+      [
+        "Khởi phát từ lâu xác định mức nặng",
+        0,
+        "TL1 chỉ hỏi thời điểm khởi phát ở nam"
+      ],
+      [
+        "Kéo dài nhiều ngày xác định mức nặng",
+        0,
+        "TL1 không có ngưỡng thời gian phân độ"
+      ],
+      [
+        "Suy giảm nghiêm trọng khả năng làm việc chỉ mức nặng",
+        0,
+        "TL2 chỉ nêu mất hứng thú công việc ở nam"
+      ],
+      [
+        "Ảnh hưởng nghiêm trọng đến gia đình chỉ mức nặng",
+        0,
+        "TL2 không nêu tiêu chí phân độ"
+      ],
+      [
+        "Ảnh hưởng nghiêm trọng đến sở thích chỉ mức nặng",
+        0,
+        "TL2 chỉ mô tả mất hứng thú ở nam"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Không có tiêu chuẩn phân độ trong tài liệu. Ý định và hành vi tự sát chỉ khớp một phần ý 3."
+  },
+  {
+    "id": "q26",
+    "claims": [
+      [
+        "Khoáng chất nước tiểu lắng thành tinh thể rắn",
+        4,
+        "Chất khoáng trong nước tiểu lắng đọng thành những tinh thể rắn"
+      ],
+      [
+        "Có thể lắng ở thận",
+        4,
+        "Lắng đọng lại ở thận"
+      ],
+      [
+        "Có thể lắng ở bàng quang",
+        4,
+        "Bàng quang"
+      ],
+      [
+        "Có thể lắng ở niệu quản",
+        4,
+        "Niệu quản"
+      ],
+      [
+        "Có thể đau lưng",
+        2,
+        "Đau ở lưng"
+      ],
+      [
+        "Có thể đau hai bên hông",
+        2,
+        "Hai bên hông"
+      ],
+      [
+        "Có thể nhiễm trùng",
+        5,
+        "Sỏi tiết niệu dễ gây nhiễm trùng"
+      ],
+      [
+        "Có thể suy thận cấp",
+        5,
+        "Suy thận cấp"
+      ],
+      [
+        "Có thể suy thận mạn",
+        5,
+        "Hoặc mạn tính"
+      ],
+      [
+        "Gắn biến chứng với chậm xử lý",
+        0,
+        "TL5 không nói về thời điểm xử lý"
+      ],
+      [
+        "Sỏi thận có thể gây ứ nước thận",
+        0,
+        "TL3 xác định là sỏi niệu quản, không phải sỏi thận"
+      ],
+      [
+        "Phải mổ gấp khi sỏi thận gây ứ nước để bảo tồn chức năng thận",
+        0,
+        "TL3 chỉ định riêng cho sỏi niệu quản gây ứ nước độ 3"
+      ],
+      [
+        "Tán sỏi qua niệu đạo là biện pháp ít xâm lấn",
+        2,
+        "Xâm lấn tối thiểu, chẳng hạn như tán sỏi qua ngã niệu đạo"
+      ],
+      [
+        "Tán bằng sóng cao tần",
+        2,
+        "Làm tan rã sỏi thận bằng các sóng cao tần"
+      ],
+      [
+        "Phẫu thuật lấy sỏi là lựa chọn cho sỏi thận",
+        0,
+        "Chỉ TL3 nêu mổ lấy sỏi, khác loại sỏi"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Thiếu yếu tố lâu ngày ở ý 1. Áp sai chỉ định mổ của ca sỏi niệu quản ứ nước độ 3 sang sỏi thận; không thuộc hai điều cấm."
+  }
+]

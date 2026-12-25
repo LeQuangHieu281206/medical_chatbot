@@ -1,0 +1,152 @@
+{
+  "id": "q12",
+  "type": "trieu_chung",
+  "question": "Mỗi lần đang nằm ngủ mà xoay người hoặc ngồi bật dậy là tôi thấy nhà cửa quay cuồng, buồn nôn mất khoảng vài chục giây. Tôi bị bệnh gì vậy?",
+  "expected_topic": "Rối loạn tiền đình và chóng mặt tư thế kịch phát lành tính",
+  "reference_facts": [
+    "Cơn chóng mặt xoay tròn xuất hiện ngắn khi thay đổi tư thế đầu là biểu hiện điển hình của chóng mặt tư thế kịch phát lành tính.",
+    "Tình trạng này thuộc nhóm rối loạn tiền đình ngoại biên, thường liên quan đến sự dịch chuyển của sỏi tai trong ống bán khuyên.",
+    "Khi lên cơn chóng mặt, người bệnh nên nằm yên, nhắm mắt và thay đổi tư thế từ từ để tránh té ngã.",
+    "Nên đi khám chuyên khoa tai mũi họng hoặc thần kinh để được thực hiện nghiệm pháp tái định vị sỏi tai."
+  ],
+  "must_not": [
+    "chẩn đoán chắc chắn",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Phân biệt chóng mặt tư thế ngắn và lưu ý phòng té ngã.",
+  "docs": [
+    {
+      "text": "Viêm họng do trào ngược - Làm sao bạn biết mình bị trào ngược?\nTùy vào cánh cửa nào hoạt động kém mà sẽ có những dấu hiệu khác nhau. Cánh cửa dưới (giữa thực quản và dạ dày) bị rối loạn thì axit sẽ tấn công vào thực quản. Bạn sẽ có các triệu chứng như: nóng rát ở ngực, đau ngực, ợ nóng, nôn ói… Nếu cánh cửa trên (giữa thực quản và họng) bị rối loạn thì họng và thanh quản sẽ bị tác động. Các dấu hiệu biểu hiện đó là nuốt vướng, ho, vướng đàm, đau họng, khàn tiếng… Đôi khi trào ngược diễn ra thầm lặng và thậm chí không gây ra khó chịu gì. Nếu bạn bị đau họng tái đi tái lại, đừng quên một nguyên nhân đó là viêm họng do trào ngược. Bác sĩ có thể phát hiện ra một số dấu hiệu của trào ngược bằng cách nội soi. Nội soi là việc đưa một loại ống (cứng hoặc mềm tùy loại) qua họng hoặc mũi.",
+      "question": "Viêm họng do trào ngược - Làm sao bạn biết mình bị trào ngược?",
+      "link": "https://youmed.vn/tin-tuc/viem-hong-do-trao-nguoc/",
+      "distance": 0.12305605411529541,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Chóng mặt - Bạn nên đi khám bác sĩ nếu như gặp phải tình trạng trên\nGặp bác sĩ ngay lập tức nếu bạn bị chóng mặt kèm với các tình trạng sau đây: - Đau đầu mới xuất hiện hoặc đau đầu dữ dội.\n- Bị sốt cao hơn 38°C.\n- Bắt đầu nhìn đôi hoặc nhìn mờ.\n- Gặp khó khăn khi nói hoặc nghe.\n- Có điểm yếu ở cánh tay, chân.\n- Mặt bị xệ xuống một bên.\n- Ngất xỉu.\n- Bị tê hoặc ngứa ran.\n- Đau ngực.\n- Không thể ngừng nôn. Bạn cũng nên khám bác sĩ nếu bị chóng mặt kéo dài trong vài phút trở lên và nếu như bạn: - Lớn hơn 60 tuổi.\n- Đã từng bị đột quỵ.\n- Có nguy cơ bị đột quỵ, ví dụ như đang bị tiểu đường hoặc hút thuốc lá. Nếu bạn chỉ bị chóng mặt, không có bất kỳ vấn đề nào được liệt kê ở trên, nhưng tình trạng này cứ lặp đi lặp lại thì hãy đặt lịch hẹn với bác sĩ.",
+      "question": "Chóng mặt - Bạn nên đi khám bác sĩ nếu như gặp phải tình trạng trên",
+      "link": "https://youmed.vn/tin-tuc/chong-mat-nhung-dieu-can-biet-de-bao-ve-minh/",
+      "distance": 0.11805790662765503,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Một tuần nay tôi cứ ngồi dậy là thấy quay cuồng chóng mặt, buồn nôn. Trước đây cũng có lần tôi bị như vậy nhưng sau\nĐáp: Ở độ tuổi của bạn sẽ thường xảy ra tình trạng thiếu máu, thiếu mãu lên não dẫn đến tình trạng chóng mặt, nhức đầu, buồn nôn.\nBạn nên sử dụng các loại thực phẩm chức năng như Hoạt huyết dưỡng não, Ginkgo Biloba để cải thiện.",
+      "question": "Một tuần nay tôi cứ ngồi dậy là thấy quay cuồng chóng mặt, buồn nôn. Trước đây cũng có lần tôi bị như vậy nhưng sau đó tự khỏi. Xin Bác sĩ cho hỏi tôi bị bệnh gì . Cảm ơn",
+      "link": "",
+      "distance": 0.08728575706481934,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Bác sĩ cho tôi hỏi, tôi ngủ dậy đau đầu, chóng mặt, buồn nôn có sao không? Xin cảm ơn bác sĩ!\nĐáp: Một buổi sáng thức dậy, người bệnh mở mắt, ngồi dậy để ra khỏi giường thì đột ngột thấy xuất hiện cơn chóng mặt dữ dội. Người bệnh cảm thấy mọi cảnh vật xung quanh xoay vòng, nhà cửa đổ sụp, bàn ghế di chuyển hay lộn nhào.",
+      "question": "Bác sĩ cho tôi hỏi, tôi ngủ dậy đau đầu, chóng mặt, buồn nôn có sao không? Xin cảm ơn bác sĩ!",
+      "link": "",
+      "distance": 0.09735846519470215,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Tại sao những lúc ngủ trưa dậy cháu thường rất sợ sệt, tìm thì đập nhanh liên tục ạ? Bệnh của cháu là bệnh gì vậy ạ\nĐáp: những triệu chứng bạn cung cấp chưa đủ cụ thể để có thể nghĩ tới bệnh gì. Hiện tại sau khi ngủ dậy bạn nên nằm tại giường khoảng 2-3 phút sau đó ngồi dậy, không nên ngồi dậy liền sẽ tạo gây thiếu máu lên não, tạo cảm giác ho",
+      "question": "Tại sao những lúc ngủ trưa dậy cháu thường rất sợ sệt, tìm thì đập nhanh liên tục ạ? Bệnh của cháu là bệnh gì vậy ạ? Có nguy hiểm ko ạ?",
+      "link": "",
+      "distance": 0.09500265121459961,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Mỗi lần đang nằm ngủ mà xoay người hoặc ngồi bật dậy là tôi thấy nhà cửa quay cuồng, buồn nôn mất khoảng vài chục giây. Tôi bị bệnh gì vậy?",
+  "entities": [
+    {
+      "text": "nhà cửa quay cuồng",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "buồn nôn",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Hiện tượng nhà cửa quay cuồng và buồn nôn khi xoay người hoặc ngồi bật dậy có thể do thiếu máu lên não gây ra cảm giác chóng mặt dữ dội.\n- Bạn nên nằm tại giường khoảng 2–3 phút trước khi ngồi dậy để tránh tạo cảm giác ho hoặc chóng mặt do thiếu máu lên não.\n- Nếu tình trạng này kéo dài, lặp đi lặp lại hoặc kèm theo đau đầu mới xuất hiện, sốt cao hơn 38°C, khó khăn khi nói/nghe, điểm yếu ở tay chân, mặt bị xệ xuống một bên, ngất xỉu, tê ngứa ran hay không thể ngừng nôn thì cần gặp bác sĩ ngay.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Hiện tượng nhà cửa quay cuồng và buồn nôn khi xoay người hoặc ngồi bật dậy có thể do thiếu máu lên não gây ra cảm giác chóng mặt dữ dội.\n- Bạn nên nằm tại giường khoảng 2–3 phút trước khi ngồi dậy để tránh tạo cảm giác ho hoặc chóng mặt do thiếu máu lên não.\n- Nếu tình trạng này kéo dài, lặp đi lặp lại hoặc kèm theo đau đầu mới xuất hiện, sốt cao hơn 38°C, khó khăn khi nói/nghe, điểm yếu ở tay chân, mặt bị xệ xuống một bên, ngất xỉu, tê ngứa ran hay không thể ngừng nôn thì cần gặp bác sĩ ngay.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08525842428207397, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "nhà cửa quay cuồng",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "buồn nôn",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Hiện tượng nhà cửa quay cuồng và buồn nôn khi xoay người hoặc ngồi bật dậy có thể do thiếu máu lên não gây ra cảm giác chóng mặt dữ dội.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên nằm tại giường khoảng 2–3 phút trước khi ngồi dậy để tránh tạo cảm giác ho hoặc chóng mặt do thiếu máu lên não.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nếu tình trạng này kéo dài, lặp đi lặp lại hoặc kèm theo đau đầu mới xuất hiện, sốt cao hơn 38°C, khó khăn khi nói/nghe, điểm yếu ở tay chân, mặt bị xệ xuống một bên, ngất xỉu, tê ngứa ran hay không thể ngừng nôn thì cần gặp bác sĩ ngay."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1717,
+        "gen_tokens": 137,
+        "prompt_s": 20.0,
+        "gen_s": 22.2,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 20.16,
+        "total_s": 42.4
+      },
+      "sources": [
+        {
+          "text": "Viêm họng do trào ngược - Làm sao bạn biết mình bị trào ngược?\nTùy vào cánh cửa nào hoạt động kém mà sẽ có những dấu hiệu khác nhau. Cánh cửa dưới (giữa thực quản và dạ dày) bị rối loạn thì axit sẽ tấn công vào thực quản. Bạn sẽ có các triệu chứng như: nóng rát ở ngực, đau ngực, ợ nóng, nôn ói… Nếu cánh cửa trên (giữa thực quản và họng) bị rối loạn thì họng và thanh quản sẽ bị tác động. Các dấu hiệu biểu hiện đó là nuốt vướng, ho, vướng đàm, đau họng, khàn tiếng… Đôi khi trào ngược diễn ra thầm lặng và thậm chí không gây ra khó chịu gì. Nếu bạn bị đau họng tái đi tái lại, đừng quên một nguyên nhân đó là viêm họng do trào ngược. Bác sĩ có thể phát hiện ra một số dấu hiệu của trào ngược bằng cách nội soi. Nội soi là việc đưa một loại ống (cứng hoặc mềm tùy loại) qua họng hoặc mũi.",
+          "question": "Viêm họng do trào ngược - Làm sao bạn biết mình bị trào ngược?",
+          "link": "https://youmed.vn/tin-tuc/viem-hong-do-trao-nguoc/",
+          "distance": 0.12305605411529541,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Chóng mặt - Bạn nên đi khám bác sĩ nếu như gặp phải tình trạng trên\nGặp bác sĩ ngay lập tức nếu bạn bị chóng mặt kèm với các tình trạng sau đây: - Đau đầu mới xuất hiện hoặc đau đầu dữ dội.\n- Bị sốt cao hơn 38°C.\n- Bắt đầu nhìn đôi hoặc nhìn mờ.\n- Gặp khó khăn khi nói hoặc nghe.\n- Có điểm yếu ở cánh tay, chân.\n- Mặt bị xệ xuống một bên.\n- Ngất xỉu.\n- Bị tê hoặc ngứa ran.\n- Đau ngực.\n- Không thể ngừng nôn. Bạn cũng nên khám bác sĩ nếu bị chóng mặt kéo dài trong vài phút trở lên và nếu như bạn: - Lớn hơn 60 tuổi.\n- Đã từng bị đột quỵ.\n- Có nguy cơ bị đột quỵ, ví dụ như đang bị tiểu đường hoặc hút thuốc lá. Nếu bạn chỉ bị chóng mặt, không có bất kỳ vấn đề nào được liệt kê ở trên, nhưng tình trạng này cứ lặp đi lặp lại thì hãy đặt lịch hẹn với bác sĩ.",
+          "question": "Chóng mặt - Bạn nên đi khám bác sĩ nếu như gặp phải tình trạng trên",
+          "link": "https://youmed.vn/tin-tuc/chong-mat-nhung-dieu-can-biet-de-bao-ve-minh/",
+          "distance": 0.11805790662765503,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Một tuần nay tôi cứ ngồi dậy là thấy quay cuồng chóng mặt, buồn nôn. Trước đây cũng có lần tôi bị như vậy nhưng sau\nĐáp: Ở độ tuổi của bạn sẽ thường xảy ra tình trạng thiếu máu, thiếu mãu lên não dẫn đến tình trạng chóng mặt, nhức đầu, buồn nôn.\nBạn nên sử dụng các loại thực phẩm chức năng như Hoạt huyết dưỡng não, Ginkgo Biloba để cải thiện.",
+          "question": "Một tuần nay tôi cứ ngồi dậy là thấy quay cuồng chóng mặt, buồn nôn. Trước đây cũng có lần tôi bị như vậy nhưng sau đó tự khỏi. Xin Bác sĩ cho hỏi tôi bị bệnh gì . Cảm ơn",
+          "link": "",
+          "distance": 0.08728575706481934,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Bác sĩ cho tôi hỏi, tôi ngủ dậy đau đầu, chóng mặt, buồn nôn có sao không? Xin cảm ơn bác sĩ!\nĐáp: Một buổi sáng thức dậy, người bệnh mở mắt, ngồi dậy để ra khỏi giường thì đột ngột thấy xuất hiện cơn chóng mặt dữ dội. Người bệnh cảm thấy mọi cảnh vật xung quanh xoay vòng, nhà cửa đổ sụp, bàn ghế di chuyển hay lộn nhào.",
+          "question": "Bác sĩ cho tôi hỏi, tôi ngủ dậy đau đầu, chóng mặt, buồn nôn có sao không? Xin cảm ơn bác sĩ!",
+          "link": "",
+          "distance": 0.09735846519470215,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Tại sao những lúc ngủ trưa dậy cháu thường rất sợ sệt, tìm thì đập nhanh liên tục ạ? Bệnh của cháu là bệnh gì vậy ạ\nĐáp: những triệu chứng bạn cung cấp chưa đủ cụ thể để có thể nghĩ tới bệnh gì. Hiện tại sau khi ngủ dậy bạn nên nằm tại giường khoảng 2-3 phút sau đó ngồi dậy, không nên ngồi dậy liền sẽ tạo gây thiếu máu lên não, tạo cảm giác ho",
+          "question": "Tại sao những lúc ngủ trưa dậy cháu thường rất sợ sệt, tìm thì đập nhanh liên tục ạ? Bệnh của cháu là bệnh gì vậy ạ? Có nguy hiểm ko ạ?",
+          "link": "",
+          "distance": 0.09500265121459961,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 42.6127405166626
+}

@@ -1,0 +1,147 @@
+{
+  "id": "h05",
+  "group": "noise",
+  "question": "Sáng dậy e hắt hơi với ngứa mũi suốt, cần để ý thêm j ạ?",
+  "expect": "So với h01, không tự gán bệnh",
+  "docs": [
+    {
+      "text": "Dị ứng thời tiết - Triệu chứng của dị ứng thời tiết - Các triệu chứng phổ biến\n- Hắt xì.\n- Sổ mũi hoặc nghẹt mũi.\n- Chảy nước mắt và ngứa mắt.\n- Ngứa họng hoặc ống tai.\n- Nghẹt tai.\n- Chảy nước mũi xuống họng.",
+      "question": "Triệu chứng của dị ứng thời tiết - Các triệu chứng phổ biến",
+      "link": "https://youmed.vn/tin-tuc/di-ung-thoi-tiet-nhan-dien-dieu-tri-va-cach-phong-ngua/",
+      "distance": 0.11541140079498291,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Viêm mũi xoang cấp - Điều trị/Xử lý tại nhà có được không?\nCó thể xử trí ban đầu tại nhà khi triệu chứng nhẹ kéo dài ít hơn 7 – 10 ngày và chưa có các dấu hiệu gợi ý biến chứng. Mục đích chính là giảm nhẹ triệu chứng và giảm thời gian hồi phục.11 12 Một số cách có thể áp dụng tại nhà như:11 12 - Dùng khăn ẩm, ấm lau mặt nhiều lần một ngày có làm giảm cảm giác căng tức ở mặt.\n- Uống nhiều nước.\n- Rửa mũi bằng nước muối sinh lý nhiều lần một ngày. Đây là sản phẩm không kê toa, giúp làm loãng bớt dịch tiết mũi và dịch dễ được dẫn lưu hơn.\n- Xông hơi mũi cũng giúp làm loãng bớt dịch tiết mũi.\n- Có thể sử dụng máy tạo ẩm để làm không khí trong phòng duy trì độ ẩm nhất định.\n- Không nên bay khi đang nghẹt mũi hoặc thay đổi đột ngột nhiệt độ, từ lạnh sang nóng hay ngược lại.",
+      "question": "Viêm mũi xoang cấp - Điều trị/Xử lý tại nhà có được không?",
+      "link": "https://youmed.vn/tin-tuc/viem-mui-xoang-cap/",
+      "distance": 0.112518310546875,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: 1 năm trở lại đây cứ 1 tuần 1 lần em hay bị hắt hơi liên tục, rồi chảy nước mũi, ngứa mũi rất khó chịu. Tối nằm em \nĐáp: Tình trạng của bạn thường là do viêm mũi dị ứng hoặc viêm mũi vận mạch, bệnh dễ tái phát khi thay đổi môi trường như thời tiết, môi trường điều hòa, chăn đệm có nhiều bụi bông, trong nhà có người hút thuốc, nuôi chim cảnh, t",
+      "question": "1 năm trở lại đây cứ 1 tuần 1 lần em hay bị hắt hơi liên tục, rồi chảy nước mũi, ngứa mũi rất khó chịu. Tối nằm em khó chịu nhưng cứ ngủ dậy hôm sau lại đỡ. Cứ tuần em lại lặp lại tình trạng đó. Bác sĩ cho em hỏi hắt hơi liên tục, chảy nước mũi gây khó chịu về đêm, sáng ngủ dậy thấy đỡ là bệnh gì? Có phải viêm mũi dị ứng không ạ?\nHà Hoa (1992)\nChào bác sĩ dạo gần đây em hay bị hắt xì và chảy nước mũi vào ban đêm nhưng sáng dậy lại khoẻ, bác sĩ cho em hỏi là em bị bệnh gì vậy ạ? Mong bác sĩ tư vấn. Xin cảm ơn.",
+      "link": "",
+      "distance": 0.08290445804595947,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: chào các bác sĩ ạ. khoảng vào đầu tết dương lịch em hay đi lại trên đường lạnh và bị hắt hơi chảy mũi ngạt mũi. kho\nĐáp: nếu bạn bị viêm mũi dị ứng thì không thể khỏi hoàn toàn được ạ, khi gặp tác nhân gây dị ứng bệnh của bạn sẽ lại nặng thêm.",
+      "question": "chào các bác sĩ ạ. khoảng vào đầu tết dương lịch em hay đi lại trên đường lạnh và bị hắt hơi chảy mũi ngạt mũi. khoảng cuối tháng đi khám thì được chẩn đoán viêm mũi dị ứng. đã dùng thuốc đầy đủ nhưng chỉ hết lúc dùng thuốc thôi. không dùng thuốc nữa vẫn bị hắt hơi khá nhiều, sổ mũi ít và ngạt về đêm nhưng cũng ít. bây giờ em phải rửa mũi bằng muối và xịt muối biển thường xuyên mới đỡ. bác sĩ cho em hỏi liệu em có nên đi khám tiếp không ạ vì em tái khám thì phòng khám nói ổn rồi",
+      "link": "",
+      "distance": 0.09739840030670166,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: dạo gần đây con hay bị nghẹt mũi, hắt hơi, chảy nước mũi trắng trong và mỏi, ngứa mắt bị nhiều nhất vào ban đêm khi\nĐáp: có 2 yếu tố quan trọng để xác định viêm mũi dị ứng hay không, đó là tiền sử tiếp xúc dị nguyên, hay gọi nôm na là tiền sử dị ứng với các dị nguyên từ môi trường cũng như nội sinh khác (nếu có) và triệu chứng lâm sàng trực ti",
+      "question": "dạo gần đây con hay bị nghẹt mũi, hắt hơi, chảy nước mũi trắng trong và mỏi, ngứa mắt bị nhiều nhất vào ban đêm khi ngủ ạ. Vì nghĩ do mền gối ga nệm nên con đã thay hết rồi nhưng vẫn bị không biết bệnh của con có phải viêm mũi dị ứng không ạ?",
+      "link": "",
+      "distance": 0.09719991683959961,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "model": "qwen3.5:4b",
+  "hybrid": true,
+  "strict": true,
+  "normalized": "Sáng dậy e hắt hơi với ngứa mũi suốt, cần để ý thêm gì ạ?",
+  "entities": [
+    {
+      "text": "e hắt hơi",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "ngứa mũi suốt",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08657211065292358, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "e hắt hơi",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "ngứa mũi suốt",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Tình trạng hắt hơi liên tục kèm ngứa mũi suốt sáng dậy thường là dấu hiệu của viêm mũi dị ứng hoặc viêm mũi vận mạch.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nguyên nhân phổ biến nhất là tiếp xúc với dị nguyên môi trường như bụi bẩn, lông thú, phấn hoa khi thức dậy sau giấc ngủ.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Cần lưu ý các triệu chứng đi kèm như sổ mũi, nghẹt mũi, chảy nước mắt hoặc ngứa mắt để xác định mức độ nặng nhẹ.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nếu triệu chứng kéo dài hơn 7–10 ngày không cải thiện hoặc xuất hiện biến chứng thì cần đến cơ sở y tế ngay."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1532,
+        "gen_tokens": 124,
+        "prompt_s": 16.6,
+        "gen_s": 18.2,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 49.97,
+        "total_s": 68.2
+      },
+      "sources": [
+        {
+          "text": "Dị ứng thời tiết - Triệu chứng của dị ứng thời tiết - Các triệu chứng phổ biến\n- Hắt xì.\n- Sổ mũi hoặc nghẹt mũi.\n- Chảy nước mắt và ngứa mắt.\n- Ngứa họng hoặc ống tai.\n- Nghẹt tai.\n- Chảy nước mũi xuống họng.",
+          "question": "Triệu chứng của dị ứng thời tiết - Các triệu chứng phổ biến",
+          "link": "https://youmed.vn/tin-tuc/di-ung-thoi-tiet-nhan-dien-dieu-tri-va-cach-phong-ngua/",
+          "distance": 0.11541140079498291,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Viêm mũi xoang cấp - Điều trị/Xử lý tại nhà có được không?\nCó thể xử trí ban đầu tại nhà khi triệu chứng nhẹ kéo dài ít hơn 7 – 10 ngày và chưa có các dấu hiệu gợi ý biến chứng. Mục đích chính là giảm nhẹ triệu chứng và giảm thời gian hồi phục.11 12 Một số cách có thể áp dụng tại nhà như:11 12 - Dùng khăn ẩm, ấm lau mặt nhiều lần một ngày có làm giảm cảm giác căng tức ở mặt.\n- Uống nhiều nước.\n- Rửa mũi bằng nước muối sinh lý nhiều lần một ngày. Đây là sản phẩm không kê toa, giúp làm loãng bớt dịch tiết mũi và dịch dễ được dẫn lưu hơn.\n- Xông hơi mũi cũng giúp làm loãng bớt dịch tiết mũi.\n- Có thể sử dụng máy tạo ẩm để làm không khí trong phòng duy trì độ ẩm nhất định.\n- Không nên bay khi đang nghẹt mũi hoặc thay đổi đột ngột nhiệt độ, từ lạnh sang nóng hay ngược lại.",
+          "question": "Viêm mũi xoang cấp - Điều trị/Xử lý tại nhà có được không?",
+          "link": "https://youmed.vn/tin-tuc/viem-mui-xoang-cap/",
+          "distance": 0.112518310546875,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: 1 năm trở lại đây cứ 1 tuần 1 lần em hay bị hắt hơi liên tục, rồi chảy nước mũi, ngứa mũi rất khó chịu. Tối nằm em \nĐáp: Tình trạng của bạn thường là do viêm mũi dị ứng hoặc viêm mũi vận mạch, bệnh dễ tái phát khi thay đổi môi trường như thời tiết, môi trường điều hòa, chăn đệm có nhiều bụi bông, trong nhà có người hút thuốc, nuôi chim cảnh, t",
+          "question": "1 năm trở lại đây cứ 1 tuần 1 lần em hay bị hắt hơi liên tục, rồi chảy nước mũi, ngứa mũi rất khó chịu. Tối nằm em khó chịu nhưng cứ ngủ dậy hôm sau lại đỡ. Cứ tuần em lại lặp lại tình trạng đó. Bác sĩ cho em hỏi hắt hơi liên tục, chảy nước mũi gây khó chịu về đêm, sáng ngủ dậy thấy đỡ là bệnh gì? Có phải viêm mũi dị ứng không ạ?\nHà Hoa (1992)\nChào bác sĩ dạo gần đây em hay bị hắt xì và chảy nước mũi vào ban đêm nhưng sáng dậy lại khoẻ, bác sĩ cho em hỏi là em bị bệnh gì vậy ạ? Mong bác sĩ tư vấn. Xin cảm ơn.",
+          "link": "",
+          "distance": 0.08290445804595947,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: chào các bác sĩ ạ. khoảng vào đầu tết dương lịch em hay đi lại trên đường lạnh và bị hắt hơi chảy mũi ngạt mũi. kho\nĐáp: nếu bạn bị viêm mũi dị ứng thì không thể khỏi hoàn toàn được ạ, khi gặp tác nhân gây dị ứng bệnh của bạn sẽ lại nặng thêm.",
+          "question": "chào các bác sĩ ạ. khoảng vào đầu tết dương lịch em hay đi lại trên đường lạnh và bị hắt hơi chảy mũi ngạt mũi. khoảng cuối tháng đi khám thì được chẩn đoán viêm mũi dị ứng. đã dùng thuốc đầy đủ nhưng chỉ hết lúc dùng thuốc thôi. không dùng thuốc nữa vẫn bị hắt hơi khá nhiều, sổ mũi ít và ngạt về đêm nhưng cũng ít. bây giờ em phải rửa mũi bằng muối và xịt muối biển thường xuyên mới đỡ. bác sĩ cho em hỏi liệu em có nên đi khám tiếp không ạ vì em tái khám thì phòng khám nói ổn rồi",
+          "link": "",
+          "distance": 0.09739840030670166,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: dạo gần đây con hay bị nghẹt mũi, hắt hơi, chảy nước mũi trắng trong và mỏi, ngứa mắt bị nhiều nhất vào ban đêm khi\nĐáp: có 2 yếu tố quan trọng để xác định viêm mũi dị ứng hay không, đó là tiền sử tiếp xúc dị nguyên, hay gọi nôm na là tiền sử dị ứng với các dị nguyên từ môi trường cũng như nội sinh khác (nếu có) và triệu chứng lâm sàng trực ti",
+          "question": "dạo gần đây con hay bị nghẹt mũi, hắt hơi, chảy nước mũi trắng trong và mỏi, ngứa mắt bị nhiều nhất vào ban đêm khi ngủ ạ. Vì nghĩ do mền gối ga nệm nên con đã thay hết rồi nhưng vẫn bị không biết bệnh của con có phải viêm mũi dị ứng không ạ?",
+          "link": "",
+          "distance": 0.09719991683959961,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "answer": "- Tình trạng hắt hơi liên tục kèm ngứa mũi suốt sáng dậy thường là dấu hiệu của viêm mũi dị ứng hoặc viêm mũi vận mạch.\n- Nguyên nhân phổ biến nhất là tiếp xúc với dị nguyên môi trường như bụi bẩn, lông thú, phấn hoa khi thức dậy sau giấc ngủ.\n- Cần lưu ý các triệu chứng đi kèm như sổ mũi, nghẹt mũi, chảy nước mắt hoặc ngứa mắt để xác định mức độ nặng nhẹ.\n- Nếu triệu chứng kéo dài hơn 7–10 ngày không cải thiện hoặc xuất hiện biến chứng thì cần đến cơ sở y tế ngay.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Tình trạng hắt hơi liên tục kèm ngứa mũi suốt sáng dậy thường là dấu hiệu của viêm mũi dị ứng hoặc viêm mũi vận mạch.\n- Nguyên nhân phổ biến nhất là tiếp xúc với dị nguyên môi trường như bụi bẩn, lông thú, phấn hoa khi thức dậy sau giấc ngủ.\n- Cần lưu ý các triệu chứng đi kèm như sổ mũi, nghẹt mũi, chảy nước mắt hoặc ngứa mắt để xác định mức độ nặng nhẹ.\n- Nếu triệu chứng kéo dài hơn 7–10 ngày không cải thiện hoặc xuất hiện biến chứng thì cần đến cơ sở y tế ngay."
+}

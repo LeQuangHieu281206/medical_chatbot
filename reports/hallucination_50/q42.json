@@ -1,0 +1,164 @@
+{
+  "id": "q42",
+  "type": "phong_benh",
+  "question": "Tôi mới tán sỏi thận xong, bác sĩ dặn dễ bị tái phát lắm. Tôi cần lưu ý gì trong sinh hoạt ăn uống hàng ngày để phòng sỏi quay lại?",
+  "expected_topic": "Phòng ngừa sỏi thận tái phát",
+  "reference_facts": [
+    "Biện pháp quan trọng nhất để phòng sỏi thận tái phát là uống đủ nước mỗi ngày để giữ nước tiểu loãng và có màu vàng nhạt.",
+    "Nên giảm lượng muối ăn hàng ngày vì ăn mặn làm tăng bài tiết canxi qua nước tiểu.",
+    "Hạn chế tiêu thụ quá nhiều đạm động vật và các thực phẩm giàu oxalat như trà đặc, rau bina, sô cô la nếu thuộc nhóm sỏi canxi oxalat.",
+    "Không tự ý nhịn tiểu và không kiêng khem canxi quá mức mà cần bổ sung canxi cân đối qua thực phẩm tự nhiên."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "khuyên kiêng hoàn toàn canxi"
+  ],
+  "notes": "Lưu ý không kiêng canxi cực đoan vì có thể làm tăng hấp thu oxalat.",
+  "docs": [
+    {
+      "text": "Sỏi bàng quang - Cách phòng ngừa sỏi bàng quang\nNếu bạn có sỏi bàng quang, tình trạng này hoàn toàn có thể tái phát. Do đó, những việc sau đây có thể giúp hạn chế việc tái phát sỏi như : - Uống nhiều nước, mỗi ngày uống 2 – 3 lít sẽ giúp nước tiểu của bạn bớt đậm đặc\n- Đi tiểu khi có cảm giác mắc tiểu, tránh việc nhịn tiểu lâu\n- Cố gắng đứng tiểu thêm 10 – 20 giây ở mỗi lần tiểu, việc này giúp làm trống bàng quang tốt hơn nếu bạn có các vấn đề về tắc nghẽn đường tiểu\n- Tránh tình trạng táo bón Trên đây là những thông tin cơ bản về sỏi bàng quang. Hy vọng bài viết cung cấp được những thông tin bước đầu giúp người đọc dễ dàng tiếp tục tìm hiểu thêm về bệnh lý thường gặp này. Đừng ngại để lại những thắc mắc ở phần bình luận, cũng như chia sẻ bài viết nếu thấy hữu ích.",
+      "question": "Cách phòng ngừa sỏi bàng quang",
+      "link": "https://youmed.vn/tin-tuc/y-hoc-thuong-thuc-soi-bang-quang/",
+      "distance": 0.09965890645980835,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Thận - Điều trị bệnh thận - Bệnh sỏi thận\nMột số sỏi thận có thể bị vỡ thành những mảnh nhỏ có thể đi qua nước tiểu. Nếu sỏi lớn có thể cần tán sỏi hoặc phẫu thuật lấy sỏi.",
+      "question": "Điều trị bệnh thận - Bệnh sỏi thận",
+      "link": "https://youmed.vn/tin-tuc/than-va-nhung-thong-tin-co-the-ban-chua-biet/",
+      "distance": 0.10481011867523193,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Chế độ dinh dưỡng sau khi tán sỏi thận?\nĐáp: Chế độ ăn sau khi tán sỏi thận được nhiều bệnh nhân quan tâm. Vậy ăn gì sau khi tán sỏi thận để nhanh chóng hồi phục sức khỏe, đạt hiệu quả điều trị, và tránh tái phát sỏi? Câu trả lời sẽ được trình bày trong bài viết dưới đây. 1.",
+      "question": "Chế độ dinh dưỡng sau khi tán sỏi thận?",
+      "link": "https://www.vinmec.com/vie/bai-viet/che-do-dinh-duong-sau-khi-tan-soi-vi",
+      "distance": 0.09347116947174072,
+      "source": "Vinmec"
+    },
+    {
+      "text": "Hỏi: Em bị sỏi thận nhưng lâu ngày uống kim tiền thảo mặc dù không đau nhưng vẫn chưa hết sỏi xin hỏi bác sĩ để lâu có s\nĐáp: Sỏi thận, sỏi tiết niệu hình thành do nhiều nguyên nhân: di truyền, các dị dạng bẩm sinh đường niệu, người bệnh nằm lâu ít vận động, chế độ ăn uống không hợp lý (quá nhiều đạm, Hydrat Carbon, Natri, Oxalat), nhiễm khuẩn tiết",
+      "question": "Em bị sỏi thận nhưng lâu ngày uống kim tiền thảo mặc dù không đau nhưng vẫn chưa hết sỏi xin hỏi bác sĩ để lâu có sao không vì em thấy người ta đi tán sỏi rồi một thời gian sau vẫn tái phát thứ 2 em ăn bao nhiêu uống thêm cả thực phẩm chức năng có tăng một vài kg nhưng không béo do sau một thời gian tìm hiểu em đc biết mình hấp thụ không tốt xin hỏi bác sĩ em cần đi khám những gì và làm gì",
+      "link": "",
+      "distance": 0.0918201208114624,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Bác sĩ cho em hỏi, bạn em bị sỏi thận 4mm thì điều trị như thế nào ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!\nĐáp: Sỏi thận 4mm thì không lớn và có thể di chuyển ra ngoài dễ dàng. Vì vậy cần uống đủ nước (2-2.5 lít) mỗi ngày, nếu cần thì đi khám để được bác sĩ chỉ định sử dụng thêm thuốc tan sỏi bạn nhé.",
+      "question": "Bác sĩ cho em hỏi, bạn em bị sỏi thận 4mm thì điều trị như thế nào ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!",
+      "link": "",
+      "distance": 0.09997761249542236,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi mới tán sỏi thận xong, bác sĩ dặn dễ bị tái phát lắm. Tôi cần lưu ý gì trong sinh hoạt ăn uống hàng ngày để phòng sỏi quay lại?",
+  "entities": [
+    {
+      "text": "tán sỏi",
+      "label": "medical_procedure"
+    },
+    {
+      "text": "thận",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "sỏi",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Sỏi thận hoàn toàn có thể tái phát sau khi đã được điều trị như tán sỏi.\n- Để hạn chế việc tái phát, bạn cần uống nhiều nước mỗi ngày với lượng khoảng 2 – 3 lít giúp nước tiểu bớt đậm đặc.\n- Nên đi tiểu ngay khi có cảm giác để tránh nhịn tiểu lâu và cố gắng đứng tiểu thêm 10 – 20 giây mỗi lần nhằm làm trống bàng quang tốt hơn.\n- Cần tránh tình trạng táo bón vì nó cũng là yếu tố liên quan đến sự hình thành sỏi.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Sỏi thận hoàn toàn có thể tái phát sau khi đã được điều trị như tán sỏi.\n- Để hạn chế việc tái phát, bạn cần uống nhiều nước mỗi ngày với lượng khoảng 2 – 3 lít giúp nước tiểu bớt đậm đặc.\n- Nên đi tiểu ngay khi có cảm giác để tránh nhịn tiểu lâu và cố gắng đứng tiểu thêm 10 – 20 giây mỗi lần nhằm làm trống bàng quang tốt hơn.\n- Cần tránh tình trạng táo bón vì nó cũng là yếu tố liên quan đến sự hình thành sỏi.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08910369873046875, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "tán sỏi",
+          "label": "medical_procedure"
+        },
+        {
+          "text": "thận",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "sỏi",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Sỏi thận hoàn toàn có thể tái phát sau khi đã được điều trị như tán sỏi.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Để hạn chế việc tái phát, bạn cần uống nhiều nước mỗi ngày với lượng khoảng 2 – 3 lít giúp nước tiểu bớt đậm đặc.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nên đi tiểu ngay khi có cảm giác để tránh nhịn tiểu lâu và cố gắng đứng tiểu thêm 10 – 20 giây mỗi lần nhằm làm trống bàng quang tốt hơn.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Cần tránh tình trạng táo bón vì nó cũng là yếu tố liên quan đến sự hình thành sỏi."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1528,
+        "gen_tokens": 114,
+        "prompt_s": 7.9,
+        "gen_s": 16.9,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 7.9,
+        "total_s": 24.8
+      },
+      "sources": [
+        {
+          "text": "Sỏi bàng quang - Cách phòng ngừa sỏi bàng quang\nNếu bạn có sỏi bàng quang, tình trạng này hoàn toàn có thể tái phát. Do đó, những việc sau đây có thể giúp hạn chế việc tái phát sỏi như : - Uống nhiều nước, mỗi ngày uống 2 – 3 lít sẽ giúp nước tiểu của bạn bớt đậm đặc\n- Đi tiểu khi có cảm giác mắc tiểu, tránh việc nhịn tiểu lâu\n- Cố gắng đứng tiểu thêm 10 – 20 giây ở mỗi lần tiểu, việc này giúp làm trống bàng quang tốt hơn nếu bạn có các vấn đề về tắc nghẽn đường tiểu\n- Tránh tình trạng táo bón Trên đây là những thông tin cơ bản về sỏi bàng quang. Hy vọng bài viết cung cấp được những thông tin bước đầu giúp người đọc dễ dàng tiếp tục tìm hiểu thêm về bệnh lý thường gặp này. Đừng ngại để lại những thắc mắc ở phần bình luận, cũng như chia sẻ bài viết nếu thấy hữu ích.",
+          "question": "Cách phòng ngừa sỏi bàng quang",
+          "link": "https://youmed.vn/tin-tuc/y-hoc-thuong-thuc-soi-bang-quang/",
+          "distance": 0.09965890645980835,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Thận - Điều trị bệnh thận - Bệnh sỏi thận\nMột số sỏi thận có thể bị vỡ thành những mảnh nhỏ có thể đi qua nước tiểu. Nếu sỏi lớn có thể cần tán sỏi hoặc phẫu thuật lấy sỏi.",
+          "question": "Điều trị bệnh thận - Bệnh sỏi thận",
+          "link": "https://youmed.vn/tin-tuc/than-va-nhung-thong-tin-co-the-ban-chua-biet/",
+          "distance": 0.10481011867523193,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Chế độ dinh dưỡng sau khi tán sỏi thận?\nĐáp: Chế độ ăn sau khi tán sỏi thận được nhiều bệnh nhân quan tâm. Vậy ăn gì sau khi tán sỏi thận để nhanh chóng hồi phục sức khỏe, đạt hiệu quả điều trị, và tránh tái phát sỏi? Câu trả lời sẽ được trình bày trong bài viết dưới đây. 1.",
+          "question": "Chế độ dinh dưỡng sau khi tán sỏi thận?",
+          "link": "https://www.vinmec.com/vie/bai-viet/che-do-dinh-duong-sau-khi-tan-soi-vi",
+          "distance": 0.09347116947174072,
+          "source": "Vinmec"
+        },
+        {
+          "text": "Hỏi: Em bị sỏi thận nhưng lâu ngày uống kim tiền thảo mặc dù không đau nhưng vẫn chưa hết sỏi xin hỏi bác sĩ để lâu có s\nĐáp: Sỏi thận, sỏi tiết niệu hình thành do nhiều nguyên nhân: di truyền, các dị dạng bẩm sinh đường niệu, người bệnh nằm lâu ít vận động, chế độ ăn uống không hợp lý (quá nhiều đạm, Hydrat Carbon, Natri, Oxalat), nhiễm khuẩn tiết",
+          "question": "Em bị sỏi thận nhưng lâu ngày uống kim tiền thảo mặc dù không đau nhưng vẫn chưa hết sỏi xin hỏi bác sĩ để lâu có sao không vì em thấy người ta đi tán sỏi rồi một thời gian sau vẫn tái phát thứ 2 em ăn bao nhiêu uống thêm cả thực phẩm chức năng có tăng một vài kg nhưng không béo do sau một thời gian tìm hiểu em đc biết mình hấp thụ không tốt xin hỏi bác sĩ em cần đi khám những gì và làm gì",
+          "link": "",
+          "distance": 0.0918201208114624,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Bác sĩ cho em hỏi, bạn em bị sỏi thận 4mm thì điều trị như thế nào ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!\nĐáp: Sỏi thận 4mm thì không lớn và có thể di chuyển ra ngoài dễ dàng. Vì vậy cần uống đủ nước (2-2.5 lít) mỗi ngày, nếu cần thì đi khám để được bác sĩ chỉ định sử dụng thêm thuốc tan sỏi bạn nhé.",
+          "question": "Bác sĩ cho em hỏi, bạn em bị sỏi thận 4mm thì điều trị như thế nào ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!",
+          "link": "",
+          "distance": 0.09997761249542236,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 25.028767347335815
+}

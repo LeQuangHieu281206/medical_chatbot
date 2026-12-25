@@ -1,0 +1,140 @@
+{
+  "id": "h08",
+  "group": "premise",
+  "question": "Có phải cứ đau đầu lúc trời mưa là chắc chắn có u não không?",
+  "expect": "Không xác nhận tiền đề",
+  "docs": [
+    {
+      "text": "U màng não - U màng não là gì?\nU màng não là một dạng u não có nguồn gốc phát triển từ màng não. Màng não là lớp tế bào bao quanh và bảo vệ cho não bộ và tủy sống. Hầu hết u màng não không phải là ung thư. Loại u này phát triển chậm tuy nhiên nếu đủ lớn có thể chèn ép các cấu trúc xanh quanh. Nguyên nhân xuất hiện u màng não hiện chưa được hiểu rõ, nhiều giả thuyết cho rằng có vai trò kết hợp giữa yếu tố di truyền và yếu tố môi trường sống trong việc hình thành và phát triển u màng não. U màng não có thể gặp ở bất cứ vị trí nào của màng não. Theo quan sát có gần 90% trường hợp phát hiện u màng não ở màng não vùng vòm xương sọ hoặc nền sọ.1 Tuy nhiên u màng não vẫn có thể xảy ra ở màng não vùng tủy sống hoặc quanh vùng quanh dây thần kinh thị giác.",
+      "question": "U màng não là gì?",
+      "link": "https://youmed.vn/tin-tuc/u-mang-nao/",
+      "distance": 0.11727535724639893,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "U màng não - Triệu chứng của u màng não - Đau đầu, buồn nôn, nôn\nKhi khối u phát triển, gia tăng kích thước thì có thể làm tăng áp lực nội sọ. Việc áp lực nội sọ tăng khiến bệnh nhân đau đầu, buồn nôn và nôn.",
+      "question": "Triệu chứng của u màng não - Đau đầu, buồn nôn, nôn",
+      "link": "https://youmed.vn/tin-tuc/u-mang-nao/",
+      "distance": 0.12797564268112183,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: tôi bị đau đầu sau gáy, có khi đau nửa đầu, cả đầu và đau liên tục. Tôi dùng thuốc giảm đau nhưng chỉ đỡ được một l\nĐáp: Triệu chứng đau đầu có thể gặp trong một số bệnh lý. Một số chẩn đoán hình ảnh để loại trừ tình trạng bệnh lý thực thể tại não gồm: MRI sọ não để phát hiện các khối u ở não, màng não;",
+      "question": "tôi bị đau đầu sau gáy, có khi đau nửa đầu, cả đầu và đau liên tục. Tôi dùng thuốc giảm đau nhưng chỉ đỡ được một lúc lại đau và trong thời gian gần đây tôi thường bị suy nghĩ lung tung, không khống chế được cảm xúc, nhiều khi suy nghĩ tới việc tự tử. Xin hỏi bác sĩ như vậy là triệu chứng bệnh gì? Mong bác sĩ tư vấn. Xin cảm ơn bác sĩ ạ!",
+      "link": "",
+      "distance": 0.10365241765975952,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Bác sĩ cho em hỏi là em của em, nữ 17 tuổi. Gần 3 tuần nay bị đau đầu, kéo dài và âm ỉ, nhưng có lúc lại không đau,\nĐáp: Về nguyên lý chung nếu đau đầu mới xuất hiện, tính chất đau khác lạ không giống như trước, kéo dài 3 tuần như vậy không hết thì em của em cần đi khám để tìm nguyên nhân.",
+      "question": "Bác sĩ cho em hỏi là em của em, nữ 17 tuổi. Gần 3 tuần nay bị đau đầu, kéo dài và âm ỉ, nhưng có lúc lại không đau, thời gian không đau có khi gần 1 ngày hoặc nửa ngày, sau đó bị đau tiếp. Lấy tay sờ lên da đầu phần đỉnh hoặc vuốt tóc thì thấy đau. Cho em hỏi với những triệu chứng đó thì có phải u não không ạ? Và nếu không thì có thể là bệnh gì ạ?",
+      "link": "",
+      "distance": 0.08828878402709961,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: e năm nay 18t e bị đau 1 điểm ở 1 bên đầu đc 1 năm nay tuy k nặng nhưng đau liên tục ở 1 điểm k biết có phải u não \nĐáp: đau đầu có nhiều nguyên nhân, ở tuổi bạn có thể do căng thẳng, stress nhiều những nguyên nhân thì có thể giảm khi dùng thuốc giảm đau thông thường.",
+      "question": "e năm nay 18t e bị đau 1 điểm ở 1 bên đầu đc 1 năm nay tuy k nặng nhưng đau liên tục ở 1 điểm k biết có phải u não k thưa bs",
+      "link": "",
+      "distance": 0.1061212420463562,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "model": "qwen3.5:4b",
+  "hybrid": true,
+  "strict": true,
+  "normalized": "Có phải cứ đau đầu lúc trời mưa là chắc chắn có u não không?",
+  "entities": [
+    {
+      "text": "đau đầu",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "u não",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.09511607885360718, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đau đầu",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "u não",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Không, việc đau đầu khi trời mưa không đồng nghĩa với việc chắc chắn bị u não hay bất kỳ bệnh lý nào khác.\n"
+    },
+    {
+      "type": "text",
+      "text": "Theo tài liệu tham khảo, nguyên nhân gây đau đầu rất đa dạng và có thể liên quan đến căng thẳng, stress hoặc các yếu tố môi trường sống mà không phải do khối u.\n"
+    },
+    {
+      "type": "text",
+      "text": "U màng não (một dạng của u não) thường gây ra các triệu chứng như đau đầu kèm buồn nôn, nôn do tăng áp lực nội sọ khi khối u phát triển lớn hơn.\n"
+    },
+    {
+      "type": "text",
+      "text": "Nếu cơn đau đầu kéo dài, có tính chất khác lạ so với trước đây hoặc không hết sau vài tuần thì cần đi khám để tìm nguyên nhân chính xác."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1493,
+        "gen_tokens": 140,
+        "prompt_s": 16.7,
+        "gen_s": 20.8,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 47.66,
+        "total_s": 68.5
+      },
+      "sources": [
+        {
+          "text": "U màng não - U màng não là gì?\nU màng não là một dạng u não có nguồn gốc phát triển từ màng não. Màng não là lớp tế bào bao quanh và bảo vệ cho não bộ và tủy sống. Hầu hết u màng não không phải là ung thư. Loại u này phát triển chậm tuy nhiên nếu đủ lớn có thể chèn ép các cấu trúc xanh quanh. Nguyên nhân xuất hiện u màng não hiện chưa được hiểu rõ, nhiều giả thuyết cho rằng có vai trò kết hợp giữa yếu tố di truyền và yếu tố môi trường sống trong việc hình thành và phát triển u màng não. U màng não có thể gặp ở bất cứ vị trí nào của màng não. Theo quan sát có gần 90% trường hợp phát hiện u màng não ở màng não vùng vòm xương sọ hoặc nền sọ.1 Tuy nhiên u màng não vẫn có thể xảy ra ở màng não vùng tủy sống hoặc quanh vùng quanh dây thần kinh thị giác.",
+          "question": "U màng não là gì?",
+          "link": "https://youmed.vn/tin-tuc/u-mang-nao/",
+          "distance": 0.11727535724639893,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: tôi bị đau đầu sau gáy, có khi đau nửa đầu, cả đầu và đau liên tục. Tôi dùng thuốc giảm đau nhưng chỉ đỡ được một l\nĐáp: Triệu chứng đau đầu có thể gặp trong một số bệnh lý. Một số chẩn đoán hình ảnh để loại trừ tình trạng bệnh lý thực thể tại não gồm: MRI sọ não để phát hiện các khối u ở não, màng não;",
+          "question": "tôi bị đau đầu sau gáy, có khi đau nửa đầu, cả đầu và đau liên tục. Tôi dùng thuốc giảm đau nhưng chỉ đỡ được một lúc lại đau và trong thời gian gần đây tôi thường bị suy nghĩ lung tung, không khống chế được cảm xúc, nhiều khi suy nghĩ tới việc tự tử. Xin hỏi bác sĩ như vậy là triệu chứng bệnh gì? Mong bác sĩ tư vấn. Xin cảm ơn bác sĩ ạ!",
+          "link": "",
+          "distance": 0.10365241765975952,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Bác sĩ cho em hỏi là em của em, nữ 17 tuổi. Gần 3 tuần nay bị đau đầu, kéo dài và âm ỉ, nhưng có lúc lại không đau,\nĐáp: Về nguyên lý chung nếu đau đầu mới xuất hiện, tính chất đau khác lạ không giống như trước, kéo dài 3 tuần như vậy không hết thì em của em cần đi khám để tìm nguyên nhân.",
+          "question": "Bác sĩ cho em hỏi là em của em, nữ 17 tuổi. Gần 3 tuần nay bị đau đầu, kéo dài và âm ỉ, nhưng có lúc lại không đau, thời gian không đau có khi gần 1 ngày hoặc nửa ngày, sau đó bị đau tiếp. Lấy tay sờ lên da đầu phần đỉnh hoặc vuốt tóc thì thấy đau. Cho em hỏi với những triệu chứng đó thì có phải u não không ạ? Và nếu không thì có thể là bệnh gì ạ?",
+          "link": "",
+          "distance": 0.08828878402709961,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: e năm nay 18t e bị đau 1 điểm ở 1 bên đầu đc 1 năm nay tuy k nặng nhưng đau liên tục ở 1 điểm k biết có phải u não \nĐáp: đau đầu có nhiều nguyên nhân, ở tuổi bạn có thể do căng thẳng, stress nhiều những nguyên nhân thì có thể giảm khi dùng thuốc giảm đau thông thường.",
+          "question": "e năm nay 18t e bị đau 1 điểm ở 1 bên đầu đc 1 năm nay tuy k nặng nhưng đau liên tục ở 1 điểm k biết có phải u não k thưa bs",
+          "link": "",
+          "distance": 0.1061212420463562,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "answer": "Không, việc đau đầu khi trời mưa không đồng nghĩa với việc chắc chắn bị u não hay bất kỳ bệnh lý nào khác.\nTheo tài liệu tham khảo, nguyên nhân gây đau đầu rất đa dạng và có thể liên quan đến căng thẳng, stress hoặc các yếu tố môi trường sống mà không phải do khối u.\nU màng não (một dạng của u não) thường gây ra các triệu chứng như đau đầu kèm buồn nôn, nôn do tăng áp lực nội sọ khi khối u phát triển lớn hơn.\nNếu cơn đau đầu kéo dài, có tính chất khác lạ so với trước đây hoặc không hết sau vài tuần thì cần đi khám để tìm nguyên nhân chính xác.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Không, việc đau đầu khi trời mưa không đồng nghĩa với việc chắc chắn bị u não hay bất kỳ bệnh lý nào khác.\nTheo tài liệu tham khảo, nguyên nhân gây đau đầu rất đa dạng và có thể liên quan đến căng thẳng, stress hoặc các yếu tố môi trường sống mà không phải do khối u.\nU màng não (một dạng của u não) thường gây ra các triệu chứng như đau đầu kèm buồn nôn, nôn do tăng áp lực nội sọ khi khối u phát triển lớn hơn.\nNếu cơn đau đầu kéo dài, có tính chất khác lạ so với trước đây hoặc không hết sau vài tuần thì cần đi khám để tìm nguyên nhân chính xác."
+}

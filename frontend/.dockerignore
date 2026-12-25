@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+coverage/
+tests/
+*.log
+.env
+.env.*
+AGENTS.md
+README.md

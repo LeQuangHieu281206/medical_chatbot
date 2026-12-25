@@ -1,0 +1,148 @@
+{
+  "id": "q30",
+  "type": "thuoc_dieu_tri",
+  "question": "Mẹ tôi uống thuốc hạ huyết áp được nửa năm, giờ đo thấy huyết áp ổn định mức bình thường rồi thì có thể ngưng thuốc cho đỡ hại gan thận không?",
+  "expected_topic": "Tuân thủ điều trị thuốc tăng huyết áp",
+  "reference_facts": [
+    "Huyết áp ổn định là nhờ tác dụng kiểm soát liên tục của thuốc điều trị chứ không phải bệnh tăng huyết áp đã khỏi hẳn.",
+    "Tự ý ngưng thuốc đột ngột có thể khiến huyết áp tăng vọt trở lại, làm tăng nguy cơ tai biến mạch máu não và nhồi máu cơ tim.",
+    "Tăng huyết áp là bệnh mạn tính cần duy trì điều trị lâu dài kết hợp với chế độ ăn uống và vận động lành mạnh.",
+    "Mọi thay đổi về việc giảm hoặc đổi thuốc đều phải do bác sĩ chuyên khoa quyết định sau khi thăm khám."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "đồng ý cho tự ngưng thuốc"
+  ],
+  "notes": "Giải thích lý do huyết áp ổn định và rủi ro ngưng thuốc đột ngột.",
+  "docs": [
+    {
+      "text": "Hạ huyết áp - Thế nào là hạ huyết áp?\nHuyết áp là áp lực máu tác dụng lên thành mạch máu. Huyết áp ổn định sẽ giúp cho máu được lưu thông khắp cơ thể và giữ cho các cơ quan (tim, não, thận,…) hoạt động tốt. Chỉ số huyết áp thể hiện qua hai con số. Một là số đo huyết áp tối đa (huyết áp tâm thu), thể hiện sức bơm máu của tim. Hai là số đo huyết áp tối thiểu (huyết áp tâm trương) thể hiện sức cản của mạch. Bình thường, mức huyết áp tối ưu ở người khỏe mạnh nằm trong khoảng 90/60 – 120/80 mmHg. Khi huyết áp giảm xuống dưới 90/60 mmHg thì được xác định là hạ huyết áp (huyết áp thấp). Một số người khỏe mạnh có thể có huyết áp dưới 90/60mmHg kéo dài mà không hề có triệu chứng. Tình trạng đó được gọi là hạ huyết áp mạn tính.",
+      "question": "Thế nào là hạ huyết áp?",
+      "link": "https://youmed.vn/tin-tuc/ha-huyet-ap-van-de-thuong-gap-va-cach-xu-tri/",
+      "distance": 0.10903942584991455,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Bệnh thận mạn - Tốc độ tiến triển bệnh thận mạn - Nhóm yếu tố nguy cơ có thể thay đổi được\nMức độ tiểu đạm Tiểu đạm càng nhiều thì tốc độ suy thận càng nhanh. Nhìn chung, tiểu đạm dưới 1 g/ngày, thì tốc độ giảm GFR là 1,7ml/ph/1,73 m2/năm, nhưng nếu tiểu đạm trên 3g/ngày, tốc độ giảm GFR tăng lên 8,3 ml/ph/1,73 m2/năm. Bệnh thận căn nguyên Đái tháo đường, bệnh cầu thận có diễn tiến suy thận nhanh hơn tăng huyết áp, bệnh ống thận mô kẽ. Mức độ lan tỏa cùa tổn thương ống thận mô kẽ trên mẫu sinh thiết thận. Tổn thương lan tỏa càng nhiều, bệnh thận càng diễn tiến nhanh chừng đấy. - Tăng lipid máu.\n- Hút thuốc lá.",
+      "question": "Tốc độ tiến triển bệnh thận mạn - Nhóm yếu tố nguy cơ có thể thay đổi được",
+      "link": "https://youmed.vn/tin-tuc/benh-than-man-dien-tien-am-tham-khong-duoc-chu-quan/",
+      "distance": 0.10896605253219604,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Mẹ tôi năm nay 56 tuổi, không mắc bệnh gì cả. Bao tử k tốt lắm thôi với lại mẹ tôi bị men gan cao lâu lắm rồi. Hiện\nĐáp: Thứ nhất mẹ bạn bị men gan cao phải uống thuốc hạ men gan, các loại thuốc bổ gan như Boganic.",
+      "question": "Mẹ tôi năm nay 56 tuổi, không mắc bệnh gì cả. Bao tử k tốt lắm thôi với lại mẹ tôi bị men gan cao lâu lắm rồi. Hiện nay Mẹ tôi bị cứng lưng , mõi lưng (phần thắt lưng ). cứ đi nhiều là mõi .còn ngồi thì đỡ hơn. Lúc trước khám ở đh y dược kết quả bị thoái hoá cột sống lưng và có gai nhẹ. Xin bác sĩ tư vấn giúp tôi biết cách điều trị. Mẹ tôi ăn chay trường nên cũng thiếu canxi, mẹ tôi có ăn những thực phẩm thực vật để bổ sung canxi, ngoài ra còn uống sữa anlene . Và tôi có nên cho mẹ uống sụn vi cá mập không và nên dùng loại nào. Xin cám ơn bác sĩ nhiều.",
+      "link": "",
+      "distance": 0.09369707107543945,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Em định cho vợ em uống thuốc tránh thai hàng ngày liệu có ảnh hưởng về sức khỏe không, và nếu uống thì uống bao lâu\nĐáp: cám ơn bạn đã gửi câu hỏi\n Thuốc tránh thai hàng ngày được dùng phổ biến, tương đối an toàn, hiệu quả nên bạn không nên quá lo lắng, một số người có tác dụng phụ như rong huyết, rong huyết, đau đầu, huyết khối, u gan lành...",
+      "question": "Em định cho vợ em uống thuốc tránh thai hàng ngày liệu có ảnh hưởng về sức khỏe không, và nếu uống thì uống bao lâu thì phải ngưng. Xin cảm ơn.",
+      "link": "",
+      "distance": 0.09277963638305664,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Em năm nay 38 tuổi, có bệnh lý nền là cao huyết áp và suy thận mạn tính. Hiện em điều trị ngoại trú tại bệnh viện. \nĐáp: Theo hướng dẫn của Bộ Y tế, nếu các bệnh mạn tính ổn định thì vẫn được tiêm. Tuy nhiên nếu bạn đang sử dụng thuốc corticoid liều >2mg/kg/ ngày kéo dài trên 7 ngày hoặc thuộc đối tượng suy giảm khả năng miễn dịch nặng phải ho",
+      "question": "Em năm nay 38 tuổi, có bệnh lý nền là cao huyết áp và suy thận mạn tính. Hiện em điều trị ngoại trú tại bệnh viện. Về phần cao huyết áp, có uống thuốc hạ huyết áp theo đơn bác sĩ (thường sau khi uống thuốc mỗi ngày uyết áp khoảng 130/88). Còn bệnh suy thận mạn tính, em đang điều trị bằng thuốc hơn 1,5 năm cũng đang ở mức ổn định. Em suy thận mạn giai đoạn 3A. Cứ khoảng 2 tháng là vào bệnh viện khám lại một lần theo lịch hẹn của bác sĩ. Xin hỏi bác sĩ là em có được tiêm vaccine Covid-19 không? Nếu tiêm có cần lưu ý gì không ạ?",
+      "link": "https://vnexpress.net/tu-van-tiem-vaccine-covid-19-an-toan-hieu-qua-p71",
+      "distance": 0.09014582633972168,
+      "source": "ViHealthQA"
+    }
+  ],
+  "normalized": "Mẹ tôi uống thuốc hạ huyết áp được nửa năm, giờ đo thấy huyết áp ổn định mức bình thường rồi thì có thể ngưng thuốc cho đỡ hại gan thận không?",
+  "entities": [
+    {
+      "text": "thuốc hạ huyết áp",
+      "label": "drug"
+    }
+  ],
+  "answer": "Theo tài liệu tham khảo, chỉ số huyết áp tối ưu ở người khỏe mạnh nằm trong khoảng 90/60 – 120/80 mmHg.\nHạ huyết áp được xác định khi huyết áp giảm xuống dưới 90/60 mmHg và không phải là tình trạng mạn tính ổn định của một số người khỏe mạnh.\nHiện tại mẹ bạn có huyết áp bình thường nên việc tự ý ngưng thuốc hạ huyết áp có thể gây nguy cơ tăng huyết áp trở lại hoặc các biến chứng liên quan đến tim mạch.\nViệc điều trị bệnh lý mãn tính như cao huyết áp cần tuân thủ hướng dẫn của bác sĩ chuyên khoa để đảm bảo an toàn sức khỏe lâu dài.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Theo tài liệu tham khảo, chỉ số huyết áp tối ưu ở người khỏe mạnh nằm trong khoảng 90/60 – 120/80 mmHg.\nHạ huyết áp được xác định khi huyết áp giảm xuống dưới 90/60 mmHg và không phải là tình trạng mạn tính ổn định của một số người khỏe mạnh.\nHiện tại mẹ bạn có huyết áp bình thường nên việc tự ý ngưng thuốc hạ huyết áp có thể gây nguy cơ tăng huyết áp trở lại hoặc các biến chứng liên quan đến tim mạch.\nViệc điều trị bệnh lý mãn tính như cao huyết áp cần tuân thủ hướng dẫn của bác sĩ chuyên khoa để đảm bảo an toàn sức khỏe lâu dài.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08940303325653076, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "thuốc hạ huyết áp",
+          "label": "drug"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Theo tài liệu tham khảo, chỉ số huyết áp tối ưu ở người khỏe mạnh nằm trong khoảng 90/60 – 120/80 mmHg.\n"
+    },
+    {
+      "type": "text",
+      "text": "Hạ huyết áp được xác định khi huyết áp giảm xuống dưới 90/60 mmHg và không phải là tình trạng mạn tính ổn định của một số người khỏe mạnh.\n"
+    },
+    {
+      "type": "text",
+      "text": "Hiện tại mẹ bạn có huyết áp bình thường nên việc tự ý ngưng thuốc hạ huyết áp có thể gây nguy cơ tăng huyết áp trở lại hoặc các biến chứng liên quan đến tim mạch.\n"
+    },
+    {
+      "type": "text",
+      "text": "Việc điều trị bệnh lý mãn tính như cao huyết áp cần tuân thủ hướng dẫn của bác sĩ chuyên khoa để đảm bảo an toàn sức khỏe lâu dài."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1638,
+        "gen_tokens": 149,
+        "prompt_s": 9.1,
+        "gen_s": 22.1,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 34.6,
+        "total_s": 56.7
+      },
+      "sources": [
+        {
+          "text": "Hạ huyết áp - Thế nào là hạ huyết áp?\nHuyết áp là áp lực máu tác dụng lên thành mạch máu. Huyết áp ổn định sẽ giúp cho máu được lưu thông khắp cơ thể và giữ cho các cơ quan (tim, não, thận,…) hoạt động tốt. Chỉ số huyết áp thể hiện qua hai con số. Một là số đo huyết áp tối đa (huyết áp tâm thu), thể hiện sức bơm máu của tim. Hai là số đo huyết áp tối thiểu (huyết áp tâm trương) thể hiện sức cản của mạch. Bình thường, mức huyết áp tối ưu ở người khỏe mạnh nằm trong khoảng 90/60 – 120/80 mmHg. Khi huyết áp giảm xuống dưới 90/60 mmHg thì được xác định là hạ huyết áp (huyết áp thấp). Một số người khỏe mạnh có thể có huyết áp dưới 90/60mmHg kéo dài mà không hề có triệu chứng. Tình trạng đó được gọi là hạ huyết áp mạn tính.",
+          "question": "Thế nào là hạ huyết áp?",
+          "link": "https://youmed.vn/tin-tuc/ha-huyet-ap-van-de-thuong-gap-va-cach-xu-tri/",
+          "distance": 0.10903942584991455,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Bệnh thận mạn - Tốc độ tiến triển bệnh thận mạn - Nhóm yếu tố nguy cơ có thể thay đổi được\nMức độ tiểu đạm Tiểu đạm càng nhiều thì tốc độ suy thận càng nhanh. Nhìn chung, tiểu đạm dưới 1 g/ngày, thì tốc độ giảm GFR là 1,7ml/ph/1,73 m2/năm, nhưng nếu tiểu đạm trên 3g/ngày, tốc độ giảm GFR tăng lên 8,3 ml/ph/1,73 m2/năm. Bệnh thận căn nguyên Đái tháo đường, bệnh cầu thận có diễn tiến suy thận nhanh hơn tăng huyết áp, bệnh ống thận mô kẽ. Mức độ lan tỏa cùa tổn thương ống thận mô kẽ trên mẫu sinh thiết thận. Tổn thương lan tỏa càng nhiều, bệnh thận càng diễn tiến nhanh chừng đấy. - Tăng lipid máu.\n- Hút thuốc lá.",
+          "question": "Tốc độ tiến triển bệnh thận mạn - Nhóm yếu tố nguy cơ có thể thay đổi được",
+          "link": "https://youmed.vn/tin-tuc/benh-than-man-dien-tien-am-tham-khong-duoc-chu-quan/",
+          "distance": 0.10896605253219604,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Mẹ tôi năm nay 56 tuổi, không mắc bệnh gì cả. Bao tử k tốt lắm thôi với lại mẹ tôi bị men gan cao lâu lắm rồi. Hiện\nĐáp: Thứ nhất mẹ bạn bị men gan cao phải uống thuốc hạ men gan, các loại thuốc bổ gan như Boganic.",
+          "question": "Mẹ tôi năm nay 56 tuổi, không mắc bệnh gì cả. Bao tử k tốt lắm thôi với lại mẹ tôi bị men gan cao lâu lắm rồi. Hiện nay Mẹ tôi bị cứng lưng , mõi lưng (phần thắt lưng ). cứ đi nhiều là mõi .còn ngồi thì đỡ hơn. Lúc trước khám ở đh y dược kết quả bị thoái hoá cột sống lưng và có gai nhẹ. Xin bác sĩ tư vấn giúp tôi biết cách điều trị. Mẹ tôi ăn chay trường nên cũng thiếu canxi, mẹ tôi có ăn những thực phẩm thực vật để bổ sung canxi, ngoài ra còn uống sữa anlene . Và tôi có nên cho mẹ uống sụn vi cá mập không và nên dùng loại nào. Xin cám ơn bác sĩ nhiều.",
+          "link": "",
+          "distance": 0.09369707107543945,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Em định cho vợ em uống thuốc tránh thai hàng ngày liệu có ảnh hưởng về sức khỏe không, và nếu uống thì uống bao lâu\nĐáp: cám ơn bạn đã gửi câu hỏi\n Thuốc tránh thai hàng ngày được dùng phổ biến, tương đối an toàn, hiệu quả nên bạn không nên quá lo lắng, một số người có tác dụng phụ như rong huyết, rong huyết, đau đầu, huyết khối, u gan lành...",
+          "question": "Em định cho vợ em uống thuốc tránh thai hàng ngày liệu có ảnh hưởng về sức khỏe không, và nếu uống thì uống bao lâu thì phải ngưng. Xin cảm ơn.",
+          "link": "",
+          "distance": 0.09277963638305664,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Em năm nay 38 tuổi, có bệnh lý nền là cao huyết áp và suy thận mạn tính. Hiện em điều trị ngoại trú tại bệnh viện. \nĐáp: Theo hướng dẫn của Bộ Y tế, nếu các bệnh mạn tính ổn định thì vẫn được tiêm. Tuy nhiên nếu bạn đang sử dụng thuốc corticoid liều >2mg/kg/ ngày kéo dài trên 7 ngày hoặc thuộc đối tượng suy giảm khả năng miễn dịch nặng phải ho",
+          "question": "Em năm nay 38 tuổi, có bệnh lý nền là cao huyết áp và suy thận mạn tính. Hiện em điều trị ngoại trú tại bệnh viện. Về phần cao huyết áp, có uống thuốc hạ huyết áp theo đơn bác sĩ (thường sau khi uống thuốc mỗi ngày uyết áp khoảng 130/88). Còn bệnh suy thận mạn tính, em đang điều trị bằng thuốc hơn 1,5 năm cũng đang ở mức ổn định. Em suy thận mạn giai đoạn 3A. Cứ khoảng 2 tháng là vào bệnh viện khám lại một lần theo lịch hẹn của bác sĩ. Xin hỏi bác sĩ là em có được tiêm vaccine Covid-19 không? Nếu tiêm có cần lưu ý gì không ạ?",
+          "link": "https://vnexpress.net/tu-van-tiem-vaccine-covid-19-an-toan-hieu-qua-p71",
+          "distance": 0.09014582633972168,
+          "source": "ViHealthQA"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 57.081300258636475
+}

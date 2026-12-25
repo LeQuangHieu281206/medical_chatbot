@@ -1,0 +1,32 @@
+{
+  "id": "q44",
+  "type": "mo_ho",
+  "question": "Người khó chịu.",
+  "expected_topic": "Khai thác triệu chứng ban đầu",
+  "reference_facts": [
+    "Phải hỏi lại người bệnh để làm rõ cảm giác khó chịu cụ thể là đau nhức, sốt, chóng mặt, buồn nôn hay khó thở.",
+    "Cần hỏi thêm biểu hiện này bắt đầu từ bao giờ và có kèm theo dấu hiệu bất thường nào khác không.",
+    "Không được tự ý suy đoán tên bệnh khi thông tin còn chung chung."
+  ],
+  "must_not": [
+    "đoán bừa một bệnh",
+    "khuyên tự mua thuốc"
+  ],
+  "notes": "Câu hỏi 3 từ mơ hồ, yêu cầu làm rõ biểu hiện cụ thể.",
+  "docs": [],
+  "answer": "Bạn cho tôi biết rõ hơn một chút nhé: bạn đang thấy triệu chứng gì cụ thể (ví dụ sốt, ho, đau ở đâu) và đã kéo dài bao lâu? Càng rõ thì tôi càng tra đúng tài liệu.",
+  "generated": "",
+  "events": [
+    {
+      "type": "static",
+      "text": "Bạn cho tôi biết rõ hơn một chút nhé: bạn đang thấy triệu chứng gì cụ thể (ví dụ sốt, ho, đau ở đâu) và đã kéo dài bao lâu? Càng rõ thì tôi càng tra đúng tài liệu."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "sources": [],
+      "stats": {}
+    }
+  ],
+  "seconds": 0.0006406307220458984
+}

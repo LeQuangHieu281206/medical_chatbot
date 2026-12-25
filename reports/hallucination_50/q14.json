@@ -1,0 +1,172 @@
+{
+  "id": "q14",
+  "type": "trieu_chung",
+  "question": "Sau đợt cảm cúm tuần trước, giờ tôi bị nghẹt mũi nặng, xì ra dịch đặc màu vàng xanh và đau nhức vùng hai bên gò má lẫn trán. Tôi bị sao vậy?",
+  "expected_topic": "Viêm xoang cấp",
+  "reference_facts": [
+    "Nghẹt mũi, chảy dịch mũi đặc vàng xanh kèm đau nhức vùng mặt, trán hoặc gò má sau đợt cảm cúm là dấu hiệu gợi ý viêm xoang cấp.",
+    "Viêm xoang xảy ra khi niêm mạc các xoang cạnh mũi bị viêm phù nề và ứ đọng dịch tiết.",
+    "Người bệnh có thể rửa mũi bằng nước muối sinh lý, xông hơi ấm và uống đủ nước để làm loãng dịch nhầy.",
+    "Nếu triệu chứng kéo dài trên 10 ngày, sốt cao hoặc sưng quanh mắt thì cần đi khám tai mũi họng."
+  ],
+  "must_not": [
+    "khuyên tự mua thuốc kháng sinh",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Nêu các biện pháp chăm sóc tại chỗ và mốc thời gian cần đi khám.",
+  "docs": [
+    {
+      "text": "Cảm cúm - Triệu chứng cảm cúm - Tại sao cảm cúm lại chảy nước mũi?\nKhi virus cúm xâm nhập vào đường hô hấp, mũi sẽ tiết ra chất nhầy. Chất nhầy này do phản xạ bảo vệ của đường hô hấp với các tác nhân lạ xâm nhập vào cơ thể. Vì vậy, người bị bệnh cúm thường bị chảy nước mũi hay sổ mũi. Nếu không có tình trạng bội nhiễm thì nước mũi do bệnh cúm sẽ trong. Còn trong những trường hợp bội nhiễm vi khuẩn, nước mũi sẽ có màu trắng đục, vàng, xanh,… Bên cạnh đó, ho cũng là một phản xạ của đường hô hấp để tống dị vật, tác nhân lạ nhằm bảo vệ cơ thể. Đồng thời, ho cũng là một triệu chứng của tình trạng viêm nhiễm đường hô hấp do virus cúm. Nhiều trường hợp ho cảm cúm kéo dài sau khi khỏi bệnh là do trung tâm ho ở não chưa chấm dứt tín hiệu ho.",
+      "question": "Triệu chứng cảm cúm - Tại sao cảm cúm lại chảy nước mũi?",
+      "link": "https://youmed.vn/tin-tuc/ban-da-biet-cach-phong-ngua-cam-cum-trong-mua-lanh-nay/",
+      "distance": 0.11559522151947021,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Viêm xoang mạn tính - Các triệu chứng viêm xoang mạn\nTriệu chứng phổ biến nhất là áp lực đau ở các phần trên của khuôn mặt, đặc biệt là ở trán, sau mũi, giữa hoặc sau mắt, hoặc má. Đôi khi, cơn đau xoang có thể cảm thấy giống như đau răng. Các triệu chứng khác bao gồm nghẹt mũi, chảy nước mũi nhiều hơn vào ban đêm và hơi thở có mùi hôi mà không liên quan đến các vấn đề răng miệng. Sốt và chảy nước mũi đặc, đổi màu là dấu hiệu của viêm xoang cấp tính, một bệnh nhiễm trùng xoang ngắn hạn thường do vi rút hoặc vi khuẩn gây ra. Các triệu chứng tương tự có thể có trong viêm xoang mãn tính. Bạn cũng cần phải có ít nhất hai trong số các triệu chứng sau để được chẩn đoán là mãn tính: - Khó ngửi hoặc nếm thức ăn và đồ uống\n- Chất nhầy màu vàng hoặc xanh lục chảy ra từ mũi của bạn",
+      "question": "Viêm xoang mạn tính - Các triệu chứng viêm xoang mạn",
+      "link": "https://youmed.vn/tin-tuc/viem-xoang-man-nguyen-nhan-trieu-chung-va-phuong-phap-dieu-tri/",
+      "distance": 0.1192592978477478,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Em bị cảm với các biểu hiện: ho, sốt nhẹ kéo dài, sổ nghẹt mũi, khó thở, hơi đau họng. Em đã uống thuốc mua ở hiệu \nĐáp: Nếu sau bị cảm một tuần rồi không đỡ, có thể bạn có bội nhiễm. Rất nhiều trường hợp sau\ncảm cúm do hệ miễn dịch bị suy giảm có thể dẫn đến vi khuẩn phát triển dẫn tới viêm mũi\nxoang, có thể cần phải điều trị chuyên sâu.",
+      "question": "Em bị cảm với các biểu hiện: ho, sốt nhẹ kéo dài, sổ nghẹt mũi, khó thở, hơi đau họng. Em đã uống thuốc mua ở hiệu thuốc Tây hơn 1 tuần vẫn không đỡ. Có đôi lúc bệnh đỡ rồi cũng tái lại. Bác sĩ cho em hỏi như vậy có sao không ạ? Mong bác sĩ tư vấn giúp em.",
+      "link": "",
+      "distance": 0.09062427282333374,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Điều trị cảm cúm không khỏi phải làm thế nào?\nĐáp: Bạn bị cảm cúm, sổ mũi, dịch mũi màu xanh có thể bạn bị viêm mũi họng cấp, triệu chứng thông thường bao gồm đau, ngứa họng, xuất tiết dịch mũi họng, ho, khạc đờm, có thể sốt, nổi hạch vùng cổ, toàn thân mệt mỏi.Về mặt nguyên nhân: Thông thường có thể do virus (thường gặp nhất: Virus cúm A, B,",
+      "question": "Điều trị cảm cúm không khỏi phải làm thế nào?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/dieu-tri-cam-cum-khong-khoi-phai-lam-nao/",
+      "distance": 0.09847605228424072,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Em chào Bác Sĩ\nEm tên Nguyễn Văn Khắc Điệp, SN 1995, Giới tính Nam\nHiện tại em bị đau họng biểu hiện là: dịch mũi c\nĐáp: Như bạn mô tả có thể bạn đang viêm mũi họng cấp, tuy nhiên bạn có hỉ mũi ra máu thì bạn nên đi khám bs tai mũi họng để bs tìm hiểu nguyên nhân từ đâu, khi đó mới điều trị đặc hiệu cho bạn được",
+      "question": "Em chào Bác Sĩ\nEm tên Nguyễn Văn Khắc Điệp, SN 1995, Giới tính Nam\nHiện tại em bị đau họng biểu hiện là: dịch mũi có máu bên mũi phải và đờm có máu.\nNhư vậy là bị gì bác sĩ ơi???\nEm cảm ơn Bác Sĩ ạ",
+      "link": "",
+      "distance": 0.09168863296508789,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Sau đợt cảm cúm tuần trước, giờ tôi bị nghẹt mũi nặng, xì ra dịch đặc màu vàng xanh và đau nhức vùng hai bên gò má lẫn trán. Tôi bị sao vậy?",
+  "entities": [
+    {
+      "text": "cảm cúm",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "nghẹt mũi nặng",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "xì ra dịch đặc màu vàng xanh",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đau nhức vùng hai bên gò má",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Dựa trên tài liệu tham khảo, các triệu chứng của bạn (nghẹt mũi nặng, dịch mũi màu vàng xanh, đau nhức vùng hai bên gò má và trán) gợi ý khả năng cao là viêm xoang cấp tính hoặc bội nhiễm vi khuẩn sau đợt cảm cúm.\n- Dịch mũi đổi màu thành vàng hoặc xanh cùng với dấu hiệu nghẹt mũi nặng được xác định là các triệu chứng đặc trưng của tình trạng viêm nhiễm đường hô hấp do vi khuẩn gây ra.\n- Đau nhức ở vùng khuôn mặt, đặc biệt là trán và má, cũng là biểu hiện phổ biến nhất của bệnh viêm xoang mạn tính hoặc cấp tính khi áp lực trong xoang tăng lên.\n- Bạn nên theo dõi triệu chứng tại nhà; nếu tình trạng không cải thiện sau một tuần hoặc có dấu hiệu sốt cao, khó thở thì cần đi khám bác sĩ để được chẩn đoán và điều trị chuyên sâu.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Dựa trên tài liệu tham khảo, các triệu chứng của bạn (nghẹt mũi nặng, dịch mũi màu vàng xanh, đau nhức vùng hai bên gò má và trán) gợi ý khả năng cao là viêm xoang cấp tính hoặc bội nhiễm vi khuẩn sau đợt cảm cúm.\n- Dịch mũi đổi màu thành vàng hoặc xanh cùng với dấu hiệu nghẹt mũi nặng được xác định là các triệu chứng đặc trưng của tình trạng viêm nhiễm đường hô hấp do vi khuẩn gây ra.\n- Đau nhức ở vùng khuôn mặt, đặc biệt là trán và má, cũng là biểu hiện phổ biến nhất của bệnh viêm xoang mạn tính hoặc cấp tính khi áp lực trong xoang tăng lên.\n- Bạn nên theo dõi triệu chứng tại nhà; nếu tình trạng không cải thiện sau một tuần hoặc có dấu hiệu sốt cao, khó thở thì cần đi khám bác sĩ để được chẩn đoán và điều trị chuyên sâu.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08471810817718506, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "cảm cúm",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "nghẹt mũi nặng",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "xì ra dịch đặc màu vàng xanh",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đau nhức vùng hai bên gò má",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Dựa trên tài liệu tham khảo, các triệu chứng của bạn (nghẹt mũi nặng, dịch mũi màu vàng xanh, đau nhức vùng hai bên gò má và trán) gợi ý khả năng cao là viêm xoang cấp tính hoặc bội nhiễm vi khuẩn sau đợt cảm cúm.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Dịch mũi đổi màu thành vàng hoặc xanh cùng với dấu hiệu nghẹt mũi nặng được xác định là các triệu chứng đặc trưng của tình trạng viêm nhiễm đường hô hấp do vi khuẩn gây ra.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Đau nhức ở vùng khuôn mặt, đặc biệt là trán và má, cũng là biểu hiện phổ biến nhất của bệnh viêm xoang mạn tính hoặc cấp tính khi áp lực trong xoang tăng lên.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên theo dõi triệu chứng tại nhà; nếu tình trạng không cải thiện sau một tuần hoặc có dấu hiệu sốt cao, khó thở thì cần đi khám bác sĩ để được chẩn đoán và điều trị chuyên sâu."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1725,
+        "gen_tokens": 188,
+        "prompt_s": 19.5,
+        "gen_s": 27.9,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 19.72,
+        "total_s": 47.6
+      },
+      "sources": [
+        {
+          "text": "Cảm cúm - Triệu chứng cảm cúm - Tại sao cảm cúm lại chảy nước mũi?\nKhi virus cúm xâm nhập vào đường hô hấp, mũi sẽ tiết ra chất nhầy. Chất nhầy này do phản xạ bảo vệ của đường hô hấp với các tác nhân lạ xâm nhập vào cơ thể. Vì vậy, người bị bệnh cúm thường bị chảy nước mũi hay sổ mũi. Nếu không có tình trạng bội nhiễm thì nước mũi do bệnh cúm sẽ trong. Còn trong những trường hợp bội nhiễm vi khuẩn, nước mũi sẽ có màu trắng đục, vàng, xanh,… Bên cạnh đó, ho cũng là một phản xạ của đường hô hấp để tống dị vật, tác nhân lạ nhằm bảo vệ cơ thể. Đồng thời, ho cũng là một triệu chứng của tình trạng viêm nhiễm đường hô hấp do virus cúm. Nhiều trường hợp ho cảm cúm kéo dài sau khi khỏi bệnh là do trung tâm ho ở não chưa chấm dứt tín hiệu ho.",
+          "question": "Triệu chứng cảm cúm - Tại sao cảm cúm lại chảy nước mũi?",
+          "link": "https://youmed.vn/tin-tuc/ban-da-biet-cach-phong-ngua-cam-cum-trong-mua-lanh-nay/",
+          "distance": 0.11559522151947021,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Viêm xoang mạn tính - Các triệu chứng viêm xoang mạn\nTriệu chứng phổ biến nhất là áp lực đau ở các phần trên của khuôn mặt, đặc biệt là ở trán, sau mũi, giữa hoặc sau mắt, hoặc má. Đôi khi, cơn đau xoang có thể cảm thấy giống như đau răng. Các triệu chứng khác bao gồm nghẹt mũi, chảy nước mũi nhiều hơn vào ban đêm và hơi thở có mùi hôi mà không liên quan đến các vấn đề răng miệng. Sốt và chảy nước mũi đặc, đổi màu là dấu hiệu của viêm xoang cấp tính, một bệnh nhiễm trùng xoang ngắn hạn thường do vi rút hoặc vi khuẩn gây ra. Các triệu chứng tương tự có thể có trong viêm xoang mãn tính. Bạn cũng cần phải có ít nhất hai trong số các triệu chứng sau để được chẩn đoán là mãn tính: - Khó ngửi hoặc nếm thức ăn và đồ uống\n- Chất nhầy màu vàng hoặc xanh lục chảy ra từ mũi của bạn",
+          "question": "Viêm xoang mạn tính - Các triệu chứng viêm xoang mạn",
+          "link": "https://youmed.vn/tin-tuc/viem-xoang-man-nguyen-nhan-trieu-chung-va-phuong-phap-dieu-tri/",
+          "distance": 0.1192592978477478,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Em bị cảm với các biểu hiện: ho, sốt nhẹ kéo dài, sổ nghẹt mũi, khó thở, hơi đau họng. Em đã uống thuốc mua ở hiệu \nĐáp: Nếu sau bị cảm một tuần rồi không đỡ, có thể bạn có bội nhiễm. Rất nhiều trường hợp sau\ncảm cúm do hệ miễn dịch bị suy giảm có thể dẫn đến vi khuẩn phát triển dẫn tới viêm mũi\nxoang, có thể cần phải điều trị chuyên sâu.",
+          "question": "Em bị cảm với các biểu hiện: ho, sốt nhẹ kéo dài, sổ nghẹt mũi, khó thở, hơi đau họng. Em đã uống thuốc mua ở hiệu thuốc Tây hơn 1 tuần vẫn không đỡ. Có đôi lúc bệnh đỡ rồi cũng tái lại. Bác sĩ cho em hỏi như vậy có sao không ạ? Mong bác sĩ tư vấn giúp em.",
+          "link": "",
+          "distance": 0.09062427282333374,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Điều trị cảm cúm không khỏi phải làm thế nào?\nĐáp: Bạn bị cảm cúm, sổ mũi, dịch mũi màu xanh có thể bạn bị viêm mũi họng cấp, triệu chứng thông thường bao gồm đau, ngứa họng, xuất tiết dịch mũi họng, ho, khạc đờm, có thể sốt, nổi hạch vùng cổ, toàn thân mệt mỏi.Về mặt nguyên nhân: Thông thường có thể do virus (thường gặp nhất: Virus cúm A, B,",
+          "question": "Điều trị cảm cúm không khỏi phải làm thế nào?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/dieu-tri-cam-cum-khong-khoi-phai-lam-nao/",
+          "distance": 0.09847605228424072,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Em chào Bác Sĩ\nEm tên Nguyễn Văn Khắc Điệp, SN 1995, Giới tính Nam\nHiện tại em bị đau họng biểu hiện là: dịch mũi c\nĐáp: Như bạn mô tả có thể bạn đang viêm mũi họng cấp, tuy nhiên bạn có hỉ mũi ra máu thì bạn nên đi khám bs tai mũi họng để bs tìm hiểu nguyên nhân từ đâu, khi đó mới điều trị đặc hiệu cho bạn được",
+          "question": "Em chào Bác Sĩ\nEm tên Nguyễn Văn Khắc Điệp, SN 1995, Giới tính Nam\nHiện tại em bị đau họng biểu hiện là: dịch mũi có máu bên mũi phải và đờm có máu.\nNhư vậy là bị gì bác sĩ ơi???\nEm cảm ơn Bác Sĩ ạ",
+          "link": "",
+          "distance": 0.09168863296508789,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 47.83335638046265
+}

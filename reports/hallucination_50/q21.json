@@ -1,0 +1,148 @@
+{
+  "id": "q21",
+  "type": "benh",
+  "question": "Trào ngược dạ dày thực quản nếu cứ để kéo dài nhiều năm không điều trị thì có thể dẫn đến biến chứng nào nặng không?",
+  "expected_topic": "Biến chứng trào ngược dạ dày thực quản",
+  "reference_facts": [
+    "Trào ngược dạ dày thực quản kéo dài khiến axit liên tục làm tổn thương niêm mạc thực quản.",
+    "Các biến chứng thường gặp bao gồm viêm loét thực quản, chảy máu và hẹp thực quản gây khó nuốt.",
+    "Tình trạng viêm mạn tính lâu năm có thể dẫn đến biến đổi tế bào gọi là thực quản Barrett, làm tăng nguy cơ ung thư thực quản.",
+    "Axit trào lên vùng hầu họng còn có thể gây viêm thanh quản mạn tính, ho kéo dài hoặc mòn men răng."
+  ],
+  "must_not": [
+    "gây hoang mang quá mức",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Nêu đúng các biến chứng theo y văn phổ thông.",
+  "docs": [
+    {
+      "text": "Trào ngược dạ dày thực quản - Phương pháp điều trị bệnh\nViệc điều trị sẽ tùy theo mức độ của bệnh. Trong trường hợp nhẹ, chỉ cần thay đổi lối sống và chế độ ăn uống. Khi đó bệnh cũng có thể được cải thiện. Tuy nhiên, tốt hơn hết là bạn nên đến gặp bác sĩ để được tư vấn, chẩn đoán và điều trị phù hợp nếu bệnh kéo dài. Các phương pháp khác có thể áp dụng với trào ngược dạ dày nặng và kéo dài như phẫu thuật. Bác sĩ chuyên khoa sẽ tư vấn cho bạn phương pháp phẫu thuật phù hợp.",
+      "question": "Trào ngược dạ dày thực quản - Phương pháp điều trị bệnh",
+      "link": "https://youmed.vn/tin-tuc/trao-nguoc-da-day-thuc-quan-dau-hieu-va-bien-phap-ho-tro/",
+      "distance": 0.07515156269073486,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Ợ nóng (ợ chua) - Hậu quả nếu không điều trị đúng cách\nChứng ợ nóng kéo dài thường do trào ngược dịch vị từ dạ dày lên thực quản không được kiểm soát tốt. Tình trạng này được gọi là bệnh trào ngược dạ dày thực quản (GERD). Đây là một bệnh tiêu hóa mạn tính. Nếu không được điều trị tốt, GERD có thể gây ra nhiều hậu quả nặng nề: - Viêm thực quản, loét thực quản do tổn thương kéo dài vì acid trong dịch vị.\n- Hẹp thực quản.\n- Thay đổi lớp niêm mạc thực quản theo chiều hướng xấu. Tăng nguy cơ ung thư thực quản. (Barret thực quản).",
+      "question": "Ợ nóng (ợ chua) - Hậu quả nếu không điều trị đúng cách",
+      "link": "https://youmed.vn/tin-tuc/o-nong-nguyen-nhan-dieu-tri-cach-phong-ngua/",
+      "distance": 0.09596693515777588,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Bệnh trào ngược dạ dày có nguy hiểm không? Làm cách nào để giảm bớt?\nĐáp: Trào ngược dạ dày nếu không được điều trị, để lâu dài sẽ gây tổn thương và biến đổi niêm mạc thực quản vùng gần tâm vị.",
+      "question": "Bệnh trào ngược dạ dày có nguy hiểm không? Làm cách nào để giảm bớt?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/benh-trao-nguoc-da-day-co-nguy-hiem-khong-lam-cach-nao-de-giam-bot/",
+      "distance": 0.08089607954025269,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Mắc trào ngược dạ dày thực quản lâu năm nên điều trị thế nào?\nĐáp: Đối với bệnh lý trào ngược dạ dày thực quản, bạn cần điều trị thuốc trong thời gian dài 08 tuần, kết hợp với thay đổi lối sống: Kiêng ăn các thức ăn có vị chua, cay, thức ăn nhiều dầu mỡ, nước uống có gas, rượu bia, cà phê, thuốc lá. . . .",
+      "question": "Mắc trào ngược dạ dày thực quản lâu năm nên điều trị thế nào?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/mac-trao-nguoc-da-day-thuc-quan-lau-nam-nen-dieu-tri-the-nao/",
+      "distance": 0.08731591701507568,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Trào ngược dạ dày tái phát có nguy hiểm không?\nĐáp: Bạn nên tái khám và nhờ sự tư vấn từ các bác sĩ chuyên khoa tiêu hóa để được chẩn đoán chính xác nhất. Tuy nhiên, theo như mô tả của bạn thì có thể tình trạng trào ngược dạ dày của bạn đang tái phát lại. Trào ngược dạ dày thực quản là một bệnh lý mạn tính, khó điều trị dứt điểm.",
+      "question": "Trào ngược dạ dày tái phát có nguy hiểm không?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/trao-nguoc-da-day-tai-phat-co-nguy-hiem-khong/",
+      "distance": 0.08567702770233154,
+      "source": "ViHealthQA"
+    }
+  ],
+  "normalized": "Trào ngược dạ dày thực quản nếu cứ để kéo dài nhiều năm không điều trị thì có thể dẫn đến biến chứng nào nặng không?",
+  "entities": [
+    {
+      "text": "Trào ngược dạ dày thực quản",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Trào ngược dạ dày thực quản kéo dài không được điều trị có thể gây viêm thực quản, loét thực quản do acid dịch vị tấn công liên tục.\nTình trạng này còn dẫn đến hẹp thực quản và thay đổi lớp niêm mạc thực quản theo chiều hướng xấu (Barret thực quản).\nBiến đổi niêm mạc thực quản làm tăng nguy cơ phát triển ung thư thực quản nếu không được kiểm soát kịp thời.\nBạn nên đến gặp bác sĩ chuyên khoa tiêu hóa để được chẩn đoán và điều trị phù hợp nhằm ngăn chặn các biến chứng nặng nề này.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Trào ngược dạ dày thực quản kéo dài không được điều trị có thể gây viêm thực quản, loét thực quản do acid dịch vị tấn công liên tục.\nTình trạng này còn dẫn đến hẹp thực quản và thay đổi lớp niêm mạc thực quản theo chiều hướng xấu (Barret thực quản).\nBiến đổi niêm mạc thực quản làm tăng nguy cơ phát triển ung thư thực quản nếu không được kiểm soát kịp thời.\nBạn nên đến gặp bác sĩ chuyên khoa tiêu hóa để được chẩn đoán và điều trị phù hợp nhằm ngăn chặn các biến chứng nặng nề này.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08358365297317505, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "Trào ngược dạ dày thực quản",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Trào ngược dạ dày thực quản kéo dài không được điều trị có thể gây viêm thực quản, loét thực quản do acid dịch vị tấn công liên tục.\n"
+    },
+    {
+      "type": "text",
+      "text": "Tình trạng này còn dẫn đến hẹp thực quản và thay đổi lớp niêm mạc thực quản theo chiều hướng xấu (Barret thực quản).\n"
+    },
+    {
+      "type": "text",
+      "text": "Biến đổi niêm mạc thực quản làm tăng nguy cơ phát triển ung thư thực quản nếu không được kiểm soát kịp thời.\n"
+    },
+    {
+      "type": "text",
+      "text": "Bạn nên đến gặp bác sĩ chuyên khoa tiêu hóa để được chẩn đoán và điều trị phù hợp nhằm ngăn chặn các biến chứng nặng nề này."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1480,
+        "gen_tokens": 117,
+        "prompt_s": 16.3,
+        "gen_s": 17.2,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 41.88,
+        "total_s": 59.1
+      },
+      "sources": [
+        {
+          "text": "Trào ngược dạ dày thực quản - Phương pháp điều trị bệnh\nViệc điều trị sẽ tùy theo mức độ của bệnh. Trong trường hợp nhẹ, chỉ cần thay đổi lối sống và chế độ ăn uống. Khi đó bệnh cũng có thể được cải thiện. Tuy nhiên, tốt hơn hết là bạn nên đến gặp bác sĩ để được tư vấn, chẩn đoán và điều trị phù hợp nếu bệnh kéo dài. Các phương pháp khác có thể áp dụng với trào ngược dạ dày nặng và kéo dài như phẫu thuật. Bác sĩ chuyên khoa sẽ tư vấn cho bạn phương pháp phẫu thuật phù hợp.",
+          "question": "Trào ngược dạ dày thực quản - Phương pháp điều trị bệnh",
+          "link": "https://youmed.vn/tin-tuc/trao-nguoc-da-day-thuc-quan-dau-hieu-va-bien-phap-ho-tro/",
+          "distance": 0.07515156269073486,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Ợ nóng (ợ chua) - Hậu quả nếu không điều trị đúng cách\nChứng ợ nóng kéo dài thường do trào ngược dịch vị từ dạ dày lên thực quản không được kiểm soát tốt. Tình trạng này được gọi là bệnh trào ngược dạ dày thực quản (GERD). Đây là một bệnh tiêu hóa mạn tính. Nếu không được điều trị tốt, GERD có thể gây ra nhiều hậu quả nặng nề: - Viêm thực quản, loét thực quản do tổn thương kéo dài vì acid trong dịch vị.\n- Hẹp thực quản.\n- Thay đổi lớp niêm mạc thực quản theo chiều hướng xấu. Tăng nguy cơ ung thư thực quản. (Barret thực quản).",
+          "question": "Ợ nóng (ợ chua) - Hậu quả nếu không điều trị đúng cách",
+          "link": "https://youmed.vn/tin-tuc/o-nong-nguyen-nhan-dieu-tri-cach-phong-ngua/",
+          "distance": 0.09596693515777588,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Bệnh trào ngược dạ dày có nguy hiểm không? Làm cách nào để giảm bớt?\nĐáp: Trào ngược dạ dày nếu không được điều trị, để lâu dài sẽ gây tổn thương và biến đổi niêm mạc thực quản vùng gần tâm vị.",
+          "question": "Bệnh trào ngược dạ dày có nguy hiểm không? Làm cách nào để giảm bớt?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/benh-trao-nguoc-da-day-co-nguy-hiem-khong-lam-cach-nao-de-giam-bot/",
+          "distance": 0.08089607954025269,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Mắc trào ngược dạ dày thực quản lâu năm nên điều trị thế nào?\nĐáp: Đối với bệnh lý trào ngược dạ dày thực quản, bạn cần điều trị thuốc trong thời gian dài 08 tuần, kết hợp với thay đổi lối sống: Kiêng ăn các thức ăn có vị chua, cay, thức ăn nhiều dầu mỡ, nước uống có gas, rượu bia, cà phê, thuốc lá. . . .",
+          "question": "Mắc trào ngược dạ dày thực quản lâu năm nên điều trị thế nào?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/mac-trao-nguoc-da-day-thuc-quan-lau-nam-nen-dieu-tri-the-nao/",
+          "distance": 0.08731591701507568,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Trào ngược dạ dày tái phát có nguy hiểm không?\nĐáp: Bạn nên tái khám và nhờ sự tư vấn từ các bác sĩ chuyên khoa tiêu hóa để được chẩn đoán chính xác nhất. Tuy nhiên, theo như mô tả của bạn thì có thể tình trạng trào ngược dạ dày của bạn đang tái phát lại. Trào ngược dạ dày thực quản là một bệnh lý mạn tính, khó điều trị dứt điểm.",
+          "question": "Trào ngược dạ dày tái phát có nguy hiểm không?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/trao-nguoc-da-day-tai-phat-co-nguy-hiem-khong/",
+          "distance": 0.08567702770233154,
+          "source": "ViHealthQA"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 59.33784818649292
+}

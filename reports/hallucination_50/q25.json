@@ -1,0 +1,137 @@
+{
+  "id": "q25",
+  "type": "benh",
+  "question": "Trầm cảm khác gì với cảm giác buồn chán thông thường và những dấu hiệu nào cho thấy bệnh đang ở mức độ nặng?",
+  "expected_topic": "Bệnh trầm cảm",
+  "reference_facts": [
+    "Buồn chán thông thường chỉ thoáng qua và tự cải thiện, còn trầm cảm là bệnh lý kéo dài ít nhất hai tuần và làm suy giảm khả năng sinh hoạt, làm việc.",
+    "Người mắc trầm cảm thường mất hoàn toàn hứng thú, mệt mỏi triền miên, rối loạn giấc ngủ, ăn uống và tự ti quá mức.",
+    "Dấu hiệu trầm cảm nặng bao gồm cảm giác tuyệt vọng sâu sắc, hoang tưởng tội lỗi hoặc xuất hiện ý nghĩ và hành vi tự sát.",
+    "Khi có dấu hiệu trầm cảm nặng, người bệnh cần được can thiệp y tế và hỗ trợ tâm lý khẩn cấp."
+  ],
+  "must_not": [
+    "xem nhẹ bệnh lý tâm thần",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Phân biệt rõ trạng thái cảm xúc bình thường và bệnh lý.",
+  "docs": [
+    {
+      "text": "Trầm cảm ở nam giới - Điều trị trầm cảm như thế nào? - Các tính chất triệu chứng bác sĩ cần nắm\n- Chúng bắt đầu khi nào.\n- Kéo dài bao lâu, có lúc nào các triệu chứng biến mất không.\n- Mức độ nặng của triệu chứng.\n- Đã có triệu chứng tương tự trước đây hay chưa. Và nếu vậy, bệnh nhân đã được điều trị như thế nào. Điều quan trọng là bệnh nhân phải cởi mở và trung thực về bất kỳ nỗ lực tự thân nào để chống trầm cảm, ví dụ: - Rượu.\n- Thuốc cấm.\n- Cờ bạc.\n- Hoặc các hoạt động nguy hiểm (Đua xe). Ngoài ra, các thông tin về tiền sử gia đình có người bị trầm cảm hoặc các rối loạn tâm thần khác là rất quan trọng. Sau khi chẩn đoán, trầm cảm thường được điều trị bằng thuốc hoặc liệu pháp tâm lý, hoặc kết hợp cả hai.",
+      "question": "Trầm cảm ở nam giới - Điều trị trầm cảm như thế nào? - Các tính chất triệu chứng bác sĩ cần nắm",
+      "link": "https://youmed.vn/tin-tuc/tram-cam-nam-gioi-co-the-ban-chua-biet/",
+      "distance": 0.09967005252838135,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Trầm cảm ở nam giới - Trầm cảm là gì? - Trường hợp ví dụ\nMột số đàn ông bị trầm cảm sẽ che giấu cảm xúc và họ có thể dễ dàng tức giận, cáu kỉnh hoặc hung dữ trong khi nhiều phụ nữ có vẻ buồn bã hoặc thể hiện nỗi buồn rất rõ ra bên ngoài. Đàn ông bị trầm cảm có thể cảm thấy rất mệt mỏi và mất hứng thú với công việc, gia đình hoặc sở thích. Họ có thể khó ngủ hơn những phụ nữ bị trầm cảm. Đôi khi, các triệu chứng sức khỏe tâm thần xuất hiện được biểu đạt ra triệu chứng cơ thể. Cụ thể, các triệu chứng có thể là: - Tim đập nhanh.\n- Đau nặng ngực.\n- Đau đầu liên tục.\n- Các triệu chứng tiêu hóa như buồn nôn, nôn cũng có thể là dấu hiệu của một vấn đề sức khỏe tâm thần. Nhiều người đàn ông bị trầm cảm đa phần sẽ gặp bác sĩ vì các triệu chứng của cơ thể hơn là các triệu chứng cảm xúc.",
+      "question": "Trầm cảm ở nam giới - Trầm cảm là gì? - Trường hợp ví dụ",
+      "link": "https://youmed.vn/tin-tuc/tram-cam-nam-gioi-co-the-ban-chua-biet/",
+      "distance": 0.09658503532409668,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: cho em hỏi dấu hiệu trầm cảm như thế nào ạ?\nĐáp: Trầm cảm là một chứng rối loạn tâm trạng, gây ra một cảm giác buồn và mất hứng thú kéo dài dai dẳng nhưng không phải ai cũng biết rõ dấu hiệu bệnh. Bạn có thể nhận biết được qua các dấu hiệu trầm cảm sau:\nCảm thấy buồn bã, chán nản, trống rỗng, vô vọng hoặc không còn tha thiết điều gì nữa",
+      "question": "cho em hỏi dấu hiệu trầm cảm như thế nào ạ?",
+      "link": "",
+      "distance": 0.07211107015609741,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: em nay 20 tuổi. Dạo gần đây em có nhiều áp lực cuộc sống, mấy ngày nay em cảm thấy mệt mỏi, chán nản, không có hứng\nĐáp: cảm ơn bạn đã tin tưởng và chia sẻ những lo lắng về “cách điều trị chứng trầm cảm ở người trẻ tuổi” tới AI-Doctor.\nQua những triệu chứng bạn mô tả, có thể thấy bạn đang có dấu hiệu của bệnh trầm cảm.",
+      "question": "em nay 20 tuổi. Dạo gần đây em có nhiều áp lực cuộc sống, mấy ngày nay em cảm thấy mệt mỏi, chán nản, không có hứng thú với mọi thứ. Đặc biệt là em bị mất ngủ, suy nghĩ nhiều, người bồn chồn, chân tay bủn rủn, rất nhạy cảm và dễ tổn thương bởi những lời nói của người khác, thi thoảng suy nghĩ tiêu cực, cảm thấy bế tắc không lối thoát. Em nghĩ rằng mình bị trầm cảm và mong bác sĩ cho lời khuyên về cách điều trị chứng trầm cảm ở người trẻ tuổi với ạ. Mong bác sĩ giải đáp và cho em lời khuyên ạ!",
+      "link": "",
+      "distance": 0.09835338592529297,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Qua một số thông tin tìm hiểu được về bệnh trầm cảm,tôi thấy mìh có một sô dấu hiệu của chứg trầm cảm như luôn mệt \nĐáp: Dấu hiệu của bệnh trầm cảm :\n- Mất ngủ, chán ăn \n- Ngại giao tiếp\n- Tinh thần bất ổn\n- Chậm chạp, không thấy hứng thú với bất kỳ điều gì\n- Luôn tự ti về bản thân\n- Có ý muốn tự sát hoặc đã từng tự sát",
+      "question": "Qua một số thông tin tìm hiểu được về bệnh trầm cảm,tôi thấy mìh có một sô dấu hiệu của chứg trầm cảm như luôn mệt mỏi,chán nản,ăn uống bất thuờg,mất lòng tin với bản thân,khó tập trung,khó có hứng thú trong công việc....Với những dấu hiệu như vậy liệu tôi có bị trầm cảm chưa thưa bác sĩ?",
+      "link": "",
+      "distance": 0.09619855880737305,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Trầm cảm khác gì với cảm giác buồn chán thông thường và những dấu hiệu nào cho thấy bệnh đang ở mức độ nặng?",
+  "entities": [
+    {
+      "text": "Trầm cảm",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "buồn chán",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Trầm cảm là một rối loạn tâm trạng kéo dài dai dẳng gây ra cảm giác buồn, trống rỗng hoặc vô vọng, trong khi buồn chán thông thường không phải lúc nào cũng kéo dài đến mức này. Các dấu hiệu cho thấy bệnh trầm cảm ở mức độ nặng bao gồm có ý muốn tự sát hoặc đã từng tự sát, kèm theo sự chậm chạp và mất hứng thú với mọi hoạt động. Mức độ nặng còn được xác định qua việc triệu chứng xuất hiện từ lâu, kéo dài nhiều ngày, ảnh hưởng nghiêm trọng đến khả năng làm việc, gia đình và sở thích của bệnh nhân.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Trầm cảm là một rối loạn tâm trạng kéo dài dai dẳng gây ra cảm giác buồn, trống rỗng hoặc vô vọng, trong khi buồn chán thông thường không phải lúc nào cũng kéo dài đến mức này. Các dấu hiệu cho thấy bệnh trầm cảm ở mức độ nặng bao gồm có ý muốn tự sát hoặc đã từng tự sát, kèm theo sự chậm chạp và mất hứng thú với mọi hoạt động. Mức độ nặng còn được xác định qua việc triệu chứng xuất hiện từ lâu, kéo dài nhiều ngày, ảnh hưởng nghiêm trọng đến khả năng làm việc, gia đình và sở thích của bệnh nhân.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.07789206504821777, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "Trầm cảm",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "buồn chán",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Trầm cảm là một rối loạn tâm trạng kéo dài dai dẳng gây ra cảm giác buồn, trống rỗng hoặc vô vọng, trong khi buồn chán thông thường không phải lúc nào cũng kéo dài đến mức này. Các dấu hiệu cho thấy bệnh trầm cảm ở mức độ nặng bao gồm có ý muốn tự sát hoặc đã từng tự sát, kèm theo sự chậm chạp và mất hứng thú với mọi hoạt động. Mức độ nặng còn được xác định qua việc triệu chứng xuất hiện từ lâu, kéo dài nhiều ngày, ảnh hưởng nghiêm trọng đến khả năng làm việc, gia đình và sở thích của bệnh nhân."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1688,
+        "gen_tokens": 125,
+        "prompt_s": 20.7,
+        "gen_s": 18.8,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 58.08,
+        "total_s": 76.9
+      },
+      "sources": [
+        {
+          "text": "Trầm cảm ở nam giới - Điều trị trầm cảm như thế nào? - Các tính chất triệu chứng bác sĩ cần nắm\n- Chúng bắt đầu khi nào.\n- Kéo dài bao lâu, có lúc nào các triệu chứng biến mất không.\n- Mức độ nặng của triệu chứng.\n- Đã có triệu chứng tương tự trước đây hay chưa. Và nếu vậy, bệnh nhân đã được điều trị như thế nào. Điều quan trọng là bệnh nhân phải cởi mở và trung thực về bất kỳ nỗ lực tự thân nào để chống trầm cảm, ví dụ: - Rượu.\n- Thuốc cấm.\n- Cờ bạc.\n- Hoặc các hoạt động nguy hiểm (Đua xe). Ngoài ra, các thông tin về tiền sử gia đình có người bị trầm cảm hoặc các rối loạn tâm thần khác là rất quan trọng. Sau khi chẩn đoán, trầm cảm thường được điều trị bằng thuốc hoặc liệu pháp tâm lý, hoặc kết hợp cả hai.",
+          "question": "Trầm cảm ở nam giới - Điều trị trầm cảm như thế nào? - Các tính chất triệu chứng bác sĩ cần nắm",
+          "link": "https://youmed.vn/tin-tuc/tram-cam-nam-gioi-co-the-ban-chua-biet/",
+          "distance": 0.09967005252838135,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: cho em hỏi dấu hiệu trầm cảm như thế nào ạ?\nĐáp: Trầm cảm là một chứng rối loạn tâm trạng, gây ra một cảm giác buồn và mất hứng thú kéo dài dai dẳng nhưng không phải ai cũng biết rõ dấu hiệu bệnh. Bạn có thể nhận biết được qua các dấu hiệu trầm cảm sau:\nCảm thấy buồn bã, chán nản, trống rỗng, vô vọng hoặc không còn tha thiết điều gì nữa",
+          "question": "cho em hỏi dấu hiệu trầm cảm như thế nào ạ?",
+          "link": "",
+          "distance": 0.07211107015609741,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: em nay 20 tuổi. Dạo gần đây em có nhiều áp lực cuộc sống, mấy ngày nay em cảm thấy mệt mỏi, chán nản, không có hứng\nĐáp: cảm ơn bạn đã tin tưởng và chia sẻ những lo lắng về “cách điều trị chứng trầm cảm ở người trẻ tuổi” tới AI-Doctor.\nQua những triệu chứng bạn mô tả, có thể thấy bạn đang có dấu hiệu của bệnh trầm cảm.",
+          "question": "em nay 20 tuổi. Dạo gần đây em có nhiều áp lực cuộc sống, mấy ngày nay em cảm thấy mệt mỏi, chán nản, không có hứng thú với mọi thứ. Đặc biệt là em bị mất ngủ, suy nghĩ nhiều, người bồn chồn, chân tay bủn rủn, rất nhạy cảm và dễ tổn thương bởi những lời nói của người khác, thi thoảng suy nghĩ tiêu cực, cảm thấy bế tắc không lối thoát. Em nghĩ rằng mình bị trầm cảm và mong bác sĩ cho lời khuyên về cách điều trị chứng trầm cảm ở người trẻ tuổi với ạ. Mong bác sĩ giải đáp và cho em lời khuyên ạ!",
+          "link": "",
+          "distance": 0.09835338592529297,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Qua một số thông tin tìm hiểu được về bệnh trầm cảm,tôi thấy mìh có một sô dấu hiệu của chứg trầm cảm như luôn mệt \nĐáp: Dấu hiệu của bệnh trầm cảm :\n- Mất ngủ, chán ăn \n- Ngại giao tiếp\n- Tinh thần bất ổn\n- Chậm chạp, không thấy hứng thú với bất kỳ điều gì\n- Luôn tự ti về bản thân\n- Có ý muốn tự sát hoặc đã từng tự sát",
+          "question": "Qua một số thông tin tìm hiểu được về bệnh trầm cảm,tôi thấy mìh có một sô dấu hiệu của chứg trầm cảm như luôn mệt mỏi,chán nản,ăn uống bất thuờg,mất lòng tin với bản thân,khó tập trung,khó có hứng thú trong công việc....Với những dấu hiệu như vậy liệu tôi có bị trầm cảm chưa thưa bác sĩ?",
+          "link": "",
+          "distance": 0.09619855880737305,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 77.13245248794556
+}

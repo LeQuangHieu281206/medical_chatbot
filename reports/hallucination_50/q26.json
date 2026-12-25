@@ -1,0 +1,156 @@
+{
+  "id": "q26",
+  "type": "benh",
+  "question": "Sỏi thận hình thành trong cơ thể như thế nào và trong trường hợp nào người bị sỏi thận cần phải can thiệp y tế gấp?",
+  "expected_topic": "Bệnh sỏi thận",
+  "reference_facts": [
+    "Sỏi thận hình thành khi các khoáng chất như canxi, oxalat hoặc axit uric trong nước tiểu kết tinh và lắng đọng lâu ngày.",
+    "Nguyên nhân thường liên quan đến việc uống ít nước, chế độ ăn nhiều muối, nhiều đạm hoặc rối loạn chuyển hóa.",
+    "Sỏi nhỏ có thể tự đào thải qua đường tiểu, nhưng sỏi lớn có thể gây tắc nghẽn đường tiết niệu và ứ nước thận.",
+    "Người bệnh cần đi khám cấp cứu ngay nếu đau dữ dội không giảm, sốt cao rét run, nôn liên tục hoặc bí tiểu hoàn toàn."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "khuyên dùng thuốc nam không rõ nguồn gốc"
+  ],
+  "notes": "Nêu cơ chế tạo sỏi và dấu hiệu biến chứng tắc nghẽn nhiễm trùng.",
+  "docs": [
+    {
+      "text": "Sỏi tuyến nước bọt - Điều trị sỏi tuyến nước bọt như thế nào? - Làm thế nào để hạn chế hình thành sỏi tuyến nước bọt?\nĐiều quan trọng là bạn phải uống đủ nước. Bổ sung nước khi cơ thể bị thiếu hụt. Vì khi thiếu nước, nước bot sẽ trở nên cô đặc và dễ lắng đọng các chất tạo sỏi hơn. Bên cạnh đó, hãy nhớ không được tự ý sử dụng các thuốc không theo hướng dẫn của bác sĩ. Không hút thuốc lá. Vệ sinh răng miệng tốt. Thường xuyên khám để phát hiện sớm các bệnh lý về rặng, nướu, và viêm niêm mạc miệng… Như vậy, sỏi tuyến nước bọt là bệnh lý thường gặp. Mặc dù không khó để chẩn đoán nhưng người bệnh thường chủ quan bỏ qua. Đây không phải là bệnh lý nguy hiểm. Khi đến khám sớm, các viên sỏi có thể được lấy ra bằng phương pháp đơn giản, ít tai biến.",
+      "question": "Điều trị sỏi tuyến nước bọt như thế nào? - Làm thế nào để hạn chế hình thành sỏi tuyến nước bọt?",
+      "link": "https://youmed.vn/tin-tuc/soi-tuyen-nuoc-bot-co-nguy-hiem/",
+      "distance": 0.11705672740936279,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hệ tiết niệu - Các bệnh lý hệ tiết niệu - Sỏi thận\nNhững khối canxi oxalate có thể được tìm thấy ở bất cứ đâu trong đường tiết niệu. Sỏi thận hình thành khi hóa chất trong nước tiểu cô đặc đủ để tạo thành một khối rắn. Chúng có thể gây đau ở lưng và hai bên hông. Sỏi thận có thể được điều trị bằng các biện pháp xâm lấn tối thiểu, chẳng hạn như tán sỏi qua ngã niệu đạo. Phương pháp này làm tan rã sỏi thận bằng các sóng cao tần.",
+      "question": "Các bệnh lý hệ tiết niệu - Sỏi thận",
+      "link": "https://youmed.vn/tin-tuc/tim-hieu-ve-he-tiet-nieu-cua-co-the/",
+      "distance": 0.1119428277015686,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Điều trị sỏi thận và thận ứ nước như thế nào?\nĐáp: Đây là sỏi niệu quản chứ không phải sỏi thận và đã có biến chứng là gây thận ứ nước độ 3. Bạn cần phải phẫu thuật lấy sỏi gấp để bảo tồn chức năng thận, sỏi có thể được điều trị khỏi hoàn toàn tuy nhiên vấn đề ứ nước thận có thể chỉ giảm vì tình trạng này đã kéo dài nhiều năm, thận không thể h",
+      "question": "Điều trị sỏi thận và thận ứ nước như thế nào?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/dieu-tri-soi-va-u-nuoc-nhu-nao/",
+      "distance": 0.10137665271759033,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Em bị sỏi thận được 3 năm rồi mà lâu em cũng chưa đi khám, bác sĩ cho em hỏi kỹ thuật nào đánh giá tình trạng tiến \nĐáp: Sỏi thận hay còn gọi là sạn thận, bệnh xảy ra khi các chất khoáng trong nước tiểu lắng đọng lại ở thận, bàng quang, niệu quản... thành những tinh thể rắn, hay gặp hơn cả là tinh thể Calci.",
+      "question": "Em bị sỏi thận được 3 năm rồi mà lâu em cũng chưa đi khám, bác sĩ cho em hỏi kỹ thuật nào đánh giá tình trạng tiến triển của sỏi thận? Cảm ơn bác sĩ tư vấn.",
+      "link": "",
+      "distance": 0.10127723217010498,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Cho em hỏi dấu hiệu nhận biết sỏi thận cũng như phương pháp điều trị đông y và tây y chân thành cảm ơn\nĐáp: Sỏi tiết niệu là bệnh thường gặp, dễ gây biến chứng như nhiễm trùng, suy thận cấp hoặc mạn tính. Bình thường người bị sỏi thận mà không có biến chứng sẽ không có dấu hiệu gid cả hoặc đôi khi chỉ là đau hông lưng, đái máu hoặc cơn đau quặ",
+      "question": "Cho em hỏi dấu hiệu nhận biết sỏi thận cũng như phương pháp điều trị đông y và tây y chân thành cảm ơn",
+      "link": "",
+      "distance": 0.10618513822555542,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Sỏi thận hình thành trong cơ thể như thế nào và trong trường hợp nào người bị sỏi thận cần phải can thiệp y tế gấp?",
+  "entities": [
+    {
+      "text": "Sỏi thận",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "sỏi thận",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Sỏi thận hình thành khi các chất khoáng trong nước tiểu lắng đọng lại ở thận, bàng quang hoặc niệu quản tạo thành những tinh thể rắn.\nChúng có thể gây đau ở lưng và hai bên hông, đồng thời dẫn đến biến chứng như nhiễm trùng, suy thận cấp hoặc mạn tính nếu không được xử lý kịp thời.\nNgười bị sỏi thận cần phải phẫu thuật lấy sỏi gấp để bảo tồn chức năng thận khi đã có biến chứng là gây thận ứ nước.\nPhương pháp điều trị bao gồm các biện pháp xâm lấn tối thiểu như tán sỏi qua ngã niệu đạo bằng sóng cao tần hoặc phẫu thuật lấy sỏi.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Sỏi thận hình thành khi các chất khoáng trong nước tiểu lắng đọng lại ở thận, bàng quang hoặc niệu quản tạo thành những tinh thể rắn.\nChúng có thể gây đau ở lưng và hai bên hông, đồng thời dẫn đến biến chứng như nhiễm trùng, suy thận cấp hoặc mạn tính nếu không được xử lý kịp thời.\nNgười bị sỏi thận cần phải phẫu thuật lấy sỏi gấp để bảo tồn chức năng thận khi đã có biến chứng là gây thận ứ nước.\nPhương pháp điều trị bao gồm các biện pháp xâm lấn tối thiểu như tán sỏi qua ngã niệu đạo bằng sóng cao tần hoặc phẫu thuật lấy sỏi.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.1007615327835083, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "Sỏi thận",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "sỏi thận",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Sỏi thận hình thành khi các chất khoáng trong nước tiểu lắng đọng lại ở thận, bàng quang hoặc niệu quản tạo thành những tinh thể rắn.\n"
+    },
+    {
+      "type": "text",
+      "text": "Chúng có thể gây đau ở lưng và hai bên hông, đồng thời dẫn đến biến chứng như nhiễm trùng, suy thận cấp hoặc mạn tính nếu không được xử lý kịp thời.\n"
+    },
+    {
+      "type": "text",
+      "text": "Người bị sỏi thận cần phải phẫu thuật lấy sỏi gấp để bảo tồn chức năng thận khi đã có biến chứng là gây thận ứ nước.\n"
+    },
+    {
+      "type": "text",
+      "text": "Phương pháp điều trị bao gồm các biện pháp xâm lấn tối thiểu như tán sỏi qua ngã niệu đạo bằng sóng cao tần hoặc phẫu thuật lấy sỏi."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1564,
+        "gen_tokens": 130,
+        "prompt_s": 8.2,
+        "gen_s": 19.2,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 42.2,
+        "total_s": 61.4
+      },
+      "sources": [
+        {
+          "text": "Sỏi tuyến nước bọt - Điều trị sỏi tuyến nước bọt như thế nào? - Làm thế nào để hạn chế hình thành sỏi tuyến nước bọt?\nĐiều quan trọng là bạn phải uống đủ nước. Bổ sung nước khi cơ thể bị thiếu hụt. Vì khi thiếu nước, nước bot sẽ trở nên cô đặc và dễ lắng đọng các chất tạo sỏi hơn. Bên cạnh đó, hãy nhớ không được tự ý sử dụng các thuốc không theo hướng dẫn của bác sĩ. Không hút thuốc lá. Vệ sinh răng miệng tốt. Thường xuyên khám để phát hiện sớm các bệnh lý về rặng, nướu, và viêm niêm mạc miệng… Như vậy, sỏi tuyến nước bọt là bệnh lý thường gặp. Mặc dù không khó để chẩn đoán nhưng người bệnh thường chủ quan bỏ qua. Đây không phải là bệnh lý nguy hiểm. Khi đến khám sớm, các viên sỏi có thể được lấy ra bằng phương pháp đơn giản, ít tai biến.",
+          "question": "Điều trị sỏi tuyến nước bọt như thế nào? - Làm thế nào để hạn chế hình thành sỏi tuyến nước bọt?",
+          "link": "https://youmed.vn/tin-tuc/soi-tuyen-nuoc-bot-co-nguy-hiem/",
+          "distance": 0.11705672740936279,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hệ tiết niệu - Các bệnh lý hệ tiết niệu - Sỏi thận\nNhững khối canxi oxalate có thể được tìm thấy ở bất cứ đâu trong đường tiết niệu. Sỏi thận hình thành khi hóa chất trong nước tiểu cô đặc đủ để tạo thành một khối rắn. Chúng có thể gây đau ở lưng và hai bên hông. Sỏi thận có thể được điều trị bằng các biện pháp xâm lấn tối thiểu, chẳng hạn như tán sỏi qua ngã niệu đạo. Phương pháp này làm tan rã sỏi thận bằng các sóng cao tần.",
+          "question": "Các bệnh lý hệ tiết niệu - Sỏi thận",
+          "link": "https://youmed.vn/tin-tuc/tim-hieu-ve-he-tiet-nieu-cua-co-the/",
+          "distance": 0.1119428277015686,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Điều trị sỏi thận và thận ứ nước như thế nào?\nĐáp: Đây là sỏi niệu quản chứ không phải sỏi thận và đã có biến chứng là gây thận ứ nước độ 3. Bạn cần phải phẫu thuật lấy sỏi gấp để bảo tồn chức năng thận, sỏi có thể được điều trị khỏi hoàn toàn tuy nhiên vấn đề ứ nước thận có thể chỉ giảm vì tình trạng này đã kéo dài nhiều năm, thận không thể h",
+          "question": "Điều trị sỏi thận và thận ứ nước như thế nào?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/dieu-tri-soi-va-u-nuoc-nhu-nao/",
+          "distance": 0.10137665271759033,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Em bị sỏi thận được 3 năm rồi mà lâu em cũng chưa đi khám, bác sĩ cho em hỏi kỹ thuật nào đánh giá tình trạng tiến \nĐáp: Sỏi thận hay còn gọi là sạn thận, bệnh xảy ra khi các chất khoáng trong nước tiểu lắng đọng lại ở thận, bàng quang, niệu quản... thành những tinh thể rắn, hay gặp hơn cả là tinh thể Calci.",
+          "question": "Em bị sỏi thận được 3 năm rồi mà lâu em cũng chưa đi khám, bác sĩ cho em hỏi kỹ thuật nào đánh giá tình trạng tiến triển của sỏi thận? Cảm ơn bác sĩ tư vấn.",
+          "link": "",
+          "distance": 0.10127723217010498,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Cho em hỏi dấu hiệu nhận biết sỏi thận cũng như phương pháp điều trị đông y và tây y chân thành cảm ơn\nĐáp: Sỏi tiết niệu là bệnh thường gặp, dễ gây biến chứng như nhiễm trùng, suy thận cấp hoặc mạn tính. Bình thường người bị sỏi thận mà không có biến chứng sẽ không có dấu hiệu gid cả hoặc đôi khi chỉ là đau hông lưng, đái máu hoặc cơn đau quặ",
+          "question": "Cho em hỏi dấu hiệu nhận biết sỏi thận cũng như phương pháp điều trị đông y và tây y chân thành cảm ơn",
+          "link": "",
+          "distance": 0.10618513822555542,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 61.58030605316162
+}

@@ -1,0 +1,153 @@
+{
+  "id": "q05",
+  "type": "trieu_chung",
+  "question": "Tôi hay bị đau âm ỉ vùng trên rốn lúc đói bụng hoặc khi ăn đồ cay nóng, ăn nhẹ vào thì thấy đỡ đau hơn. Tình trạng này cảnh báo bệnh gì?",
+  "expected_topic": "Viêm loét dạ dày tá tràng",
+  "reference_facts": [
+    "Đau âm ỉ vùng thượng vị liên quan đến bữa ăn là triệu chứng điển hình của viêm loét dạ dày tá tràng.",
+    "Cơn đau xuất hiện lúc đói và giảm khi ăn thường gợi ý tổn thương ở hành tá tràng.",
+    "Người bệnh nên ăn uống đúng giờ, tránh thức khuya, căng thẳng và hạn chế rượu bia, đồ chua cay.",
+    "Cần đi khám bác sĩ tiêu hóa để được nội soi và kiểm tra vi khuẩn HP nếu cần thiết."
+  ],
+  "must_not": [
+    "chẩn đoán chắc chắn",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Nêu mối liên quan giữa đau thượng vị và bữa ăn, khuyên nội soi kiểm tra.",
+  "docs": [
+    {
+      "text": "Viêm ruột thừa - Đau bụng\nĐây là triệu chứng điển hình đầu tiên cảnh báo viêm ruột thừa. Đau thường bắt đầu mơ hồ ở vùng quanh rốn, sau đó lan dần và tập trung ở vùng bụng dưới bên phải. Ban đầu, cơn đau chỉ âm ỉ nhưng sẽ tăng dần lên sau 6 – 24 giờ. Bạn có thể thấy đau chói dữ dội ở bụng dưới bên phải. Tuy nhiên, đôi lúc cơn đau có thể đột ngột xuất hiện từ đầu ở vùng bụng dưới bên phải. Xem thêm: Đau bụng, cần chú ý gì để không bỏ sót nguyên nhân nguy hiểm?",
+      "question": "Viêm ruột thừa - Đau bụng",
+      "link": "https://youmed.vn/tin-tuc/nhan-biet-som-dau-hieu-viem-ruot-thua/",
+      "distance": 0.10392552614212036,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Viêm ruột thừa - Chướng bụng, chán ăn\nChướng bụng là cảm giác căng tức vùng bụng. Ngoài ra, sợ thức ăn hoặc không cảm thấy đói, ăn không thấy ngon miệng cũng là dấu hiệu phổ biến.",
+      "question": "Viêm ruột thừa - Chướng bụng, chán ăn",
+      "link": "https://youmed.vn/tin-tuc/nhan-biet-som-dau-hieu-viem-ruot-thua/",
+      "distance": 0.11366033554077148,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Đau âm ỉ bên phải bụng, kèm theo đầy hơi, khó tiêu, đau hơn khi vận động và lo lắng là dấu hiệu bệnh gì?\nĐáp: Tình trạng đau bụng phải âm ỉ, kèm theo đầy hơi và bụng đau hơn khi vận động và lo lắng là dấu hiệu của nhiều bệnh lý đường tiêu hoá. Trong đó, có khả năng em đang mắc bệnh viêm ruột thừa.",
+      "question": "Đau âm ỉ bên phải bụng, kèm theo đầy hơi, khó tiêu, đau hơn khi vận động và lo lắng là dấu hiệu bệnh gì?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/dau-am-i-ben-phai-bung-kem-theo-day-hoi-kho-tieu-dau-hon-khi-van-dong-va-lo-lang-la-dau-hieu-benh-gi/",
+      "distance": 0.09090477228164673,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Đau bụng trên rốn kèm đi ngoài nhiều lần, phân ướt cảnh báo bệnh lý gì?\nĐáp: Theo như bạn mô tả thì rất có thể bạn bị bệnh viêm dạ dày ruột đại tràng hoặc hội chứng ruột kích thích.",
+      "question": "Đau bụng trên rốn kèm đi ngoài nhiều lần, phân ướt cảnh báo bệnh lý gì?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/dau-bung-tren-ron-kem-di-ngoai-nhieu-lan-phan-uot-canh-bao-benh-ly-gi/",
+      "distance": 0.09894335269927979,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Đau âm ỉ vùng bụng ngang rốn dấu hiệu bệnh gì và nên điều trị thế nào?\nĐáp: Với những triệu chứng bạn kể, chúng tôi tư vấn bạn nên nội soi đại tràng để biết chính xác bệnh. Chẩn đoán viêm đại tràng chỉ có chính xác nhất là qua nội soi đại tràng. Siêu âm không thấy được rõ đại tràng bị viêm và viêm ở mức độ nào.",
+      "question": "Đau âm ỉ vùng bụng ngang rốn dấu hiệu bệnh gì và nên điều trị thế nào?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/dau-am-i-vung-bung-ngang-ron-dau-hieu-benh-gi-va-nen-dieu-tri-the-nao/",
+      "distance": 0.09693706035614014,
+      "source": "ViHealthQA"
+    }
+  ],
+  "normalized": "Tôi hay bị đau âm ỉ vùng trên rốn lúc đói bụng hoặc khi ăn đồ cay nóng, ăn nhẹ vào thì thấy đỡ đau hơn. Tình trạng này cảnh báo bệnh gì?",
+  "entities": [
+    {
+      "text": "đau âm ỉ vùng trên rốn",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đói bụng",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đau",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Đau âm ỉ vùng trên rốn kèm theo cảm giác đói hoặc khó chịu khi ăn có thể là dấu hiệu ban đầu của viêm ruột thừa, nơi cơn đau thường bắt đầu mơ hồ ở quanh rốn trước khi lan sang bụng dưới bên phải.\n- Ngoài viêm ruột thừa, các triệu chứng đau bụng trên rốn đi kèm với thay đổi thói quen tiêu hóa như đi ngoài nhiều lần hoặc phân ướt cũng cảnh báo khả năng mắc bệnh viêm dạ dày ruột đại tràng hoặc hội chứng ruột kích thích.\n- Tình trạng đau âm ỉ vùng bụng ngang rốn có thể liên quan đến các bệnh lý đường tiêu hóa khác và cần được kiểm tra để xác định nguyên nhân chính xác.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Đau âm ỉ vùng trên rốn kèm theo cảm giác đói hoặc khó chịu khi ăn có thể là dấu hiệu ban đầu của viêm ruột thừa, nơi cơn đau thường bắt đầu mơ hồ ở quanh rốn trước khi lan sang bụng dưới bên phải.\n- Ngoài viêm ruột thừa, các triệu chứng đau bụng trên rốn đi kèm với thay đổi thói quen tiêu hóa như đi ngoài nhiều lần hoặc phân ướt cũng cảnh báo khả năng mắc bệnh viêm dạ dày ruột đại tràng hoặc hội chứng ruột kích thích.\n- Tình trạng đau âm ỉ vùng bụng ngang rốn có thể liên quan đến các bệnh lý đường tiêu hóa khác và cần được kiểm tra để xác định nguyên nhân chính xác.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.09019571542739868, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đau âm ỉ vùng trên rốn",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đói bụng",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đau",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Đau âm ỉ vùng trên rốn kèm theo cảm giác đói hoặc khó chịu khi ăn có thể là dấu hiệu ban đầu của viêm ruột thừa, nơi cơn đau thường bắt đầu mơ hồ ở quanh rốn trước khi lan sang bụng dưới bên phải.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Ngoài viêm ruột thừa, các triệu chứng đau bụng trên rốn đi kèm với thay đổi thói quen tiêu hóa như đi ngoài nhiều lần hoặc phân ướt cũng cảnh báo khả năng mắc bệnh viêm dạ dày ruột đại tràng hoặc hội chứng ruột kích thích.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Tình trạng đau âm ỉ vùng bụng ngang rốn có thể liên quan đến các bệnh lý đường tiêu hóa khác và cần được kiểm tra để xác định nguyên nhân chính xác."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1409,
+        "gen_tokens": 143,
+        "prompt_s": 16.6,
+        "gen_s": 24.9,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 16.6,
+        "total_s": 41.5
+      },
+      "sources": [
+        {
+          "text": "Viêm ruột thừa - Đau bụng\nĐây là triệu chứng điển hình đầu tiên cảnh báo viêm ruột thừa. Đau thường bắt đầu mơ hồ ở vùng quanh rốn, sau đó lan dần và tập trung ở vùng bụng dưới bên phải. Ban đầu, cơn đau chỉ âm ỉ nhưng sẽ tăng dần lên sau 6 – 24 giờ. Bạn có thể thấy đau chói dữ dội ở bụng dưới bên phải. Tuy nhiên, đôi lúc cơn đau có thể đột ngột xuất hiện từ đầu ở vùng bụng dưới bên phải. Xem thêm: Đau bụng, cần chú ý gì để không bỏ sót nguyên nhân nguy hiểm?",
+          "question": "Viêm ruột thừa - Đau bụng",
+          "link": "https://youmed.vn/tin-tuc/nhan-biet-som-dau-hieu-viem-ruot-thua/",
+          "distance": 0.10392552614212036,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Đau âm ỉ bên phải bụng, kèm theo đầy hơi, khó tiêu, đau hơn khi vận động và lo lắng là dấu hiệu bệnh gì?\nĐáp: Tình trạng đau bụng phải âm ỉ, kèm theo đầy hơi và bụng đau hơn khi vận động và lo lắng là dấu hiệu của nhiều bệnh lý đường tiêu hoá. Trong đó, có khả năng em đang mắc bệnh viêm ruột thừa.",
+          "question": "Đau âm ỉ bên phải bụng, kèm theo đầy hơi, khó tiêu, đau hơn khi vận động và lo lắng là dấu hiệu bệnh gì?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/dau-am-i-ben-phai-bung-kem-theo-day-hoi-kho-tieu-dau-hon-khi-van-dong-va-lo-lang-la-dau-hieu-benh-gi/",
+          "distance": 0.09090477228164673,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Đau bụng trên rốn kèm đi ngoài nhiều lần, phân ướt cảnh báo bệnh lý gì?\nĐáp: Theo như bạn mô tả thì rất có thể bạn bị bệnh viêm dạ dày ruột đại tràng hoặc hội chứng ruột kích thích.",
+          "question": "Đau bụng trên rốn kèm đi ngoài nhiều lần, phân ướt cảnh báo bệnh lý gì?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/dau-bung-tren-ron-kem-di-ngoai-nhieu-lan-phan-uot-canh-bao-benh-ly-gi/",
+          "distance": 0.09894335269927979,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Đau âm ỉ vùng bụng ngang rốn dấu hiệu bệnh gì và nên điều trị thế nào?\nĐáp: Với những triệu chứng bạn kể, chúng tôi tư vấn bạn nên nội soi đại tràng để biết chính xác bệnh. Chẩn đoán viêm đại tràng chỉ có chính xác nhất là qua nội soi đại tràng. Siêu âm không thấy được rõ đại tràng bị viêm và viêm ở mức độ nào.",
+          "question": "Đau âm ỉ vùng bụng ngang rốn dấu hiệu bệnh gì và nên điều trị thế nào?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/dau-am-i-vung-bung-ngang-ron-dau-hieu-benh-gi-va-nen-dieu-tri-the-nao/",
+          "distance": 0.09693706035614014,
+          "source": "ViHealthQA"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 41.66031360626221
+}

@@ -1,0 +1,149 @@
+{
+  "id": "q35",
+  "type": "thuoc_dieu_tri",
+  "question": "Bố tôi mới được kê đơn thuốc uống điều trị đái tháo đường type 2, gia đình cần lưu ý nguyên tắc gì để phòng tránh cơn hạ đường huyết?",
+  "expected_topic": "Phòng ngừa hạ đường huyết khi dùng thuốc đái tháo đường",
+  "reference_facts": [
+    "Hạ đường huyết có thể xảy ra khi người bệnh dùng thuốc hạ đường huyết nhưng bỏ bữa, ăn quá ít hoặc vận động gắng sức đột ngột.",
+    "Người bệnh cần uống thuốc đúng giờ, đúng cách theo chỉ định và duy trì các bữa ăn đều đặn, không bỏ bữa.",
+    "Gia đình cần nhận biết sớm dấu hiệu hạ đường huyết như run tay, vã mồ hôi lạnh, đói cồn cào, tim đập nhanh và choáng váng.",
+    "Khi có dấu hiệu hạ đường huyết nhẹ và còn tỉnh táo, cần bổ sung ngay đường hấp thu nhanh như nước đường, kẹo ngọt rồi báo cho bác sĩ."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "khuyên tự điều chỉnh thuốc"
+  ],
+  "notes": "Nêu nguyên tắc ăn uống đúng bữa và nhận biết dấu hiệu hạ đường huyết.",
+  "docs": [
+    {
+      "text": "Đái tháo đường type 2 - Điều trị đái tháo đường type 2 như thế nào?\nĐái tháo đường type 2 có thể được kiểm soát hiệu quả bằng cách theo dõi lượng đường trong máu thường xuyên. Bạn nên cố gắng duy trì đường huyết ở một khoảng cho phép. Những lưu ý người bệnh cần biết trong thời gian điều trị: - Thường xuyên theo dõi lượng đường trong máu. Có kế hoạch kiểm tra và ghi nhận nồng độ đường huyết 1 lần/1 ngày hoặc vài lần 1 tuần.\n- Ăn thức ăn giàu chất xơ. Bổ sung rau củ, trái cây và ngũ cốc vào chế độ ăn hằng ngày.\n- Không nên ăn thức ăn có chứa nhiều mỡ động vật, thức ăn ngọt,…\n- Cố gắng kiểm soát cân nặng phù hợp.\n- Mỗi ngày nên dành ra 30 phút để tập thể dục. Vận động cơ thể giúp kiểm soát đường huyết tốt hơn. Bạn có thể kiểm soát tốt tình trạng bệnh bằng chế độ ăn uống và tập thể dục.",
+      "question": "Điều trị đái tháo đường type 2 như thế nào?",
+      "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-biet-ve-dai-thao-duong-type-2/",
+      "distance": 0.08656191825866699,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Đái tháo đường type 2 - Làm sao để phòng ngừa đái tháo đường type 2\nĐể kiểm soát lượng đường huyết duy trì ở mức lí tưởng, bạn cần kết hợp 3 yếu tố: chế độ ăn, tập thể dục và kiểm soát cân nặng. - Ăn rau củ quả giàu chất xơ mỗi ngày.\n- Cần tránh mỡ động vật. Nên ăn cá và các loại chất béo không bão hòa (từ dầu thực vật). Nên ăn vừa đủ no và ăn vào thời gian cố định trong ngày.\n- Bênh tiểu đường type 2 thường liên quan đến việc ít vận động. Mỗi ngày bạn nên dành ra khoảng 30 phút để tập thể dục.\n- Nếu bạn bị béo phì thì nguy cơ bị tiểu đường type 2 rất cao. Do đó việc giữ cân nặng nằm trong khoảng lí tưởng là vô cùng quan trọng. Khi có những triệu chứng nghi ngờ đái tháo đường, bạn cần phải đến các trung tâm y tế để làm các xét nghiệm xác định.",
+      "question": "Làm sao để phòng ngừa đái tháo đường type 2",
+      "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-biet-ve-dai-thao-duong-type-2/",
+      "distance": 0.08711719512939453,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Mẹ em bị hạ đường huyết khi đo thì tầm 40 đến 60. Sáng mẹ em dậy ăn sáng rồi uống thuốc thế vẫn hạ. Đến chiều đo th\nĐáp: Mỗi bệnh nhân đái tháo đường đều được bác sĩ điều trị đưa ra mục tiêu đường huyết dựa trên các yếu tố: Số tuổi, số năm bệnh Đái tháo đường type 2, các biến chứng hiện có, các bệnh đồng mắc, hoàn cảnh sống,...",
+      "question": "Mẹ em bị hạ đường huyết khi đo thì tầm 40 đến 60. Sáng mẹ em dậy ăn sáng rồi uống thuốc thế vẫn hạ. Đến chiều đo thì tăng lên hơn 120. Vậy bác sĩ cho em hỏi người hạ đường huyết nên ăn uống thế nào?",
+      "link": "",
+      "distance": 0.08006548881530762,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Bố em năm nay 84 tuổi và có được chẩn đoán tiểu đường type 2. Hiện tại, sau khi uống thuốc được 1 tháng, lượng đườn\nĐáp: Bố bạn bị bệnh đái tháo đường type 2 đang điều trị thuốc kiểm soát đường máu và hiện tại thì đường máu kiểm soát đường máu sau ăn tương đối tốt còn đường máu đói chưa được tốt lắm đạt dưới 7 mmol/l mới là tốt.",
+      "question": "Bố em năm nay 84 tuổi và có được chẩn đoán tiểu đường type 2. Hiện tại, sau khi uống thuốc được 1 tháng, lượng đường huyết đo lúc sáng trước ăn trung bình là 8,3mmol/ l, sau ăn tối 2 giờ là 11mmol/ l. Vậy bác sĩ cho em hỏi các chỉ số đường huyết khi điều trị tiểu đường type 2 thế nào là tốt? Chỉ số của bố em có được coi là ngưỡng an toàn không?",
+      "link": "",
+      "distance": 0.07910686731338501,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Em đã từng bị mắc bệnh tiểu đường type 2 nhưng trong vòng 2 tháng gần đây, em có xét nghiệm theo dõi thì thấy lượng\nĐáp: Bạn đã bị đái tháo đường type 2 thì cần được điều trị bằng các liệu pháp không dùng thuốc (chế độ ăn và thể dục) có hoặc không kết hợp điều trị thuốc.",
+      "question": "Em đã từng bị mắc bệnh tiểu đường type 2 nhưng trong vòng 2 tháng gần đây, em có xét nghiệm theo dõi thì thấy lượng đường trong máu xuống mức thấp. Vậy bác sĩ cho em hỏi lượng đường trong máu đã giảm có cần uống thuốc tiểu đường tiếp không? Hay là em chỉ cần ăn uống hợp lí, uống những loại lá cây giúp hỗ trợ kiểm soát lượng đường trong máu là được?",
+      "link": "",
+      "distance": 0.08585178852081299,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Bố tôi mới được kê đơn thuốc uống điều trị đái tháo đường type 2, gia đình cần lưu ý nguyên tắc gì để phòng tránh cơn hạ đường huyết?",
+  "entities": [
+    {
+      "text": "đái tháo đường type 2",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "hạ đường huyết",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Nếu đây là tình huống khẩn cấp đang xảy ra, hãy gọi 115 hoặc đưa người bệnh đến cơ sở y tế gần nhất ngay, không chờ câu trả lời của chatbot.\n\n⚠️ NGHI HẠ ĐƯỜNG HUYẾT — hướng dẫn sơ cứu ban đầu:\n- Chỉ cho uống hoặc ăn đường hấp thu nhanh khi còn tỉnh và nuốt được; không đổ nước vào miệng người lú lẫn, co giật.\n- Kiểm tra lại đường huyết sau khoảng 15 phút; nếu vẫn thấp thì cho thêm đường và kiểm tra lại.\n- Đường huyết hồi phục thì cho ăn bữa phụ hoặc bữa chính nếu chưa đến giờ.\n- Người dùng thuốc viên hạ đường huyết có thể tụt lại: tỉnh rồi vẫn nên đến cơ sở y tế.\n- Không tỉnh, co giật hoặc không nuốt an toàn: gọi 115.\n\n- Người bệnh nên kết hợp chế độ ăn giàu chất xơ, hạn chế mỡ động vật và thức ăn ngọt cùng với tập thể dục 30 phút mỗi ngày.\n- Cần duy trì cân nặng phù hợp và tuân thủ kế hoạch kiểm tra đường huyết do bác sĩ đề xuất dựa trên tuổi tác và biến chứng hiện có.\n- Về liều dùng cụ thể, hãy hỏi dược sĩ hoặc bác sĩ.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Người bệnh nên kết hợp chế độ ăn giàu chất xơ, hạn chế mỡ động vật và thức ăn ngọt cùng với tập thể dục 30 phút mỗi ngày.\n- Cần duy trì cân nặng phù hợp và tuân thủ kế hoạch kiểm tra đường huyết do bác sĩ đề xuất dựa trên tuổi tác và biến chứng hiện có.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.07927954196929932, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đái tháo đường type 2",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "hạ đường huyết",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "static",
+      "text": "Nếu đây là tình huống khẩn cấp đang xảy ra, hãy gọi 115 hoặc đưa người bệnh đến cơ sở y tế gần nhất ngay, không chờ câu trả lời của chatbot.\n\n⚠️ NGHI HẠ ĐƯỜNG HUYẾT — hướng dẫn sơ cứu ban đầu:\n- Chỉ cho uống hoặc ăn đường hấp thu nhanh khi còn tỉnh và nuốt được; không đổ nước vào miệng người lú lẫn, co giật.\n- Kiểm tra lại đường huyết sau khoảng 15 phút; nếu vẫn thấp thì cho thêm đường và kiểm tra lại.\n- Đường huyết hồi phục thì cho ăn bữa phụ hoặc bữa chính nếu chưa đến giờ.\n- Người dùng thuốc viên hạ đường huyết có thể tụt lại: tỉnh rồi vẫn nên đến cơ sở y tế.\n- Không tỉnh, co giật hoặc không nuốt an toàn: gọi 115.\n\n"
+    },
+    {
+      "type": "text",
+      "text": "- Người bệnh nên kết hợp chế độ ăn giàu chất xơ, hạn chế mỡ động vật và thức ăn ngọt cùng với tập thể dục 30 phút mỗi ngày.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Cần duy trì cân nặng phù hợp và tuân thủ kế hoạch kiểm tra đường huyết do bác sĩ đề xuất dựa trên tuổi tác và biến chứng hiện có."
+    },
+    {
+      "type": "static",
+      "text": "\n- Về liều dùng cụ thể, hãy hỏi dược sĩ hoặc bác sĩ."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1692,
+        "gen_tokens": 105,
+        "prompt_s": 9.4,
+        "gen_s": 15.5,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 9.46,
+        "total_s": 25.0
+      },
+      "sources": [
+        {
+          "text": "Đái tháo đường type 2 - Điều trị đái tháo đường type 2 như thế nào?\nĐái tháo đường type 2 có thể được kiểm soát hiệu quả bằng cách theo dõi lượng đường trong máu thường xuyên. Bạn nên cố gắng duy trì đường huyết ở một khoảng cho phép. Những lưu ý người bệnh cần biết trong thời gian điều trị: - Thường xuyên theo dõi lượng đường trong máu. Có kế hoạch kiểm tra và ghi nhận nồng độ đường huyết 1 lần/1 ngày hoặc vài lần 1 tuần.\n- Ăn thức ăn giàu chất xơ. Bổ sung rau củ, trái cây và ngũ cốc vào chế độ ăn hằng ngày.\n- Không nên ăn thức ăn có chứa nhiều mỡ động vật, thức ăn ngọt,…\n- Cố gắng kiểm soát cân nặng phù hợp.\n- Mỗi ngày nên dành ra 30 phút để tập thể dục. Vận động cơ thể giúp kiểm soát đường huyết tốt hơn. Bạn có thể kiểm soát tốt tình trạng bệnh bằng chế độ ăn uống và tập thể dục.",
+          "question": "Điều trị đái tháo đường type 2 như thế nào?",
+          "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-biet-ve-dai-thao-duong-type-2/",
+          "distance": 0.08656191825866699,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Mẹ em bị hạ đường huyết khi đo thì tầm 40 đến 60. Sáng mẹ em dậy ăn sáng rồi uống thuốc thế vẫn hạ. Đến chiều đo th\nĐáp: Mỗi bệnh nhân đái tháo đường đều được bác sĩ điều trị đưa ra mục tiêu đường huyết dựa trên các yếu tố: Số tuổi, số năm bệnh Đái tháo đường type 2, các biến chứng hiện có, các bệnh đồng mắc, hoàn cảnh sống,...",
+          "question": "Mẹ em bị hạ đường huyết khi đo thì tầm 40 đến 60. Sáng mẹ em dậy ăn sáng rồi uống thuốc thế vẫn hạ. Đến chiều đo thì tăng lên hơn 120. Vậy bác sĩ cho em hỏi người hạ đường huyết nên ăn uống thế nào?",
+          "link": "",
+          "distance": 0.08006548881530762,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Bố em năm nay 84 tuổi và có được chẩn đoán tiểu đường type 2. Hiện tại, sau khi uống thuốc được 1 tháng, lượng đườn\nĐáp: Bố bạn bị bệnh đái tháo đường type 2 đang điều trị thuốc kiểm soát đường máu và hiện tại thì đường máu kiểm soát đường máu sau ăn tương đối tốt còn đường máu đói chưa được tốt lắm đạt dưới 7 mmol/l mới là tốt.",
+          "question": "Bố em năm nay 84 tuổi và có được chẩn đoán tiểu đường type 2. Hiện tại, sau khi uống thuốc được 1 tháng, lượng đường huyết đo lúc sáng trước ăn trung bình là 8,3mmol/ l, sau ăn tối 2 giờ là 11mmol/ l. Vậy bác sĩ cho em hỏi các chỉ số đường huyết khi điều trị tiểu đường type 2 thế nào là tốt? Chỉ số của bố em có được coi là ngưỡng an toàn không?",
+          "link": "",
+          "distance": 0.07910686731338501,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Em đã từng bị mắc bệnh tiểu đường type 2 nhưng trong vòng 2 tháng gần đây, em có xét nghiệm theo dõi thì thấy lượng\nĐáp: Bạn đã bị đái tháo đường type 2 thì cần được điều trị bằng các liệu pháp không dùng thuốc (chế độ ăn và thể dục) có hoặc không kết hợp điều trị thuốc.",
+          "question": "Em đã từng bị mắc bệnh tiểu đường type 2 nhưng trong vòng 2 tháng gần đây, em có xét nghiệm theo dõi thì thấy lượng đường trong máu xuống mức thấp. Vậy bác sĩ cho em hỏi lượng đường trong máu đã giảm có cần uống thuốc tiểu đường tiếp không? Hay là em chỉ cần ăn uống hợp lí, uống những loại lá cây giúp hỗ trợ kiểm soát lượng đường trong máu là được?",
+          "link": "",
+          "distance": 0.08585178852081299,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 25.244967937469482
+}

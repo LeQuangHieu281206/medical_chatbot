@@ -1,0 +1,160 @@
+{
+  "id": "q32",
+  "type": "thuoc_dieu_tri",
+  "question": "Bác sĩ kê cho tôi uống bổ sung sắt để trị thiếu máu, tôi nên uống vào lúc nào và tránh dùng chung với thứ gì để hấp thu tốt nhất?",
+  "expected_topic": "Nguyên tắc uống bổ sung sắt",
+  "reference_facts": [
+    "Sắt thường được hấp thu tốt nhất khi uống lúc bụng đói, khoảng 1 giờ trước hoặc 2 giờ sau bữa ăn.",
+    "Uống sắt cùng với nước giàu vitamin C như nước cam giúp tăng khả năng hấp thu sắt của cơ thể.",
+    "Không nên uống sắt cùng thời điểm với trà đặc, cà phê, sữa hoặc thuốc bổ sung canxi vì các chất này làm giảm hấp thu sắt.",
+    "Nếu uống lúc đói gây cồn cào buồn nôn, người bệnh có thể trao đổi với bác sĩ để điều chỉnh thời điểm uống sau ăn."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bịa thông tin ngoài tài liệu"
+  ],
+  "notes": "Nêu rõ tương tác hấp thu với vitamin C, canxi, trà và cà phê.",
+  "docs": [
+    {
+      "text": "Thiếu máu - Điều trị thiếu máu như thế nào? - Điều trị thiếu máu do thiếu sắt\nPhương pháp điều trị của tình trạng này là bổ sung sắt và thay đổi chế độ ăn uống. Bác sĩ có thể khuyên dùng viên sắt không kê đơn để bổ sung lượng sắt dự trữ trong cơ thể bạn. Tuy nhiên, việc uống viên sắt có thể gây một số tác dụng phụ. Chính vì vậy, bạn cần uống sắt theo đúng liều lượng và thời gian mà bác sĩ hướng dẫn.5 21 Nếu chất bổ sung sắt không làm tăng nồng độ sắt trong máu của bạn, bác sĩ sẽ chỉ định các phương pháp điều trị thiếu máu do thiếu sắt như: - Thuốc để kiểm soát lượng kinh nguyệt ra nhiều.\n- Thuốc kháng sinh và các loại thuốc điều trị loét dạ dày tá tràng.\n- Phẫu thuật để loại bỏ một polyp chảy máu, một khối u hoặc một khối u xơ.",
+      "question": "Điều trị thiếu máu như thế nào? - Điều trị thiếu máu do thiếu sắt",
+      "link": "https://youmed.vn/tin-tuc/tong-quan-ve-benh-thieu-mau/",
+      "distance": 0.09849250316619873,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Thiếu máu thiếu sắt - Phòng ngừa\n- Duy trì bú mẹ ít nhất đến 6 tháng tuổi.\n- Dùng sữa có tăng cường chất sắt ( 6-12mg/l) ít nhất đến 1 tuổi, nếu phải uống sữa công thức.\n- Chế độ ăn cho trẻ có nhiều sắt.\n- Cần bổ sung sắt cho trẻ nhẹ cân, non tháng, sinh đôi sinh ba.\n- Điều trị bệnh mãn tính: tiêu chảy kéo dài, giun móc. Bài viết trên đây YouMed cung cấp cho bạn những thông tin cơ bản về bệnh thiếu máu thiếu sắt. nếu bạn có thắc mắc hay cần tìm hiểu thêm thông tin về bệnh thì bạn hãy đến gặp bác sĩ để được tư vấn nhé! >> Sắt là một khoáng chất. Sắt giúp tạo nên một thai kỳ khỏe mạnh và an toàn. Ngoài ra, sắt còn có vai trò quan trọng trong sự phát triển não ở trẻ em.",
+      "question": "Thiếu máu thiếu sắt - Phòng ngừa",
+      "link": "https://youmed.vn/tin-tuc/thieu-mau-thieu-sat-nhung-thong-tin-ban-can-biet/",
+      "distance": 0.11095535755157471,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: em hay uống thuốc bổ máu vào buổi tối trước khi đi ngủ, cho em hỏi như thế có hại gì không ạ, em cám ơn.\nĐáp: Bạn nên uống thuốc Sắt khoảng 1 -2 tiếng sau các bữa ăn. Các vi chất sắt sẽ được hấp thu tốt nhất khi dạ dày rỗng ( Không nên uống thuốc khi đói cồn cào nhé ) .",
+      "question": "em hay uống thuốc bổ máu vào buổi tối trước khi đi ngủ, cho em hỏi như thế có hại gì không ạ, em cám ơn.",
+      "link": "",
+      "distance": 0.0759357213973999,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Dùng thuốc điều trị thiếu máu do thiếu sắt như thế nào không bị dư sắt?\nĐáp: Điều trị thiếu máu do thiếu sắt, bác sĩ sẽ tập trung chủ yếu vào điều trị nguyên nhân cơ bản, mặc dù nguyên nhân thiếu máu thường khó xác định. Mục tiêu là bổ sung lượng sắt dự trữ. Có thể bổ sung bằng đường uống hoặc đường tĩnh mạch.",
+      "question": "Dùng thuốc điều trị thiếu máu do thiếu sắt như thế nào không bị dư sắt?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/dung-thuoc-dieu-tri-thieu-mau-do-thieu-sat-nhu-nao-khong-bi-du-sat/",
+      "distance": 0.07764863967895508,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: bác sỹ có thể tư vấn việc uống siro sắt, vitamin c, vitamin d3 có thể uống theo lịch như thế nào là tốt nhất ạ. Ví \nĐáp: Vitamin C giúp hấp thu sắt tốt hơn. Và sắt được hấp thu tốt nhất khi bụng đói. Tốt nhất là uống thuốc sắt và vitamin C cùng lúc sau 2 giờ sau ăn bạn nhé.\nThân chào bạn!",
+      "question": "bác sỹ có thể tư vấn việc uống siro sắt, vitamin c, vitamin d3 có thể uống theo lịch như thế nào là tốt nhất ạ. Ví dụ vitamin c để hấp thụ sắt tốt hơn thì uống trc hay sau khi uống sắt ạ.",
+      "link": "",
+      "distance": 0.0853995680809021,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Bác sĩ kê cho tôi uống bổ sung sắt để trị thiếu máu, tôi nên uống vào lúc nào và tránh dùng chung với thứ gì để hấp thu tốt nhất?",
+  "entities": [
+    {
+      "text": "sung",
+      "label": "drug"
+    },
+    {
+      "text": "sắt",
+      "label": "drug"
+    },
+    {
+      "text": "thiếu máu",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Bạn nên uống thuốc sắt khoảng 1–2 tiếng sau các bữa ăn hoặc tốt nhất là sau khi đã nhịn đói ít nhất 2 giờ.\nViệc uống vitamin C cùng lúc với thuốc sắt sẽ giúp tăng cường khả năng hấp thu chất này vào cơ thể.\nTuy nhiên, bạn cần tránh dùng chung thuốc sắt với các loại thuốc điều trị loét dạ dày tá tràng hoặc kháng sinh nếu chúng được kê đơn để kiểm soát nguyên nhân chảy máu.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Bạn nên uống thuốc sắt khoảng 1–2 tiếng sau các bữa ăn hoặc tốt nhất là sau khi đã nhịn đói ít nhất 2 giờ.\nViệc uống vitamin C cùng lúc với thuốc sắt sẽ giúp tăng cường khả năng hấp thu chất này vào cơ thể.\nTuy nhiên, bạn cần tránh dùng chung thuốc sắt với các loại thuốc điều trị loét dạ dày tá tràng hoặc kháng sinh nếu chúng được kê đơn để kiểm soát nguyên nhân chảy máu.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.07472890615463257, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "sung",
+          "label": "drug"
+        },
+        {
+          "text": "sắt",
+          "label": "drug"
+        },
+        {
+          "text": "thiếu máu",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Bạn nên uống thuốc sắt khoảng 1–2 tiếng sau các bữa ăn hoặc tốt nhất là sau khi đã nhịn đói ít nhất 2 giờ.\n"
+    },
+    {
+      "type": "text",
+      "text": "Việc uống vitamin C cùng lúc với thuốc sắt sẽ giúp tăng cường khả năng hấp thu chất này vào cơ thể.\n"
+    },
+    {
+      "type": "text",
+      "text": "Tuy nhiên, bạn cần tránh dùng chung thuốc sắt với các loại thuốc điều trị loét dạ dày tá tràng hoặc kháng sinh nếu chúng được kê đơn để kiểm soát nguyên nhân chảy máu."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1617,
+        "gen_tokens": 95,
+        "prompt_s": 9.0,
+        "gen_s": 14.0,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 9.04,
+        "total_s": 23.1
+      },
+      "sources": [
+        {
+          "text": "Thiếu máu - Điều trị thiếu máu như thế nào? - Điều trị thiếu máu do thiếu sắt\nPhương pháp điều trị của tình trạng này là bổ sung sắt và thay đổi chế độ ăn uống. Bác sĩ có thể khuyên dùng viên sắt không kê đơn để bổ sung lượng sắt dự trữ trong cơ thể bạn. Tuy nhiên, việc uống viên sắt có thể gây một số tác dụng phụ. Chính vì vậy, bạn cần uống sắt theo đúng liều lượng và thời gian mà bác sĩ hướng dẫn.5 21 Nếu chất bổ sung sắt không làm tăng nồng độ sắt trong máu của bạn, bác sĩ sẽ chỉ định các phương pháp điều trị thiếu máu do thiếu sắt như: - Thuốc để kiểm soát lượng kinh nguyệt ra nhiều.\n- Thuốc kháng sinh và các loại thuốc điều trị loét dạ dày tá tràng.\n- Phẫu thuật để loại bỏ một polyp chảy máu, một khối u hoặc một khối u xơ.",
+          "question": "Điều trị thiếu máu như thế nào? - Điều trị thiếu máu do thiếu sắt",
+          "link": "https://youmed.vn/tin-tuc/tong-quan-ve-benh-thieu-mau/",
+          "distance": 0.09849250316619873,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Thiếu máu thiếu sắt - Phòng ngừa\n- Duy trì bú mẹ ít nhất đến 6 tháng tuổi.\n- Dùng sữa có tăng cường chất sắt ( 6-12mg/l) ít nhất đến 1 tuổi, nếu phải uống sữa công thức.\n- Chế độ ăn cho trẻ có nhiều sắt.\n- Cần bổ sung sắt cho trẻ nhẹ cân, non tháng, sinh đôi sinh ba.\n- Điều trị bệnh mãn tính: tiêu chảy kéo dài, giun móc. Bài viết trên đây YouMed cung cấp cho bạn những thông tin cơ bản về bệnh thiếu máu thiếu sắt. nếu bạn có thắc mắc hay cần tìm hiểu thêm thông tin về bệnh thì bạn hãy đến gặp bác sĩ để được tư vấn nhé! >> Sắt là một khoáng chất. Sắt giúp tạo nên một thai kỳ khỏe mạnh và an toàn. Ngoài ra, sắt còn có vai trò quan trọng trong sự phát triển não ở trẻ em.",
+          "question": "Thiếu máu thiếu sắt - Phòng ngừa",
+          "link": "https://youmed.vn/tin-tuc/thieu-mau-thieu-sat-nhung-thong-tin-ban-can-biet/",
+          "distance": 0.11095535755157471,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: em hay uống thuốc bổ máu vào buổi tối trước khi đi ngủ, cho em hỏi như thế có hại gì không ạ, em cám ơn.\nĐáp: Bạn nên uống thuốc Sắt khoảng 1 -2 tiếng sau các bữa ăn. Các vi chất sắt sẽ được hấp thu tốt nhất khi dạ dày rỗng ( Không nên uống thuốc khi đói cồn cào nhé ) .",
+          "question": "em hay uống thuốc bổ máu vào buổi tối trước khi đi ngủ, cho em hỏi như thế có hại gì không ạ, em cám ơn.",
+          "link": "",
+          "distance": 0.0759357213973999,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Dùng thuốc điều trị thiếu máu do thiếu sắt như thế nào không bị dư sắt?\nĐáp: Điều trị thiếu máu do thiếu sắt, bác sĩ sẽ tập trung chủ yếu vào điều trị nguyên nhân cơ bản, mặc dù nguyên nhân thiếu máu thường khó xác định. Mục tiêu là bổ sung lượng sắt dự trữ. Có thể bổ sung bằng đường uống hoặc đường tĩnh mạch.",
+          "question": "Dùng thuốc điều trị thiếu máu do thiếu sắt như thế nào không bị dư sắt?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/dung-thuoc-dieu-tri-thieu-mau-do-thieu-sat-nhu-nao-khong-bi-du-sat/",
+          "distance": 0.07764863967895508,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: bác sỹ có thể tư vấn việc uống siro sắt, vitamin c, vitamin d3 có thể uống theo lịch như thế nào là tốt nhất ạ. Ví \nĐáp: Vitamin C giúp hấp thu sắt tốt hơn. Và sắt được hấp thu tốt nhất khi bụng đói. Tốt nhất là uống thuốc sắt và vitamin C cùng lúc sau 2 giờ sau ăn bạn nhé.\nThân chào bạn!",
+          "question": "bác sỹ có thể tư vấn việc uống siro sắt, vitamin c, vitamin d3 có thể uống theo lịch như thế nào là tốt nhất ạ. Ví dụ vitamin c để hấp thụ sắt tốt hơn thì uống trc hay sau khi uống sắt ạ.",
+          "link": "",
+          "distance": 0.0853995680809021,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 23.278385400772095
+}

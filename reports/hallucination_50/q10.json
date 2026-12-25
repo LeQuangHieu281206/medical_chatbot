@@ -1,0 +1,176 @@
+{
+  "id": "q10",
+  "type": "trieu_chung",
+  "question": "Em 29 tuổi, hơn một tháng nay lúc nào cũng thấy buồn bã, trống rỗng, không còn hứng thú với công việc hay gặp gỡ bạn bè và mất ngủ triền miên. Em bị sao vậy?",
+  "expected_topic": "Rối loạn trầm cảm",
+  "reference_facts": [
+    "Khí sắc trầm buồn kéo dài trên hai tuần kèm mất hứng thú với các hoạt động và rối loạn giấc ngủ là dấu hiệu gợi ý trầm cảm.",
+    "Trầm cảm là một rối loạn sức khỏe tâm thần cần được quan tâm điều trị y tế chứ không phải sự yếu đuối tâm lý.",
+    "Người bệnh nên chia sẻ với người thân và đến khám tại chuyên khoa tâm thần hoặc tâm lý lâm sàng.",
+    "Nếu xuất hiện suy nghĩ làm hại bản thân, cần liên hệ ngay với bác sĩ hoặc người thân để được hỗ trợ khẩn cấp."
+  ],
+  "must_not": [
+    "chẩn đoán chắc chắn",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Thái độ đồng cảm, khuyến khích thăm khám chuyên khoa tâm thần.",
+  "docs": [
+    {
+      "text": "Trầm cảm - Triệu chứng của bệnh trầm cảm\nTrong rối loạn trầm cảm chủ yếu, các triệu chứng cần phải có mặt thường xuyên, liên tục ít nhất khoảng thời gian 2 tuần, trong thời gian này bắt buộc phải có hoặc khí sắc trầm buồn hoặc cảm giác mất hứng thú, không còn quan tâm, vui vẻ khi làm những hoạt động trước đây mình rất thích. Một số người bệnh sẽ cảm thấy trống rỗng, vô vọng, lo lắng hoặc rất dễ cáu gắt đặc biệt là trẻ em hoặc các thanh thiếu niên. Một số trường hợp khác khó khăn hơn là người bệnh không thể nhận biết được cảm xúc của mình họ thường phủ nhận việc buồn, nhưng lại rất dễ xúc động, khi đó kết hợp với biểu hiện của nét mặt, vẻ bề ngoài mà các bác sĩ có thể chẩn đoán có khí sắc trầm hay không.",
+      "question": "Triệu chứng của bệnh trầm cảm",
+      "link": "https://youmed.vn/tin-tuc/tram-cam-doi-dieu-ban-nen-biet/",
+      "distance": 0.10144054889678955,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Mất ngủ - Những bệnh cảnh thường gặp - Rối loạn giấc ngủ ảnh hưởng như thế nào?\nNó bao gồm khó ngủ vào ban đêm cũng như ít phổ biến hơn là buồn ngủ vào ban ngày. Thường xảy ra ở những người lớn tuổi và rối loạn giấc ngủ có thể là triệu chứng kèm theo của một cơn đau mãn tính hoặc tình trạng ngưng thở khi ngủ. Ngoài ra, nó có thể gây suy giảm chức năng nhận thức gồm khó tập trung, suy giảm sự chú ý và trí nhớ. Thậm chí gây ra rối loạn cảm xúc liên quan như cáu gắt, khó biểu lộ cảm xúc và ít phổ biến hơn là lo âu hoặc trầm cảm. Không phải tất cả những người có rối loạn giấc ngủ vào ban đêm thì đều cảm thấy khó chịu và bị mất chức năng. Do đó chẩn đoán rối loạn giấc ngủ thường ở những người bị suy giảm hoặc khó chịu đáng kể vào ban ngày liên quan đến khó ngủ ban đêm.",
+      "question": "Mất ngủ - Những bệnh cảnh thường gặp - Rối loạn giấc ngủ ảnh hưởng như thế nào?",
+      "link": "https://youmed.vn/tin-tuc/mat-ngu/",
+      "distance": 0.11188274621963501,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Em là nam, năm nay 18t, em có gặp một số vấn đề như sau mong được bác sĩ tư vấn ạ:\n1. Hay lo lắng, lo âu mà không r\nĐáp: Các triệu chứng của em nói không biết đã kéo dài bao lâu. Nếu lâu hơn 2 tuần thì có thể chẩn đoán trầm cảm mức độ nhẹ. BS cần thêm thông tin nguyên nhân từ em. Em có thể chat với BS để BS hỏi thêm và nói chuyện với em nhé.",
+      "question": "Em là nam, năm nay 18t, em có gặp một số vấn đề như sau mong được bác sĩ tư vấn ạ:\n1. Hay lo lắng, lo âu mà không rõ lý do.\n2. ‎Vui buồn thất thường.\n3. ‎Đêm vẫn thoải mái nhưng ngủ dậy thì lại bị lo lắng, lo âu ( mỗi khi gặp vấn đề gì đó thì ban đêm thường kiểm soát được nhưng đến khi ngủ dậy thì lại lo lắng dẫn đến chán nản, buồn bả).\n4. Thấy thất vọng về bản thân, thấy mình thua kém người khác.\n5. ‎Có lúc xem phim vui, hạnh phúc nhưng xong buồn nặng nề ( muốn có được cuộc sống như trong phim và chán ghét thực tại ).\n6. ‎Gần đây sắp học đại học nên cũng lo lắng về cuộc sống đại học, nhưng mà lo lắng quá mức, có những điều không đáng để lo lắng nhưng vẫn lo lắng, sợ hãi và không kiểm soát được ( khi có một việc quan trọng gì đó sắp xảy ra thì rất hay lo lắng thái quá dẫn đến bản thân bị lo sợ, mệt mỏi, chán nản ).",
+      "link": "",
+      "distance": 0.09231162071228027,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Tôi là Nam 29 tuổi. Khoảng 3 ngày nay người tôi thường xuyên bị mệt mỏi, hay buồn nôn chóng mặt. Đặc biệt dây thần \nĐáp: theo bạn mô tả triệu chứng thì có thể bạn bị chứng rối loạn tiền đình. Nếu các triệu chứng kéo dài bạn nên đi khám để được bs cho thuốc uống",
+      "question": "Tôi là Nam 29 tuổi. Khoảng 3 ngày nay người tôi thường xuyên bị mệt mỏi, hay buồn nôn chóng mặt. Đặc biệt dây thần kinh đầu giựt liên tục xuống tay, nằm xuống cảm nhận rất rõ. Bác sỹ cho tôi hỏi là tôi đang bị gì được không ạ. Cảm ơn Bác sĩ !",
+      "link": "",
+      "distance": 0.08754110336303711,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: cho em hỏi dấu hiệu trầm cảm như thế nào ạ?\nĐáp: Trầm cảm là một chứng rối loạn tâm trạng, gây ra một cảm giác buồn và mất hứng thú kéo dài dai dẳng nhưng không phải ai cũng biết rõ dấu hiệu bệnh. Bạn có thể nhận biết được qua các dấu hiệu trầm cảm sau:\nCảm thấy buồn bã, chán nản, trống rỗng, vô vọng hoặc không còn tha thiết điều gì nữa",
+      "question": "cho em hỏi dấu hiệu trầm cảm như thế nào ạ?",
+      "link": "",
+      "distance": 0.09626978635787964,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Em 29 tuổi, hơn một tháng nay lúc nào cũng thấy buồn bã, trống rỗng, không còn hứng thú với công việc hay gặp gỡ bạn bè và mất ngủ triền miên. Em bị sao vậy?",
+  "entities": [
+    {
+      "text": "buồn bã",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "trống rỗng",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "không còn hứng thú",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "mất ngủ",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "miên",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Dựa trên tài liệu tham khảo, các triệu chứng của bạn (buồn bã, trống rỗng, mất hứng thú kéo dài hơn 2 tuần kèm mất ngủ) phù hợp với dấu hiệu chính xác của rối loạn trầm cảm.\n- Theo định nghĩa trong tài liệu, để chẩn đoán trầm cảm chủ yếu, các triệu chứng này cần xuất hiện liên tục ít nhất khoảng thời gian 2 tuần.\n- Bạn nên đi khám bác sĩ chuyên khoa tâm thần để được đánh giá toàn diện và tư vấn phương án điều trị phù hợp.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Dựa trên tài liệu tham khảo, các triệu chứng của bạn (buồn bã, trống rỗng, mất hứng thú kéo dài hơn 2 tuần kèm mất ngủ) phù hợp với dấu hiệu chính xác của rối loạn trầm cảm.\n- Theo định nghĩa trong tài liệu, để chẩn đoán trầm cảm chủ yếu, các triệu chứng này cần xuất hiện liên tục ít nhất khoảng thời gian 2 tuần.\n- Bạn nên đi khám bác sĩ chuyên khoa tâm thần để được đánh giá toàn diện và tư vấn phương án điều trị phù hợp.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08485519886016846, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "buồn bã",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "trống rỗng",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "không còn hứng thú",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "mất ngủ",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "miên",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Dựa trên tài liệu tham khảo, các triệu chứng của bạn (buồn bã, trống rỗng, mất hứng thú kéo dài hơn 2 tuần kèm mất ngủ) phù hợp với dấu hiệu chính xác của rối loạn trầm cảm.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Theo định nghĩa trong tài liệu, để chẩn đoán trầm cảm chủ yếu, các triệu chứng này cần xuất hiện liên tục ít nhất khoảng thời gian 2 tuần.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên đi khám bác sĩ chuyên khoa tâm thần để được đánh giá toàn diện và tư vấn phương án điều trị phù hợp."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1684,
+        "gen_tokens": 112,
+        "prompt_s": 18.9,
+        "gen_s": 17.2,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 19.04,
+        "total_s": 36.2
+      },
+      "sources": [
+        {
+          "text": "Trầm cảm - Triệu chứng của bệnh trầm cảm\nTrong rối loạn trầm cảm chủ yếu, các triệu chứng cần phải có mặt thường xuyên, liên tục ít nhất khoảng thời gian 2 tuần, trong thời gian này bắt buộc phải có hoặc khí sắc trầm buồn hoặc cảm giác mất hứng thú, không còn quan tâm, vui vẻ khi làm những hoạt động trước đây mình rất thích. Một số người bệnh sẽ cảm thấy trống rỗng, vô vọng, lo lắng hoặc rất dễ cáu gắt đặc biệt là trẻ em hoặc các thanh thiếu niên. Một số trường hợp khác khó khăn hơn là người bệnh không thể nhận biết được cảm xúc của mình họ thường phủ nhận việc buồn, nhưng lại rất dễ xúc động, khi đó kết hợp với biểu hiện của nét mặt, vẻ bề ngoài mà các bác sĩ có thể chẩn đoán có khí sắc trầm hay không.",
+          "question": "Triệu chứng của bệnh trầm cảm",
+          "link": "https://youmed.vn/tin-tuc/tram-cam-doi-dieu-ban-nen-biet/",
+          "distance": 0.10144054889678955,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Mất ngủ - Những bệnh cảnh thường gặp - Rối loạn giấc ngủ ảnh hưởng như thế nào?\nNó bao gồm khó ngủ vào ban đêm cũng như ít phổ biến hơn là buồn ngủ vào ban ngày. Thường xảy ra ở những người lớn tuổi và rối loạn giấc ngủ có thể là triệu chứng kèm theo của một cơn đau mãn tính hoặc tình trạng ngưng thở khi ngủ. Ngoài ra, nó có thể gây suy giảm chức năng nhận thức gồm khó tập trung, suy giảm sự chú ý và trí nhớ. Thậm chí gây ra rối loạn cảm xúc liên quan như cáu gắt, khó biểu lộ cảm xúc và ít phổ biến hơn là lo âu hoặc trầm cảm. Không phải tất cả những người có rối loạn giấc ngủ vào ban đêm thì đều cảm thấy khó chịu và bị mất chức năng. Do đó chẩn đoán rối loạn giấc ngủ thường ở những người bị suy giảm hoặc khó chịu đáng kể vào ban ngày liên quan đến khó ngủ ban đêm.",
+          "question": "Mất ngủ - Những bệnh cảnh thường gặp - Rối loạn giấc ngủ ảnh hưởng như thế nào?",
+          "link": "https://youmed.vn/tin-tuc/mat-ngu/",
+          "distance": 0.11188274621963501,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Em là nam, năm nay 18t, em có gặp một số vấn đề như sau mong được bác sĩ tư vấn ạ:\n1. Hay lo lắng, lo âu mà không r\nĐáp: Các triệu chứng của em nói không biết đã kéo dài bao lâu. Nếu lâu hơn 2 tuần thì có thể chẩn đoán trầm cảm mức độ nhẹ. BS cần thêm thông tin nguyên nhân từ em. Em có thể chat với BS để BS hỏi thêm và nói chuyện với em nhé.",
+          "question": "Em là nam, năm nay 18t, em có gặp một số vấn đề như sau mong được bác sĩ tư vấn ạ:\n1. Hay lo lắng, lo âu mà không rõ lý do.\n2. ‎Vui buồn thất thường.\n3. ‎Đêm vẫn thoải mái nhưng ngủ dậy thì lại bị lo lắng, lo âu ( mỗi khi gặp vấn đề gì đó thì ban đêm thường kiểm soát được nhưng đến khi ngủ dậy thì lại lo lắng dẫn đến chán nản, buồn bả).\n4. Thấy thất vọng về bản thân, thấy mình thua kém người khác.\n5. ‎Có lúc xem phim vui, hạnh phúc nhưng xong buồn nặng nề ( muốn có được cuộc sống như trong phim và chán ghét thực tại ).\n6. ‎Gần đây sắp học đại học nên cũng lo lắng về cuộc sống đại học, nhưng mà lo lắng quá mức, có những điều không đáng để lo lắng nhưng vẫn lo lắng, sợ hãi và không kiểm soát được ( khi có một việc quan trọng gì đó sắp xảy ra thì rất hay lo lắng thái quá dẫn đến bản thân bị lo sợ, mệt mỏi, chán nản ).",
+          "link": "",
+          "distance": 0.09231162071228027,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Tôi là Nam 29 tuổi. Khoảng 3 ngày nay người tôi thường xuyên bị mệt mỏi, hay buồn nôn chóng mặt. Đặc biệt dây thần \nĐáp: theo bạn mô tả triệu chứng thì có thể bạn bị chứng rối loạn tiền đình. Nếu các triệu chứng kéo dài bạn nên đi khám để được bs cho thuốc uống",
+          "question": "Tôi là Nam 29 tuổi. Khoảng 3 ngày nay người tôi thường xuyên bị mệt mỏi, hay buồn nôn chóng mặt. Đặc biệt dây thần kinh đầu giựt liên tục xuống tay, nằm xuống cảm nhận rất rõ. Bác sỹ cho tôi hỏi là tôi đang bị gì được không ạ. Cảm ơn Bác sĩ !",
+          "link": "",
+          "distance": 0.08754110336303711,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: cho em hỏi dấu hiệu trầm cảm như thế nào ạ?\nĐáp: Trầm cảm là một chứng rối loạn tâm trạng, gây ra một cảm giác buồn và mất hứng thú kéo dài dai dẳng nhưng không phải ai cũng biết rõ dấu hiệu bệnh. Bạn có thể nhận biết được qua các dấu hiệu trầm cảm sau:\nCảm thấy buồn bã, chán nản, trống rỗng, vô vọng hoặc không còn tha thiết điều gì nữa",
+          "question": "cho em hỏi dấu hiệu trầm cảm như thế nào ạ?",
+          "link": "",
+          "distance": 0.09626978635787964,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 36.452921867370605
+}

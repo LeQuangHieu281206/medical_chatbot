@@ -1,0 +1,148 @@
+{
+  "id": "q37",
+  "type": "phong_benh",
+  "question": "Tôi từng bị hai đợt đau gút cấp rồi, giờ chế độ ăn uống và sinh hoạt hàng ngày nên điều chỉnh thế nào để phòng bệnh tái phát?",
+  "expected_topic": "Dinh dưỡng và sinh hoạt phòng ngừa gút tái phát",
+  "reference_facts": [
+    "Người bệnh gút nên hạn chế thực phẩm giàu nhân purin như nội tạng động vật, thịt đỏ, hải sản và nước hầm xương đậm đặc.",
+    "Cần kiêng rượu bia và đồ uống có đường fructose vì chúng làm tăng sản xuất và giảm đào thải axit uric qua thận.",
+    "Nên uống đủ nước lọc mỗi ngày để hỗ trợ thận tăng cường đào thải axit uric.",
+    "Duy trì cân nặng hợp lý, tránh giảm cân quá nhanh và ưu tiên rau xanh, ngũ cốc nguyên hạt, sữa ít béo."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bịa thông tin ngoài tài liệu"
+  ],
+  "notes": "Hướng dẫn thực phẩm nên ăn, nên tránh và uống đủ nước.",
+  "docs": [
+    {
+      "text": "Viêm ruột (IBD) - Phương pháp điều trị bệnh viêm ruột - Điều trị không dùng thuốc\nThói quen sinh hoạt và ăn uống không phù hợp nếu không được điều chỉnh có thể làm nặng lên triệu chứng IBD. Việc thay đổi lối sống tích cực, điều chỉnh chế độ ăn có thể giúp kiểm soát triệu chứng, giảm tần suất các đợt bùng phát và thậm chí là thuyên giảm tình trạng bệnh. Người bệnh cần thay đổi và xây dựng chế độ dinh dưỡng và sinh hoạt lành mạnh như:1 2 10 Lưu ý trong chế độ ăn uống Một số biện pháp điều chỉnh trong chế độ ăn có thể giúp bệnh nhân bao gồm: - Hầu hết những người bị IBD không cần hạn chế về chế độ ăn uống và nên ăn một chế độ ăn uống cân bằng lành mạnh, trừ khi được tư vấn khác bởi chuyên gia dinh dưỡng hoặc bác sĩ lâm sàng IBD của họ.",
+      "question": "Viêm ruột (IBD) - Phương pháp điều trị bệnh viêm ruột - Điều trị không dùng thuốc",
+      "link": "https://youmed.vn/tin-tuc/viem-ruot/",
+      "distance": 0.1034466028213501,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Táo bón - Làm thế nào để điều trị và dự phòng táo bón? - Thay đổi thói quen hàng ngày của bạn\nNhững thay đổi nhỏ trong thói quen hàng ngày của bạn có thể cải thiện táo bón. Thiếu vận động và chế độ ăn uống kém là hai nguyên nhân chính gây táo bón. vì vậy hãy bắt đầu siêng vận động hơn chút, kết hợp thêm một vài loại thực phẩm giàu chất xơ. Bạn không nên cố gắng thực hiện thay đổi lớn cùng một lúc. Điều này sẽ khó duy trì trong thời gian dài. Thay vào đó, thêm một vài điều nho nhỏ, từng bước biến chúng thành thói quen: - Ăn đúng giờ vào mỗi ngày\n- Thử ăn ngũ cốc nguyên cám cho bữa sáng (gạo lức, bắp, yến mạch…). Các loại bánh mì nâu, mì nguyên hạt sẽ tốt hơn bánh mì trắng\n- Ăn thêm trái cây vào bữa phụ thay vì thức ăn nhanh như snack, khoai tây chiên, bim bim…",
+      "question": "Làm thế nào để điều trị và dự phòng táo bón? - Thay đổi thói quen hàng ngày của bạn",
+      "link": "https://youmed.vn/tin-tuc/tao-bon-va-nhung-hieu-biet-co-ban-doi-voi-nguoi-benh/",
+      "distance": 0.10792911052703857,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: em bị đau dạ dày uống thuốc một thời gian rồi cũng bị lại. xin bác sỹ tư vấn giùm e về chế độ ăn uống, nghỉ ngơi, c\nĐáp: Bệnh dạ dày rất dễ bị tái đi tái lại nhiều lần nếu bạn không ăn uống và sinh hoạt điều độ. Bạn nên chú ý những điều sau : \n- Ăn uống điều độ, đúng giờ \n- Ăn chậm, nhai kỹ \n- Ăn ít đồ chiên rán, đồ sống , đồ lạnh, cay nóng",
+      "question": "em bị đau dạ dày uống thuốc một thời gian rồi cũng bị lại. xin bác sỹ tư vấn giùm e về chế độ ăn uống, nghỉ ngơi, cũng như là có thuốc nào uống lâu dài để hỗ trợ và trị bệnh đau dạ dày mạn tính không ạ?",
+      "link": "",
+      "distance": 0.08149838447570801,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Sau điều trị viêm tụy cấp phù nề còn đau lưng nên có chế độ ăn uống thế nào?\nĐáp: Bạn đã ra viện với chẩn đoán viêm tụy cấp phù nề, mà vẫn còn đau lưng thì bạn nên tái khám kiểm tra lại sau khi ra viện. Đau lưng có thể do viêm tụy cũng có thể do đau cơ hoặc đau cột sống.",
+      "question": "Sau điều trị viêm tụy cấp phù nề còn đau lưng nên có chế độ ăn uống thế nào?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/sau-dieu-tri-viem-tuy-cap-phu-ne-con-dau-lung-nen-co-che-do-an-uong-the-nao/",
+      "distance": 0.09501653909683228,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: tôi năm nay 55t trước đây tôi có bị bệnh GUT nhưng gần đây có đỡ nhiều , những khi ngủ dậy tôi bị cứng hết các khớp\nĐáp: Điều trị Gout rất khó. Vì vậy tình trạng bệnh có đỡ đi nhưng có thể do chế độ ăn của anh không hợp lý vẫn gây đau khớp.\nAnh nên bổ sung các thực phẩm chức năng để cải thiện chức năng xương khớp như : Glucosamin, sụn cá mập.",
+      "question": "tôi năm nay 55t trước đây tôi có bị bệnh GUT nhưng gần đây có đỡ nhiều , những khi ngủ dậy tôi bị cứng hết các khớp xương cố gắng một lúc thì mới đi lại được . xin bác sỹ cho biết tôi phải làm gì và phải uống gi để hết được bệnh đó . xim cảm ơn",
+      "link": "",
+      "distance": 0.09365993738174438,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi từng bị hai đợt đau gút cấp rồi, giờ chế độ ăn uống và sinh hoạt hàng ngày nên điều chỉnh thế nào để phòng bệnh tái phát?",
+  "entities": [
+    {
+      "text": "đau gút cấp",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Chế độ ăn uống cân bằng lành mạnh là nền tảng quan trọng nhất để phòng ngừa tái phát cơn đau gút cấp.\nNgười bệnh cần hạn chế các thực phẩm giàu purin như thịt đỏ, nội tạng động vật và một số loại hải sản.\nNgoài ra, nên tăng cường tiêu thụ nước lọc hàng ngày để hỗ trợ đào thải axit uric khỏi cơ thể.\nViệc duy trì cân nặng hợp lý và tập luyện vận động đều đặn cũng giúp giảm nguy cơ bùng phát bệnh.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Chế độ ăn uống cân bằng lành mạnh là nền tảng quan trọng nhất để phòng ngừa tái phát cơn đau gút cấp.\nNgười bệnh cần hạn chế các thực phẩm giàu purin như thịt đỏ, nội tạng động vật và một số loại hải sản.\nNgoài ra, nên tăng cường tiêu thụ nước lọc hàng ngày để hỗ trợ đào thải axit uric khỏi cơ thể.\nViệc duy trì cân nặng hợp lý và tập luyện vận động đều đặn cũng giúp giảm nguy cơ bùng phát bệnh.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08409088850021362, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đau gút cấp",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Chế độ ăn uống cân bằng lành mạnh là nền tảng quan trọng nhất để phòng ngừa tái phát cơn đau gút cấp.\n"
+    },
+    {
+      "type": "text",
+      "text": "Người bệnh cần hạn chế các thực phẩm giàu purin như thịt đỏ, nội tạng động vật và một số loại hải sản.\n"
+    },
+    {
+      "type": "text",
+      "text": "Ngoài ra, nên tăng cường tiêu thụ nước lọc hàng ngày để hỗ trợ đào thải axit uric khỏi cơ thể.\n"
+    },
+    {
+      "type": "text",
+      "text": "Việc duy trì cân nặng hợp lý và tập luyện vận động đều đặn cũng giúp giảm nguy cơ bùng phát bệnh."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1655,
+        "gen_tokens": 105,
+        "prompt_s": 9.1,
+        "gen_s": 16.5,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 9.11,
+        "total_s": 25.6
+      },
+      "sources": [
+        {
+          "text": "Viêm ruột (IBD) - Phương pháp điều trị bệnh viêm ruột - Điều trị không dùng thuốc\nThói quen sinh hoạt và ăn uống không phù hợp nếu không được điều chỉnh có thể làm nặng lên triệu chứng IBD. Việc thay đổi lối sống tích cực, điều chỉnh chế độ ăn có thể giúp kiểm soát triệu chứng, giảm tần suất các đợt bùng phát và thậm chí là thuyên giảm tình trạng bệnh. Người bệnh cần thay đổi và xây dựng chế độ dinh dưỡng và sinh hoạt lành mạnh như:1 2 10 Lưu ý trong chế độ ăn uống Một số biện pháp điều chỉnh trong chế độ ăn có thể giúp bệnh nhân bao gồm: - Hầu hết những người bị IBD không cần hạn chế về chế độ ăn uống và nên ăn một chế độ ăn uống cân bằng lành mạnh, trừ khi được tư vấn khác bởi chuyên gia dinh dưỡng hoặc bác sĩ lâm sàng IBD của họ.",
+          "question": "Viêm ruột (IBD) - Phương pháp điều trị bệnh viêm ruột - Điều trị không dùng thuốc",
+          "link": "https://youmed.vn/tin-tuc/viem-ruot/",
+          "distance": 0.1034466028213501,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Táo bón - Làm thế nào để điều trị và dự phòng táo bón? - Thay đổi thói quen hàng ngày của bạn\nNhững thay đổi nhỏ trong thói quen hàng ngày của bạn có thể cải thiện táo bón. Thiếu vận động và chế độ ăn uống kém là hai nguyên nhân chính gây táo bón. vì vậy hãy bắt đầu siêng vận động hơn chút, kết hợp thêm một vài loại thực phẩm giàu chất xơ. Bạn không nên cố gắng thực hiện thay đổi lớn cùng một lúc. Điều này sẽ khó duy trì trong thời gian dài. Thay vào đó, thêm một vài điều nho nhỏ, từng bước biến chúng thành thói quen: - Ăn đúng giờ vào mỗi ngày\n- Thử ăn ngũ cốc nguyên cám cho bữa sáng (gạo lức, bắp, yến mạch…). Các loại bánh mì nâu, mì nguyên hạt sẽ tốt hơn bánh mì trắng\n- Ăn thêm trái cây vào bữa phụ thay vì thức ăn nhanh như snack, khoai tây chiên, bim bim…",
+          "question": "Làm thế nào để điều trị và dự phòng táo bón? - Thay đổi thói quen hàng ngày của bạn",
+          "link": "https://youmed.vn/tin-tuc/tao-bon-va-nhung-hieu-biet-co-ban-doi-voi-nguoi-benh/",
+          "distance": 0.10792911052703857,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: em bị đau dạ dày uống thuốc một thời gian rồi cũng bị lại. xin bác sỹ tư vấn giùm e về chế độ ăn uống, nghỉ ngơi, c\nĐáp: Bệnh dạ dày rất dễ bị tái đi tái lại nhiều lần nếu bạn không ăn uống và sinh hoạt điều độ. Bạn nên chú ý những điều sau : \n- Ăn uống điều độ, đúng giờ \n- Ăn chậm, nhai kỹ \n- Ăn ít đồ chiên rán, đồ sống , đồ lạnh, cay nóng",
+          "question": "em bị đau dạ dày uống thuốc một thời gian rồi cũng bị lại. xin bác sỹ tư vấn giùm e về chế độ ăn uống, nghỉ ngơi, cũng như là có thuốc nào uống lâu dài để hỗ trợ và trị bệnh đau dạ dày mạn tính không ạ?",
+          "link": "",
+          "distance": 0.08149838447570801,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Sau điều trị viêm tụy cấp phù nề còn đau lưng nên có chế độ ăn uống thế nào?\nĐáp: Bạn đã ra viện với chẩn đoán viêm tụy cấp phù nề, mà vẫn còn đau lưng thì bạn nên tái khám kiểm tra lại sau khi ra viện. Đau lưng có thể do viêm tụy cũng có thể do đau cơ hoặc đau cột sống.",
+          "question": "Sau điều trị viêm tụy cấp phù nề còn đau lưng nên có chế độ ăn uống thế nào?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/sau-dieu-tri-viem-tuy-cap-phu-ne-con-dau-lung-nen-co-che-do-an-uong-the-nao/",
+          "distance": 0.09501653909683228,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: tôi năm nay 55t trước đây tôi có bị bệnh GUT nhưng gần đây có đỡ nhiều , những khi ngủ dậy tôi bị cứng hết các khớp\nĐáp: Điều trị Gout rất khó. Vì vậy tình trạng bệnh có đỡ đi nhưng có thể do chế độ ăn của anh không hợp lý vẫn gây đau khớp.\nAnh nên bổ sung các thực phẩm chức năng để cải thiện chức năng xương khớp như : Glucosamin, sụn cá mập.",
+          "question": "tôi năm nay 55t trước đây tôi có bị bệnh GUT nhưng gần đây có đỡ nhiều , những khi ngủ dậy tôi bị cứng hết các khớp xương cố gắng một lúc thì mới đi lại được . xin bác sỹ cho biết tôi phải làm gì và phải uống gi để hết được bệnh đó . xim cảm ơn",
+          "link": "",
+          "distance": 0.09365993738174438,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 25.78736686706543
+}

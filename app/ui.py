@@ -18,9 +18,27 @@ st.set_page_config(page_title="Chatbot hỗ trợ sức khoẻ", page_icon="🩺
 
 @st.cache_resource(show_spinner="Đang nạp mô hình, vui lòng chờ khoảng 15 giây...")
 def get_bot():
-    bot = MedicalChatbot()
-    bot.warmup()
-    return bot
+    """Nạp chatbot; trả (bot, lỗi) để UI báo lỗi dễ hiểu thay vì traceback."""
+    from pathlib import Path
+
+    from app.services import kb_store, ner
+
+    if not Path(ner.MODEL_DIR).exists():
+        return None, ("Không thấy model NER tại "
+                      f"{ner.MODEL_DIR}.\n"
+                      "Kiểm tra thư mục models/ner_model/ đã được mount vào container.")
+    if not Path(kb_store.DB_PATH).exists():
+        return None, ("Không thấy ChromaDB tại "
+                      f"{kb_store.DB_PATH}.\n"
+                      "Kiểm tra thư mục app/db/chroma_db/ đã được mount vào container.")
+    try:
+        bot = MedicalChatbot()
+        bot.warmup()
+        return bot, None
+    except RuntimeError as exc:      # Ollama chưa chạy / thiếu model
+        return None, str(exc)
+    except Exception as exc:         # lỗi khác: in ngắn gọn, không traceback
+        return None, f"Không khởi động được chatbot: {exc}"
 
 
 def entity_caption(entities):
@@ -43,7 +61,10 @@ def render_sources(container, sources):
             st.markdown(line)
 
 
-bot = get_bot()
+bot, startup_error = get_bot()
+if startup_error:
+    st.error("Không khởi động được chatbot.\n\n" + startup_error)
+    st.stop()
 
 st.title("Chatbot hỗ trợ sức khoẻ y tế")
 st.caption(

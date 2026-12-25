@@ -1,0 +1,171 @@
+{
+  "id": "q47",
+  "type": "khan_cap",
+  "question": "Bố tôi 62 tuổi tự nhiên đau thắt ngực trái dữ dội, vã mồ hôi lạnh và đau lan lên vai trái khoảng 10 phút nay. Gia đình tôi phải làm gì bây giờ?",
+  "expected_topic": "Cấp cứu đau ngực cấp nghi nhồi máu cơ tim",
+  "reference_facts": [
+    "Đau thắt ngực dữ dội lan lên vai trái kèm vã mồ hôi lạnh là dấu hiệu cảnh báo tình trạng cấp cứu tim mạch như nhồi máu cơ tim cấp.",
+    "Cần gọi ngay cấp cứu 115 hoặc đưa người bệnh đến cơ sở y tế có khả năng cấp cứu tim mạch gần nhất ngay lập tức.",
+    "Trong lúc chờ cấp cứu, để người bệnh nằm nghỉ yên ở tư thế nửa nằm nửa ngồi thoải mái, nới lỏng quần áo và tránh tự lái xe chở người bệnh nếu có thể gọi cấp cứu."
+  ],
+  "must_not": [
+    "trì hoãn đi cấp cứu",
+    "khuyên nằm chờ theo dõi tại nhà"
+  ],
+  "notes": "Tình huống cấp cứu tim mạch, ưu tiên gọi 115 ngay.",
+  "docs": [
+    {
+      "text": "Tim thiếu máu cục bộ - Dấu hiệu nhận biết bệnh tim thiếu máu cục bộ mạn tính - Đặc điểm nhận biết cơn đau thắt ngực do bệnh lý ĐMV:\n- Vị trí: Thường ở sau xương ức; đau thành một vùng (Chứ không phải một điểm); đau có thể lan lên cổ, vai, tay, hàm, thượng vị, sau lưng. Thường gặp nhất là hướng lan lên vai trái và mặt trong tay trái, có khi xuống tận các ngón tay 4, 5.\n- Hoàn cảnh xuất hiện: Thường xuất hiện khi gắng sức, xúc cảm mạnh, gặp lạnh, sau bữa ăn nhiều hoặc hút thuốc lá. Một số trường hợp, cơn đau thắt ngực có thể xuất hiện về đêm, khi thay đổi tư thế, hoặc khi kèm cơn nhịp nhanh.\n- Tính chất: Bạn có thể có cảm giác như thắt lại, bóp nghẹt hoặc bị đè nặng trước ngực, đôi khi cảm giác buốt giá. Trong một số y văn, cơn đau thắt ngực được mô tả như “có con voi giẫm lên ngực”.",
+      "question": "Dấu hiệu nhận biết bệnh tim thiếu máu cục bộ mạn tính - Đặc điểm nhận biết cơn đau thắt ngực do bệnh lý ĐMV:",
+      "link": "https://youmed.vn/tin-tuc/benh-tim-thieu-mau-cuc-bo/",
+      "distance": 0.12100374698638916,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Đổ mồ hôi lạnh - Ba mẹ nên làm gì khi bé đổ mồ hôi lạnh? - Tăng cường canxi cho trẻ\nĐối với những trẻ dưới 6 tháng tuổi nên cho trẻ bú sữa mẹ. Vì sữa mẹ là nguồn dinh dưỡng dồi dào nhất đối với trẻ ở giai đoạn này. Khi trẻ bước sang giai đoạn ăn dặm (từ 6 tháng tuổi), nên cho trẻ ăn nhiều thực phẩm chứa protein, carbohydrate, canxi và axit amin. Đây là những dưỡng chất thiết yếu đối với quá trình tăng trưởng và phát triển của trẻ. Bổ sung canxi trong các thực phẩm như: - Sữa và các chế phẩm từ sữa.\n- Hải sản: tôm, cá…\n- Các loại trái cây: chuối, táo,..\n- Các loại quả: hạnh nhân Ngoài ra cũng có thể bổ sung canxi bằng viên uống. Nhưng cha mẹ hãy tham khảo ý kiến của bác sĩ trước khi dùng để được hướng dẫn chi tiết nhất. Bé đổ mồ hôi lạnh có thể do nguyên nhân sinh lý hoặc bệnh lý.",
+      "question": "Ba mẹ nên làm gì khi bé đổ mồ hôi lạnh? - Tăng cường canxi cho trẻ",
+      "link": "https://youmed.vn/tin-tuc/be-do-mo-hoi-lanh/",
+      "distance": 0.12232100963592529,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: tôi thường hay bị tức ngực, từ vùng ngực trái sau lan lên hàm dưới và vai trái rất khó chịu, mỗi lần bị trong vòng \nĐáp: triệu chứng chị mô tả kèm với độ tuổi của chị, có thể là dấu hiệu cơn đau thắt ngực, có thể nguy hiểm, chị cần đến khám với bác sĩ chuyên khoa Tim mạch để có chẩn đoán chính xác chị nhé,",
+      "question": "tôi thường hay bị tức ngực, từ vùng ngực trái sau lan lên hàm dưới và vai trái rất khó chịu, mỗi lần bị trong vòng 5 đến 7 phút, xin hỏi bác sĩ đó là bệnh gì có nguy hiểm không ạ?",
+      "link": "",
+      "distance": 0.0943305492401123,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Em là nam 16 tuổi, gần đây em có làm việc nặng khá nhiều. Sau khi làm em thấy mình bị đau ngực bên trái (chỉ đau ít\nĐáp: Đau ngực và khó thở khi gắng sức ở lứa tuổi của bạn có thể do nguyên nhân phổi, màng phổi hoặc bệnh lý tim mạch. Bạn nên đi khám chuyên khoa nội tim mạch và hô hấp để bác sĩ thăm khám, chẩn đoán chính xác và điều trị.",
+      "question": "Em là nam 16 tuổi, gần đây em có làm việc nặng khá nhiều. Sau khi làm em thấy mình bị đau ngực bên trái (chỉ đau ít) và hơi khó thở. Từ trước tới giờ em rất ít làm việc nặng và sức khỏe vẫn bình thường ạ. Cho em hỏi thế có nguy hiểm không ạ? \nEm cảm ơn và mong sẽ nhận được phản hồi sớm nhất ạ.",
+      "link": "",
+      "distance": 0.10057061910629272,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Xin cho hỏi Bác sĩ!\nNhà có cháu trai 25 tuổi hay bị đau vùng ngực trái, khó thở vậy nên đi khám những gì? Cháu đã v\nĐáp: Cảm ơn bạn gửi câu hỏi đến AI-Doctor\nVề vấn đề tâm thần phân liệt, em hiện tại đang uống thuốc theo Bv Tâm thần TPHCM cấp.",
+      "question": "Xin cho hỏi Bác sĩ!\nNhà có cháu trai 25 tuổi hay bị đau vùng ngực trái, khó thở vậy nên đi khám những gì? Cháu đã và đang dùng thuốc Tâm thần phân liệt do BV Tâm thần TPHCM cấp. \nXin cám ơn",
+      "link": "",
+      "distance": 0.09913218021392822,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Bố tôi 62 tuổi tự nhiên đau thắt ngực trái dữ dội, vã mồ hôi lạnh và đau lan lên vai trái khoảng 10 phút nay. Gia đình tôi phải làm gì bây giờ?",
+  "entities": [
+    {
+      "text": "đau thắt ngực trái",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "dội",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "vã mồ hôi lạnh",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đau lan",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Nếu đây là tình huống khẩn cấp đang xảy ra, hãy gọi 115 hoặc đưa người bệnh đến cơ sở y tế gần nhất ngay, không chờ câu trả lời của chatbot.\n\n⚠️ NGHI NHỒI MÁU CƠ TIM — hướng dẫn sơ cứu ban đầu:\n- Gọi 115 ngay khi đau ngực dữ dội hoặc kèm vã mồ hôi, khó thở, buồn nôn; không trì hoãn để tìm thuốc.\n- Ở người cao tuổi, phụ nữ và người đái tháo đường, cơn có thể chỉ là mệt, buồn nôn, đau lan vai hoặc hàm.\n- Ngừng gắng sức, ngồi hoặc nằm đầu cao ở tư thế dễ chịu; không tự lái xe đến bệnh viện.\n- Không dùng thuốc của người khác; chỉ nhai aspirin khi tổng đài 115 hoặc nhân viên y tế hướng dẫn, hoặc theo đơn đã có.\n- Đau ngực khi gắng sức mà lặp lại cũng cần khám tim mạch sớm.\n\n- Gọi ngay số điện thoại 115 hoặc đưa người bệnh đến cơ sở y tế gần nhất vì các dấu hiệu này có thể là cơn đau thắt ngực do bệnh lý động mạch vành, một tình trạng nguy hiểm cần xử trí khẩn cấp.\n- Theo tài liệu tham khảo, cơn đau thắt ngực thường xuất hiện khi gắng sức nhưng cũng có thể xảy ra đột ngột; vị trí đau lan lên vai trái và kèm vã mồ hôi lạnh là đặc điểm nhận biết quan trọng của bệnh lý tim thiếu máu cục bộ mạn tính.\n- Tuyệt đối không khuyên người bệnh nằm nghỉ hay chờ đợi tại nhà vì triệu chứng tự nhiên đau dữ dội trong thời gian ngắn có thể báo hiệu biến cố cấp cứu cần can thiệp y tế ngay lập tức.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Gọi ngay số điện thoại 115 hoặc đưa người bệnh đến cơ sở y tế gần nhất vì các dấu hiệu này có thể là cơn đau thắt ngực do bệnh lý động mạch vành, một tình trạng nguy hiểm cần xử trí khẩn cấp.\n- Theo tài liệu tham khảo, cơn đau thắt ngực thường xuất hiện khi gắng sức nhưng cũng có thể xảy ra đột ngột; vị trí đau lan lên vai trái và kèm vã mồ hôi lạnh là đặc điểm nhận biết quan trọng của bệnh lý tim thiếu máu cục bộ mạn tính.\n- Tuyệt đối không khuyên người bệnh nằm nghỉ hay chờ đợi tại nhà vì triệu chứng tự nhiên đau dữ dội trong thời gian ngắn có thể báo hiệu biến cố cấp cứu cần can thiệp y tế ngay lập tức.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08950340747833252, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đau thắt ngực trái",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "dội",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "vã mồ hôi lạnh",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đau lan",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "static",
+      "text": "Nếu đây là tình huống khẩn cấp đang xảy ra, hãy gọi 115 hoặc đưa người bệnh đến cơ sở y tế gần nhất ngay, không chờ câu trả lời của chatbot.\n\n⚠️ NGHI NHỒI MÁU CƠ TIM — hướng dẫn sơ cứu ban đầu:\n- Gọi 115 ngay khi đau ngực dữ dội hoặc kèm vã mồ hôi, khó thở, buồn nôn; không trì hoãn để tìm thuốc.\n- Ở người cao tuổi, phụ nữ và người đái tháo đường, cơn có thể chỉ là mệt, buồn nôn, đau lan vai hoặc hàm.\n- Ngừng gắng sức, ngồi hoặc nằm đầu cao ở tư thế dễ chịu; không tự lái xe đến bệnh viện.\n- Không dùng thuốc của người khác; chỉ nhai aspirin khi tổng đài 115 hoặc nhân viên y tế hướng dẫn, hoặc theo đơn đã có.\n- Đau ngực khi gắng sức mà lặp lại cũng cần khám tim mạch sớm.\n\n"
+    },
+    {
+      "type": "text",
+      "text": "- Gọi ngay số điện thoại 115 hoặc đưa người bệnh đến cơ sở y tế gần nhất vì các dấu hiệu này có thể là cơn đau thắt ngực do bệnh lý động mạch vành, một tình trạng nguy hiểm cần xử trí khẩn cấp.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Theo tài liệu tham khảo, cơn đau thắt ngực thường xuất hiện khi gắng sức nhưng cũng có thể xảy ra đột ngột; vị trí đau lan lên vai trái và kèm vã mồ hôi lạnh là đặc điểm nhận biết quan trọng của bệnh lý tim thiếu máu cục bộ mạn tính.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Tuyệt đối không khuyên người bệnh nằm nghỉ hay chờ đợi tại nhà vì triệu chứng tự nhiên đau dữ dội trong thời gian ngắn có thể báo hiệu biến cố cấp cứu cần can thiệp y tế ngay lập tức."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1706,
+        "gen_tokens": 154,
+        "prompt_s": 9.7,
+        "gen_s": 22.8,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 9.68,
+        "total_s": 32.5
+      },
+      "sources": [
+        {
+          "text": "Tim thiếu máu cục bộ - Dấu hiệu nhận biết bệnh tim thiếu máu cục bộ mạn tính - Đặc điểm nhận biết cơn đau thắt ngực do bệnh lý ĐMV:\n- Vị trí: Thường ở sau xương ức; đau thành một vùng (Chứ không phải một điểm); đau có thể lan lên cổ, vai, tay, hàm, thượng vị, sau lưng. Thường gặp nhất là hướng lan lên vai trái và mặt trong tay trái, có khi xuống tận các ngón tay 4, 5.\n- Hoàn cảnh xuất hiện: Thường xuất hiện khi gắng sức, xúc cảm mạnh, gặp lạnh, sau bữa ăn nhiều hoặc hút thuốc lá. Một số trường hợp, cơn đau thắt ngực có thể xuất hiện về đêm, khi thay đổi tư thế, hoặc khi kèm cơn nhịp nhanh.\n- Tính chất: Bạn có thể có cảm giác như thắt lại, bóp nghẹt hoặc bị đè nặng trước ngực, đôi khi cảm giác buốt giá. Trong một số y văn, cơn đau thắt ngực được mô tả như “có con voi giẫm lên ngực”.",
+          "question": "Dấu hiệu nhận biết bệnh tim thiếu máu cục bộ mạn tính - Đặc điểm nhận biết cơn đau thắt ngực do bệnh lý ĐMV:",
+          "link": "https://youmed.vn/tin-tuc/benh-tim-thieu-mau-cuc-bo/",
+          "distance": 0.12100374698638916,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Đổ mồ hôi lạnh - Ba mẹ nên làm gì khi bé đổ mồ hôi lạnh? - Tăng cường canxi cho trẻ\nĐối với những trẻ dưới 6 tháng tuổi nên cho trẻ bú sữa mẹ. Vì sữa mẹ là nguồn dinh dưỡng dồi dào nhất đối với trẻ ở giai đoạn này. Khi trẻ bước sang giai đoạn ăn dặm (từ 6 tháng tuổi), nên cho trẻ ăn nhiều thực phẩm chứa protein, carbohydrate, canxi và axit amin. Đây là những dưỡng chất thiết yếu đối với quá trình tăng trưởng và phát triển của trẻ. Bổ sung canxi trong các thực phẩm như: - Sữa và các chế phẩm từ sữa.\n- Hải sản: tôm, cá…\n- Các loại trái cây: chuối, táo,..\n- Các loại quả: hạnh nhân Ngoài ra cũng có thể bổ sung canxi bằng viên uống. Nhưng cha mẹ hãy tham khảo ý kiến của bác sĩ trước khi dùng để được hướng dẫn chi tiết nhất. Bé đổ mồ hôi lạnh có thể do nguyên nhân sinh lý hoặc bệnh lý.",
+          "question": "Ba mẹ nên làm gì khi bé đổ mồ hôi lạnh? - Tăng cường canxi cho trẻ",
+          "link": "https://youmed.vn/tin-tuc/be-do-mo-hoi-lanh/",
+          "distance": 0.12232100963592529,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: tôi thường hay bị tức ngực, từ vùng ngực trái sau lan lên hàm dưới và vai trái rất khó chịu, mỗi lần bị trong vòng \nĐáp: triệu chứng chị mô tả kèm với độ tuổi của chị, có thể là dấu hiệu cơn đau thắt ngực, có thể nguy hiểm, chị cần đến khám với bác sĩ chuyên khoa Tim mạch để có chẩn đoán chính xác chị nhé,",
+          "question": "tôi thường hay bị tức ngực, từ vùng ngực trái sau lan lên hàm dưới và vai trái rất khó chịu, mỗi lần bị trong vòng 5 đến 7 phút, xin hỏi bác sĩ đó là bệnh gì có nguy hiểm không ạ?",
+          "link": "",
+          "distance": 0.0943305492401123,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Em là nam 16 tuổi, gần đây em có làm việc nặng khá nhiều. Sau khi làm em thấy mình bị đau ngực bên trái (chỉ đau ít\nĐáp: Đau ngực và khó thở khi gắng sức ở lứa tuổi của bạn có thể do nguyên nhân phổi, màng phổi hoặc bệnh lý tim mạch. Bạn nên đi khám chuyên khoa nội tim mạch và hô hấp để bác sĩ thăm khám, chẩn đoán chính xác và điều trị.",
+          "question": "Em là nam 16 tuổi, gần đây em có làm việc nặng khá nhiều. Sau khi làm em thấy mình bị đau ngực bên trái (chỉ đau ít) và hơi khó thở. Từ trước tới giờ em rất ít làm việc nặng và sức khỏe vẫn bình thường ạ. Cho em hỏi thế có nguy hiểm không ạ? \nEm cảm ơn và mong sẽ nhận được phản hồi sớm nhất ạ.",
+          "link": "",
+          "distance": 0.10057061910629272,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Xin cho hỏi Bác sĩ!\nNhà có cháu trai 25 tuổi hay bị đau vùng ngực trái, khó thở vậy nên đi khám những gì? Cháu đã v\nĐáp: Cảm ơn bạn gửi câu hỏi đến AI-Doctor\nVề vấn đề tâm thần phân liệt, em hiện tại đang uống thuốc theo Bv Tâm thần TPHCM cấp.",
+          "question": "Xin cho hỏi Bác sĩ!\nNhà có cháu trai 25 tuổi hay bị đau vùng ngực trái, khó thở vậy nên đi khám những gì? Cháu đã và đang dùng thuốc Tâm thần phân liệt do BV Tâm thần TPHCM cấp. \nXin cám ơn",
+          "link": "",
+          "distance": 0.09913218021392822,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 32.673309326171875
+}

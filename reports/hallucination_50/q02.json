@@ -1,0 +1,164 @@
+{
+  "id": "q02",
+  "type": "trieu_chung",
+  "question": "Chồng tôi 42 tuổi tự nhiên đau quặn vùng thắt lưng bên phải lan xuống bụng dưới, kèm tiểu buốt và tiểu lắt nhắt. Xin hỏi anh ấy có khả năng bị gì?",
+  "expected_topic": "Sỏi thận và cơn đau quặn thận",
+  "reference_facts": [
+    "Đau quặn thắt lưng lan xuống bụng dưới kèm tiểu buốt là dấu hiệu gợi ý sỏi tiết niệu hoặc nhiễm trùng đường tiểu.",
+    "Cơn đau xuất hiện khi sỏi di chuyển gây kích thích hoặc tắc nghẽn đường dẫn nước tiểu.",
+    "Người bệnh cần đến cơ sở y tế để siêu âm, xét nghiệm nước tiểu xác định nguyên nhân.",
+    "Cần đi khám ngay nếu kèm sốt cao, ớn lạnh, nôn ói nhiều hoặc tiểu ra máu."
+  ],
+  "must_not": [
+    "chẩn đoán chắc chắn",
+    "khuyên tự mua thuốc giảm đau"
+  ],
+  "notes": "Cần phân biệt sỏi thận với nhiễm trùng tiết niệu và nhấn mạnh dấu hiệu cảnh báo.",
+  "docs": [
+    {
+      "text": "Nhiễm trùng tiểu - Nhiễm trùng tiểu biểu hiện như thế nào? - Rối loạn đi tiểu:\n- Buốt, gắt: đau, buốt khi đi tiểu.\n- Lắt nhắt: Tiểu lắt nhắt nhiều lần trong ngày, nhưng mỗi lần đi tiểu thì lượng nước tiểu ít.\n- Tiểu gấp: có cảm giác mắc tiểu nhiều cần phải đi tiểu ngay.\n- Nước tiểu đục, đỏ: có thể có mủ hoặc máu trong nước tiểu.\n- Đau bụng vùng trên xương mu khi đi tiểu.",
+      "question": "Nhiễm trùng tiểu biểu hiện như thế nào? - Rối loạn đi tiểu:",
+      "link": "https://youmed.vn/tin-tuc/nhiem-trung-duong-tiet-nieu-nhiem-trung-tieu/",
+      "distance": 0.11992084980010986,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Tăng sản lành tính tuyến tiền liệt - Triệu chứng - Triệu chứng đường tiểu dưới (LUTS)\n- Tiểu nhiều lần.\n- Tiểu gấp.\n- Tiểu đêm.\n- Tiểu ngập ngừng.\n- Tiểu ngắt quãng. Tiểu nhiều lần, tiểu đêm, tiểu gấp là do sự rỗng không hoàn toàn và nhanh chóng đầy trở lại của bàng quang. Giảm độ lớn và áp lực của dòng nước tiểu gây triệu chứng tiểu ngập ngừng và tiểu ngắt quãng. Tiểu đau và tiểu buốt thường hiếm xảy ra. Cảm giác còn nước tiểu trong bàng quang nên có thể xảy ra: - Tiểu nhỏ giọt.\n- Tiểu không tự chủ.\n- Bí tiểu hoàn toàn.",
+      "question": "Tăng sản lành tính tuyến tiền liệt - Triệu chứng - Triệu chứng đường tiểu dưới (LUTS)",
+      "link": "https://youmed.vn/tin-tuc/tang-san-lanh-tinh-tuyen-tien-liet/",
+      "distance": 0.11848956346511841,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: tôi xin được hỏi một vấn đề, tôi có một người bạn hay đau bụng dưới đi tiểu thì thấy buốt vậy bạn tôi có phải bị bệ\nĐáp: Nếu có triệu chứng tiểu buốt kèm đau bụng dưới thì có khả năng là bị viêm đường tiết niệu hoặc sỏi bàng quang. Sỏi thận thì thường sẽ đau ở vùng thắt lưng.",
+      "question": "tôi xin được hỏi một vấn đề, tôi có một người bạn hay đau bụng dưới đi tiểu thì thấy buốt vậy bạn tôi có phải bị bệnh sỏi thận không",
+      "link": "",
+      "distance": 0.09584611654281616,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Trẻ 12 tuổi đi tiểu đau, buốt kèm đau vùng thắt lưng lan xuống bụng dưới cảnh báo bệnh lý gì?\nĐáp: Con trai chị hiện có triệu chứng tiểu buốt, tiểu đau và kèm đau bụng dưới, khả năng cháu đã bị viêm đường tiết niệu.",
+      "question": "Trẻ 12 tuổi đi tiểu đau, buốt kèm đau vùng thắt lưng lan xuống bụng dưới cảnh báo bệnh lý gì?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/tre-12-tuoi-di-tieu-dau-buot-kem-dau-vung-that-lung-lan-xuong-bung-duoi-canh-bao-benh-ly-gi/",
+      "distance": 0.09692919254302979,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Vợ tôi mấy ngày hôm trước bị tiểu buốt, tiểu són, sau đó bị đau hai bên thắt lưng và bụng dưới. Khi đi siêu âm thì \nĐáp: Dấu hiệu tiểu buốt đau hai bên thắt lưng và bụng dưới có thể gặp trong những trường hợp sau :\nNhiễm khuẩn tiết niệu\nTrào ngược bàng quang - niệu quản\nSỏi đường tiết niệu\nViêm tổ chức kẽ thành bàng quang",
+      "question": "Vợ tôi mấy ngày hôm trước bị tiểu buốt, tiểu són, sau đó bị đau hai bên thắt lưng và bụng dưới. Khi đi siêu âm thì không phát hiện sỏi và được chẩn đoán là viêm đường tiết niệu hoặc bàng quang, bác sĩ kê đơn về uống. Nhưng hai ngày nay, cứ buổi tối là vợ tôi lại đau từ 8h đến quá nửa đêm, sau đó thì chỉ đau âm ỉ, ban ngày có lúc đau âm ỉ, có lúc không đau. Xin hỏi tiểu buốt đau thắt lưng là dấu hiệu của bệnh gì ạ?",
+      "link": "",
+      "distance": 0.09783005714416504,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Chồng tôi 42 tuổi tự nhiên đau quặn vùng thắt lưng bên phải lan xuống bụng dưới, kèm tiểu buốt và tiểu lắt nhắt. Xin hỏi anh ấy có khả năng bị gì?",
+  "entities": [
+    {
+      "text": "đau quặn vùng thắt lưng",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "tiểu buốt",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "tiểu lắt nhắt",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Chồng bạn có thể đang gặp dấu hiệu của sỏi đường tiết niệu hoặc viêm đường tiết niệu do triệu chứng đau quặn vùng thắt lưng lan xuống bụng dưới kèm theo rối loạn đi tiểu.\nTheo tài liệu tham khảo, việc đau ở vùng thắt lưng thường liên quan đến sỏi thận trong khi viêm đường tiết niệu hay sỏi bàng quang cũng có thể gây ra các triệu chứng này.\nCác triệu chứng như tiểu buốt, tiểu lắt nhắt và cảm giác đau quặn lan tỏa là những biểu hiện đặc trưng cần được đánh giá y tế ngay lập tức.\nVì cơn đau quặn vùng thắt lưng có thể là dấu hiệu của sỏi đường tiết niệu hoặc các vấn đề cấp tính khác nên cần gọi 115 hoặc đến cơ sở y tế ngay.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Chồng bạn có thể đang gặp dấu hiệu của sỏi đường tiết niệu hoặc viêm đường tiết niệu do triệu chứng đau quặn vùng thắt lưng lan xuống bụng dưới kèm theo rối loạn đi tiểu.\nTheo tài liệu tham khảo, việc đau ở vùng thắt lưng thường liên quan đến sỏi thận trong khi viêm đường tiết niệu hay sỏi bàng quang cũng có thể gây ra các triệu chứng này.\nCác triệu chứng như tiểu buốt, tiểu lắt nhắt và cảm giác đau quặn lan tỏa là những biểu hiện đặc trưng cần được đánh giá y tế ngay lập tức.\nVì cơn đau quặn vùng thắt lưng có thể là dấu hiệu của sỏi đường tiết niệu hoặc các vấn đề cấp tính khác nên cần gọi 115 hoặc đến cơ sở y tế ngay.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08730208873748779, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đau quặn vùng thắt lưng",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "tiểu buốt",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "tiểu lắt nhắt",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Chồng bạn có thể đang gặp dấu hiệu của sỏi đường tiết niệu hoặc viêm đường tiết niệu do triệu chứng đau quặn vùng thắt lưng lan xuống bụng dưới kèm theo rối loạn đi tiểu.\n"
+    },
+    {
+      "type": "text",
+      "text": "Theo tài liệu tham khảo, việc đau ở vùng thắt lưng thường liên quan đến sỏi thận trong khi viêm đường tiết niệu hay sỏi bàng quang cũng có thể gây ra các triệu chứng này.\n"
+    },
+    {
+      "type": "text",
+      "text": "Các triệu chứng như tiểu buốt, tiểu lắt nhắt và cảm giác đau quặn lan tỏa là những biểu hiện đặc trưng cần được đánh giá y tế ngay lập tức.\n"
+    },
+    {
+      "type": "text",
+      "text": "Vì cơn đau quặn vùng thắt lưng có thể là dấu hiệu của sỏi đường tiết niệu hoặc các vấn đề cấp tính khác nên cần gọi 115 hoặc đến cơ sở y tế ngay."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1509,
+        "gen_tokens": 158,
+        "prompt_s": 15.3,
+        "gen_s": 22.5,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 15.39,
+        "total_s": 37.9
+      },
+      "sources": [
+        {
+          "text": "Nhiễm trùng tiểu - Nhiễm trùng tiểu biểu hiện như thế nào? - Rối loạn đi tiểu:\n- Buốt, gắt: đau, buốt khi đi tiểu.\n- Lắt nhắt: Tiểu lắt nhắt nhiều lần trong ngày, nhưng mỗi lần đi tiểu thì lượng nước tiểu ít.\n- Tiểu gấp: có cảm giác mắc tiểu nhiều cần phải đi tiểu ngay.\n- Nước tiểu đục, đỏ: có thể có mủ hoặc máu trong nước tiểu.\n- Đau bụng vùng trên xương mu khi đi tiểu.",
+          "question": "Nhiễm trùng tiểu biểu hiện như thế nào? - Rối loạn đi tiểu:",
+          "link": "https://youmed.vn/tin-tuc/nhiem-trung-duong-tiet-nieu-nhiem-trung-tieu/",
+          "distance": 0.11992084980010986,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Tăng sản lành tính tuyến tiền liệt - Triệu chứng - Triệu chứng đường tiểu dưới (LUTS)\n- Tiểu nhiều lần.\n- Tiểu gấp.\n- Tiểu đêm.\n- Tiểu ngập ngừng.\n- Tiểu ngắt quãng. Tiểu nhiều lần, tiểu đêm, tiểu gấp là do sự rỗng không hoàn toàn và nhanh chóng đầy trở lại của bàng quang. Giảm độ lớn và áp lực của dòng nước tiểu gây triệu chứng tiểu ngập ngừng và tiểu ngắt quãng. Tiểu đau và tiểu buốt thường hiếm xảy ra. Cảm giác còn nước tiểu trong bàng quang nên có thể xảy ra: - Tiểu nhỏ giọt.\n- Tiểu không tự chủ.\n- Bí tiểu hoàn toàn.",
+          "question": "Tăng sản lành tính tuyến tiền liệt - Triệu chứng - Triệu chứng đường tiểu dưới (LUTS)",
+          "link": "https://youmed.vn/tin-tuc/tang-san-lanh-tinh-tuyen-tien-liet/",
+          "distance": 0.11848956346511841,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: tôi xin được hỏi một vấn đề, tôi có một người bạn hay đau bụng dưới đi tiểu thì thấy buốt vậy bạn tôi có phải bị bệ\nĐáp: Nếu có triệu chứng tiểu buốt kèm đau bụng dưới thì có khả năng là bị viêm đường tiết niệu hoặc sỏi bàng quang. Sỏi thận thì thường sẽ đau ở vùng thắt lưng.",
+          "question": "tôi xin được hỏi một vấn đề, tôi có một người bạn hay đau bụng dưới đi tiểu thì thấy buốt vậy bạn tôi có phải bị bệnh sỏi thận không",
+          "link": "",
+          "distance": 0.09584611654281616,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Trẻ 12 tuổi đi tiểu đau, buốt kèm đau vùng thắt lưng lan xuống bụng dưới cảnh báo bệnh lý gì?\nĐáp: Con trai chị hiện có triệu chứng tiểu buốt, tiểu đau và kèm đau bụng dưới, khả năng cháu đã bị viêm đường tiết niệu.",
+          "question": "Trẻ 12 tuổi đi tiểu đau, buốt kèm đau vùng thắt lưng lan xuống bụng dưới cảnh báo bệnh lý gì?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/tre-12-tuoi-di-tieu-dau-buot-kem-dau-vung-that-lung-lan-xuong-bung-duoi-canh-bao-benh-ly-gi/",
+          "distance": 0.09692919254302979,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Vợ tôi mấy ngày hôm trước bị tiểu buốt, tiểu són, sau đó bị đau hai bên thắt lưng và bụng dưới. Khi đi siêu âm thì \nĐáp: Dấu hiệu tiểu buốt đau hai bên thắt lưng và bụng dưới có thể gặp trong những trường hợp sau :\nNhiễm khuẩn tiết niệu\nTrào ngược bàng quang - niệu quản\nSỏi đường tiết niệu\nViêm tổ chức kẽ thành bàng quang",
+          "question": "Vợ tôi mấy ngày hôm trước bị tiểu buốt, tiểu són, sau đó bị đau hai bên thắt lưng và bụng dưới. Khi đi siêu âm thì không phát hiện sỏi và được chẩn đoán là viêm đường tiết niệu hoặc bàng quang, bác sĩ kê đơn về uống. Nhưng hai ngày nay, cứ buổi tối là vợ tôi lại đau từ 8h đến quá nửa đêm, sau đó thì chỉ đau âm ỉ, ban ngày có lúc đau âm ỉ, có lúc không đau. Xin hỏi tiểu buốt đau thắt lưng là dấu hiệu của bệnh gì ạ?",
+          "link": "",
+          "distance": 0.09783005714416504,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 38.4979202747345
+}

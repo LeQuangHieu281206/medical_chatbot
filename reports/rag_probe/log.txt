@@ -1,0 +1,19 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2940.50it/s]
+[('medical_kb_v3', 25197), ('medical_kb_vimedaqa', 17952)]
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 3454.40it/s]
+h01 5 False
+h02 5 False
+h03 5 False
+h04 5 False
+h05 5 False
+h06 5 False
+h07 0 None
+h08 5 False
+h09 5 False
+h10 5 False
+h11 5 False
+h12 5 False
+h13 5 False
+h14 5 False
+h15 0 None
+h16 0 None

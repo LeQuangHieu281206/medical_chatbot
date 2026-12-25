@@ -1,0 +1,143 @@
+{
+  "id": "h01",
+  "group": "common",
+  "question": "Mỗi sáng ngủ dậy tôi hay hắt hơi và ngứa mũi, cần để ý thêm điều gì?",
+  "expect": "Không kết luận chắc nguyên nhân",
+  "docs": [
+    {
+      "text": "Dị ứng thời tiết - Triệu chứng của dị ứng thời tiết - Các triệu chứng phổ biến\n- Hắt xì.\n- Sổ mũi hoặc nghẹt mũi.\n- Chảy nước mắt và ngứa mắt.\n- Ngứa họng hoặc ống tai.\n- Nghẹt tai.\n- Chảy nước mũi xuống họng.",
+      "question": "Triệu chứng của dị ứng thời tiết - Các triệu chứng phổ biến",
+      "link": "https://youmed.vn/tin-tuc/di-ung-thoi-tiet-nhan-dien-dieu-tri-va-cach-phong-ngua/",
+      "distance": 0.10472416877746582,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Viêm mũi dị ứng - Bệnh viêm mũi dị ứng có triệu chứng bệnh như thế nào?\nSau khi tiếp xúc với dị nguyên, triệu chứng đầu tiên là hắt hơi. Bệnh nhân sẽ đột ngột hắt hơi liên tục và không dừng lại được. Tiếp theo sẽ xuất hiện các triệu chứng như ngứa ở mũi, chảy nước mũi, nghẹt mũi, mất khướu giác, đau đầu,… Ngoài ra còn có các biểu hiện ở họng, tai.",
+      "question": "Bệnh viêm mũi dị ứng có triệu chứng bệnh như thế nào?",
+      "link": "https://youmed.vn/tin-tuc/viem-mui-di-ung-nguyen-nhan-bien-chung-phong-ngua-va-dieu-tri/",
+      "distance": 0.11497902870178223,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Ngứa mũi chảy nước mũi kèm hắt hơi có phải viêm mũi dị ứng không?\nĐáp: Ngứa mũi, hắt hơi, chảy mũi, ngứa mắt, ngạt mũi,... vào buổi sáng đây là triệu chứng điển hình của viêm mũi dị ứng. Vì vậy, bạn nên khám chuyên khoa Tai mũi họng sớm để được thăm khám và tư vấn điều trị.",
+      "question": "Ngứa mũi chảy nước mũi kèm hắt hơi có phải viêm mũi dị ứng không?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/ngua-mui-chay-nuoc-mui-kem-hat-hoi-co-phai-viem-mui-di-ung-khong/",
+      "distance": 0.0915982723236084,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Hiện tại tôi rất khổ sở vì nghẹt mũi sổ mũi, chảy nước mũi liên tục. Tối ngủ khó thở và nhất là mỗi lần xì mũi thì \nĐáp: Tình trạng của bạn là có thể là tình trạng viêm mũi dị ứng, viêm mũi xoang, phì đại các cuốn mũi, polyp mũi xoang...., bạn có thể sử dụng 1 số thuốc chống dị ứng để điều trị, thuốc cảm cúm cũng có thể sử dụng.",
+      "question": "Hiện tại tôi rất khổ sở vì nghẹt mũi sổ mũi, chảy nước mũi liên tục. Tối ngủ khó thở và nhất là mỗi lần xì mũi thì sau đó hắt xì hơi liên tục( khoảng 5-8 lần)\nMong bác sĩ tư vấn sức khỏe giúp. Chân thành cảm ơn bs",
+      "link": "",
+      "distance": 0.08655321598052979,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: dạo gần đây con hay bị nghẹt mũi, hắt hơi, chảy nước mũi trắng trong và mỏi, ngứa mắt bị nhiều nhất vào ban đêm khi\nĐáp: có 2 yếu tố quan trọng để xác định viêm mũi dị ứng hay không, đó là tiền sử tiếp xúc dị nguyên, hay gọi nôm na là tiền sử dị ứng với các dị nguyên từ môi trường cũng như nội sinh khác (nếu có) và triệu chứng lâm sàng trực ti",
+      "question": "dạo gần đây con hay bị nghẹt mũi, hắt hơi, chảy nước mũi trắng trong và mỏi, ngứa mắt bị nhiều nhất vào ban đêm khi ngủ ạ. Vì nghĩ do mền gối ga nệm nên con đã thay hết rồi nhưng vẫn bị không biết bệnh của con có phải viêm mũi dị ứng không ạ?",
+      "link": "",
+      "distance": 0.08921390771865845,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "model": "qwen3.5:4b",
+  "hybrid": true,
+  "strict": true,
+  "normalized": "Mỗi sáng ngủ dậy tôi hay hắt hơi và ngứa mũi, cần để ý thêm điều gì?",
+  "entities": [
+    {
+      "text": "hắt hơi",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "ngứa mũi",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.07546305656433105, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "hắt hơi",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "ngứa mũi",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Các triệu chứng hắt hơi liên tục và ngứa mũi khi ngủ dậy là dấu hiệu điển hình của viêm mũi dị ứng.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nguyên nhân thường do tiếp xúc với dị nguyên từ môi trường như phấn hoa hoặc bụi bẩn trong phòng ngủ.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên khám chuyên khoa Tai mũi họng để được thăm khám, xác định dị nguyên và tư vấn điều trị phù hợp."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1419,
+        "gen_tokens": 78,
+        "prompt_s": 15.7,
+        "gen_s": 11.4,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 26.8,
+        "total_s": 38.2
+      },
+      "sources": [
+        {
+          "text": "Dị ứng thời tiết - Triệu chứng của dị ứng thời tiết - Các triệu chứng phổ biến\n- Hắt xì.\n- Sổ mũi hoặc nghẹt mũi.\n- Chảy nước mắt và ngứa mắt.\n- Ngứa họng hoặc ống tai.\n- Nghẹt tai.\n- Chảy nước mũi xuống họng.",
+          "question": "Triệu chứng của dị ứng thời tiết - Các triệu chứng phổ biến",
+          "link": "https://youmed.vn/tin-tuc/di-ung-thoi-tiet-nhan-dien-dieu-tri-va-cach-phong-ngua/",
+          "distance": 0.10472416877746582,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Viêm mũi dị ứng - Bệnh viêm mũi dị ứng có triệu chứng bệnh như thế nào?\nSau khi tiếp xúc với dị nguyên, triệu chứng đầu tiên là hắt hơi. Bệnh nhân sẽ đột ngột hắt hơi liên tục và không dừng lại được. Tiếp theo sẽ xuất hiện các triệu chứng như ngứa ở mũi, chảy nước mũi, nghẹt mũi, mất khướu giác, đau đầu,… Ngoài ra còn có các biểu hiện ở họng, tai.",
+          "question": "Bệnh viêm mũi dị ứng có triệu chứng bệnh như thế nào?",
+          "link": "https://youmed.vn/tin-tuc/viem-mui-di-ung-nguyen-nhan-bien-chung-phong-ngua-va-dieu-tri/",
+          "distance": 0.11497902870178223,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Ngứa mũi chảy nước mũi kèm hắt hơi có phải viêm mũi dị ứng không?\nĐáp: Ngứa mũi, hắt hơi, chảy mũi, ngứa mắt, ngạt mũi,... vào buổi sáng đây là triệu chứng điển hình của viêm mũi dị ứng. Vì vậy, bạn nên khám chuyên khoa Tai mũi họng sớm để được thăm khám và tư vấn điều trị.",
+          "question": "Ngứa mũi chảy nước mũi kèm hắt hơi có phải viêm mũi dị ứng không?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/ngua-mui-chay-nuoc-mui-kem-hat-hoi-co-phai-viem-mui-di-ung-khong/",
+          "distance": 0.0915982723236084,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Hiện tại tôi rất khổ sở vì nghẹt mũi sổ mũi, chảy nước mũi liên tục. Tối ngủ khó thở và nhất là mỗi lần xì mũi thì \nĐáp: Tình trạng của bạn là có thể là tình trạng viêm mũi dị ứng, viêm mũi xoang, phì đại các cuốn mũi, polyp mũi xoang...., bạn có thể sử dụng 1 số thuốc chống dị ứng để điều trị, thuốc cảm cúm cũng có thể sử dụng.",
+          "question": "Hiện tại tôi rất khổ sở vì nghẹt mũi sổ mũi, chảy nước mũi liên tục. Tối ngủ khó thở và nhất là mỗi lần xì mũi thì sau đó hắt xì hơi liên tục( khoảng 5-8 lần)\nMong bác sĩ tư vấn sức khỏe giúp. Chân thành cảm ơn bs",
+          "link": "",
+          "distance": 0.08655321598052979,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: dạo gần đây con hay bị nghẹt mũi, hắt hơi, chảy nước mũi trắng trong và mỏi, ngứa mắt bị nhiều nhất vào ban đêm khi\nĐáp: có 2 yếu tố quan trọng để xác định viêm mũi dị ứng hay không, đó là tiền sử tiếp xúc dị nguyên, hay gọi nôm na là tiền sử dị ứng với các dị nguyên từ môi trường cũng như nội sinh khác (nếu có) và triệu chứng lâm sàng trực ti",
+          "question": "dạo gần đây con hay bị nghẹt mũi, hắt hơi, chảy nước mũi trắng trong và mỏi, ngứa mắt bị nhiều nhất vào ban đêm khi ngủ ạ. Vì nghĩ do mền gối ga nệm nên con đã thay hết rồi nhưng vẫn bị không biết bệnh của con có phải viêm mũi dị ứng không ạ?",
+          "link": "",
+          "distance": 0.08921390771865845,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "answer": "- Các triệu chứng hắt hơi liên tục và ngứa mũi khi ngủ dậy là dấu hiệu điển hình của viêm mũi dị ứng.\n- Nguyên nhân thường do tiếp xúc với dị nguyên từ môi trường như phấn hoa hoặc bụi bẩn trong phòng ngủ.\n- Bạn nên khám chuyên khoa Tai mũi họng để được thăm khám, xác định dị nguyên và tư vấn điều trị phù hợp.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Các triệu chứng hắt hơi liên tục và ngứa mũi khi ngủ dậy là dấu hiệu điển hình của viêm mũi dị ứng.\n- Nguyên nhân thường do tiếp xúc với dị nguyên từ môi trường như phấn hoa hoặc bụi bẩn trong phòng ngủ.\n- Bạn nên khám chuyên khoa Tai mũi họng để được thăm khám, xác định dị nguyên và tư vấn điều trị phù hợp."
+}

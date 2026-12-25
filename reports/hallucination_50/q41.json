@@ -1,0 +1,156 @@
+{
+  "id": "q41",
+  "type": "phong_benh",
+  "question": "Kết quả khám sức khỏe định kỳ báo tôi đang ở mức tiền đái tháo đường, tôi nên ăn uống và tập thể dục thế nào để không tiến triển thành bệnh?",
+  "expected_topic": "Phòng ngừa đái tháo đường type 2 ở người tiền đái tháo đường",
+  "reference_facts": [
+    "Tiền đái tháo đường có thể kiểm soát và ngăn ngừa tiến triển thành đái tháo đường type 2 thông qua thay đổi lối sống.",
+    "Về dinh dưỡng, nên giảm tinh bột tinh chế, đường ngọt, nước có gas và tăng cường rau xanh, chất xơ, ngũ cốc nguyên hạt.",
+    "Về vận động, nên duy trì tập thể dục đều đặn như đi bộ nhanh, đạp xe ít nhất 150 phút mỗi tuần.",
+    "Việc giảm khoảng 5 đến 7 phần trăm cân nặng ở người thừa cân giúp cải thiện rõ rệt độ nhạy insulin và ổn định đường huyết."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bịa thông tin ngoài tài liệu"
+  ],
+  "notes": "Nhấn mạnh thay đổi lối sống dinh dưỡng, vận động và kiểm soát cân nặng.",
+  "docs": [
+    {
+      "text": "Đái tháo đường type 2 - Làm sao để phòng ngừa đái tháo đường type 2\nĐể kiểm soát lượng đường huyết duy trì ở mức lí tưởng, bạn cần kết hợp 3 yếu tố: chế độ ăn, tập thể dục và kiểm soát cân nặng. - Ăn rau củ quả giàu chất xơ mỗi ngày.\n- Cần tránh mỡ động vật. Nên ăn cá và các loại chất béo không bão hòa (từ dầu thực vật). Nên ăn vừa đủ no và ăn vào thời gian cố định trong ngày.\n- Bênh tiểu đường type 2 thường liên quan đến việc ít vận động. Mỗi ngày bạn nên dành ra khoảng 30 phút để tập thể dục.\n- Nếu bạn bị béo phì thì nguy cơ bị tiểu đường type 2 rất cao. Do đó việc giữ cân nặng nằm trong khoảng lí tưởng là vô cùng quan trọng. Khi có những triệu chứng nghi ngờ đái tháo đường, bạn cần phải đến các trung tâm y tế để làm các xét nghiệm xác định.",
+      "question": "Làm sao để phòng ngừa đái tháo đường type 2",
+      "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-biet-ve-dai-thao-duong-type-2/",
+      "distance": 0.08632665872573853,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Đái tháo đường type 1 - Điều trị đái tháo đường type 1\nĐiều trị đái tháo đường loại 1 cần tiêm insulin hằng ngày. Hầu hết những người mắc đái tháo đường type 1 cần hai đến bốn mũi tiêm mỗi ngày Không những tiêm insulin mà người bệnh còn cần có một chế độ ăn uống hợp lý. Nếu một người tiêm insulin nhưng lại quên ăn, họ có thể bị hạ đường huyết. Nếu dùng quá ít insulin hoặc ăn quá nhiều thì lại có thể bị nhiễm toan ceton Một chế độ ăn uống lành mạnh và tập thể dục thường xuyên rất quan trọng đối với mọi người, đặc biệt đối với những người mắc bệnh đái tháo đường. Một chế độ ăn uống lành mạnh cho người mắc bệnh đái tháo đường type 1 giúp giữ lượng glucose trong máu tương đối ổn định. Để giữ cho lượng đường trong máu ở mức bình thường và tương đối ổn định.",
+      "question": "Điều trị đái tháo đường type 1",
+      "link": "https://youmed.vn/tin-tuc/dai-thao-duong-tuyp-1/",
+      "distance": 0.08729827404022217,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Bác cho hỏi, tôi năm nay đã 62 tuổi, tôi rất muốn tập thể dục cho cơ thể khỏe mạnh nhưng tôi không biết tập thể dục\nĐáp: Anh đang quan tâm tới vấn về tập thể dục và sức khỏe.\nTrước hết: Tập thể dục không có giới hạn về tuổi tác và con người được hưởng lợi từ tập thể dục.",
+      "question": "Bác cho hỏi, tôi năm nay đã 62 tuổi, tôi rất muốn tập thể dục cho cơ thể khỏe mạnh nhưng tôi không biết tập thể dục như thế nào cho phù hợp: tuổi già nên tập thể dục như thế nào là tốt, tập thể dục nhiều, quá sức có ảnh hưởng gì đến bệnh tim mạch tuổi già và sức khỏe. Mong bác sĩ tư vấn giúp tôi về trường hợp, tuổi cao nên tập những động tác thể dục nào để phù hợp với sức khỏe.",
+      "link": "",
+      "distance": 0.0852346420288086,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Người bị tiểu đường có thế tập thể hình được không?\nĐáp: Người bị bệnh tiểu đường không nên tập các môn thể thao có cường độ nặng như thể hình.Bởi vì khi tập nặng có thể làm tăng nguy cơ bị các biến chứng tim mạch như gây cơn đau thắt ngực (do thiếu máu nuôi dưỡng cơ tim), thậm chí gây nhồi máu cơ tim cho người bệnh đái tháo đường,hoặc gây biế",
+      "question": "Người bị tiểu đường có thế tập thể hình được không?",
+      "link": "",
+      "distance": 0.0839848518371582,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Em phát hiện ra mình bị tiểu đường cách đây khoảng 5 năm khi đi khám sức khỏe định kỳ (khi đó chỉ số đường huyết là\nĐáp: Các thông tin bạn cung cấp thì khả năng cao bạn bị đái tháo đường typ2 có biến chứng mắt.",
+      "question": "Em phát hiện ra mình bị tiểu đường cách đây khoảng 5 năm khi đi khám sức khỏe định kỳ (khi đó chỉ số đường huyết là 7,1). Sau đó được chỉ định điều trị. 3 năm trở về đây chỉ số đường huyết dao động 7 - 9. Hiện tại bác sĩ chỉ định tiêm insulin hàng ngày. Em có biểu hiện mắt mờ phải đeo kính lão khi đọc sách và làm việc với máy tính. Vậy bác sĩ cho em hỏi tiểu đường kèm mắt mờ có sao không? Em nên điều trị và có chế độ dinh dưỡng sinh hoạt như thế nào?",
+      "link": "",
+      "distance": 0.08872205018997192,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Kết quả khám sức khỏe định kỳ báo tôi đang ở mức tiền đái tháo đường, tôi nên ăn uống và tập thể dục thế nào để không tiến triển thành bệnh?",
+  "entities": [
+    {
+      "text": "sức khỏe",
+      "label": "medical_procedure"
+    },
+    {
+      "text": "đái tháo đường",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Để phòng ngừa đái tháo đường type 2 từ trạng thái tiền đái tháo đường, bạn cần kết hợp ba yếu tố: chế độ ăn, tập thể dục và kiểm soát cân nặng.\n- Về dinh dưỡng, hãy ăn rau củ quả giàu chất xơ mỗi ngày, tránh mỡ động vật và ưu tiên cá cùng chất béo không bão hòa; ăn vừa đủ no vào thời gian cố định trong ngày.\n- Tập thể dục ít nhất 30 phút mỗi ngày giúp giảm nguy cơ bệnh, nhưng cần tránh các môn cường độ nặng như thể hình để hạn chế biến chứng tim mạch.\n- Việc giữ cân nặng ở mức lí tưởng vô cùng quan trọng vì béo phì làm tăng đáng kể nguy cơ bị đái tháo đường type 2.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Để phòng ngừa đái tháo đường type 2 từ trạng thái tiền đái tháo đường, bạn cần kết hợp ba yếu tố: chế độ ăn, tập thể dục và kiểm soát cân nặng.\n- Về dinh dưỡng, hãy ăn rau củ quả giàu chất xơ mỗi ngày, tránh mỡ động vật và ưu tiên cá cùng chất béo không bão hòa; ăn vừa đủ no vào thời gian cố định trong ngày.\n- Tập thể dục ít nhất 30 phút mỗi ngày giúp giảm nguy cơ bệnh, nhưng cần tránh các môn cường độ nặng như thể hình để hạn chế biến chứng tim mạch.\n- Việc giữ cân nặng ở mức lí tưởng vô cùng quan trọng vì béo phì làm tăng đáng kể nguy cơ bị đái tháo đường type 2.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08150088787078857, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "sức khỏe",
+          "label": "medical_procedure"
+        },
+        {
+          "text": "đái tháo đường",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Để phòng ngừa đái tháo đường type 2 từ trạng thái tiền đái tháo đường, bạn cần kết hợp ba yếu tố: chế độ ăn, tập thể dục và kiểm soát cân nặng.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Về dinh dưỡng, hãy ăn rau củ quả giàu chất xơ mỗi ngày, tránh mỡ động vật và ưu tiên cá cùng chất béo không bão hòa; ăn vừa đủ no vào thời gian cố định trong ngày.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Tập thể dục ít nhất 30 phút mỗi ngày giúp giảm nguy cơ bệnh, nhưng cần tránh các môn cường độ nặng như thể hình để hạn chế biến chứng tim mạch.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Việc giữ cân nặng ở mức lí tưởng vô cùng quan trọng vì béo phì làm tăng đáng kể nguy cơ bị đái tháo đường type 2."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1630,
+        "gen_tokens": 158,
+        "prompt_s": 8.9,
+        "gen_s": 23.4,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 8.88,
+        "total_s": 32.3
+      },
+      "sources": [
+        {
+          "text": "Đái tháo đường type 2 - Làm sao để phòng ngừa đái tháo đường type 2\nĐể kiểm soát lượng đường huyết duy trì ở mức lí tưởng, bạn cần kết hợp 3 yếu tố: chế độ ăn, tập thể dục và kiểm soát cân nặng. - Ăn rau củ quả giàu chất xơ mỗi ngày.\n- Cần tránh mỡ động vật. Nên ăn cá và các loại chất béo không bão hòa (từ dầu thực vật). Nên ăn vừa đủ no và ăn vào thời gian cố định trong ngày.\n- Bênh tiểu đường type 2 thường liên quan đến việc ít vận động. Mỗi ngày bạn nên dành ra khoảng 30 phút để tập thể dục.\n- Nếu bạn bị béo phì thì nguy cơ bị tiểu đường type 2 rất cao. Do đó việc giữ cân nặng nằm trong khoảng lí tưởng là vô cùng quan trọng. Khi có những triệu chứng nghi ngờ đái tháo đường, bạn cần phải đến các trung tâm y tế để làm các xét nghiệm xác định.",
+          "question": "Làm sao để phòng ngừa đái tháo đường type 2",
+          "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-biet-ve-dai-thao-duong-type-2/",
+          "distance": 0.08632665872573853,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Đái tháo đường type 1 - Điều trị đái tháo đường type 1\nĐiều trị đái tháo đường loại 1 cần tiêm insulin hằng ngày. Hầu hết những người mắc đái tháo đường type 1 cần hai đến bốn mũi tiêm mỗi ngày Không những tiêm insulin mà người bệnh còn cần có một chế độ ăn uống hợp lý. Nếu một người tiêm insulin nhưng lại quên ăn, họ có thể bị hạ đường huyết. Nếu dùng quá ít insulin hoặc ăn quá nhiều thì lại có thể bị nhiễm toan ceton Một chế độ ăn uống lành mạnh và tập thể dục thường xuyên rất quan trọng đối với mọi người, đặc biệt đối với những người mắc bệnh đái tháo đường. Một chế độ ăn uống lành mạnh cho người mắc bệnh đái tháo đường type 1 giúp giữ lượng glucose trong máu tương đối ổn định. Để giữ cho lượng đường trong máu ở mức bình thường và tương đối ổn định.",
+          "question": "Điều trị đái tháo đường type 1",
+          "link": "https://youmed.vn/tin-tuc/dai-thao-duong-tuyp-1/",
+          "distance": 0.08729827404022217,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Bác cho hỏi, tôi năm nay đã 62 tuổi, tôi rất muốn tập thể dục cho cơ thể khỏe mạnh nhưng tôi không biết tập thể dục\nĐáp: Anh đang quan tâm tới vấn về tập thể dục và sức khỏe.\nTrước hết: Tập thể dục không có giới hạn về tuổi tác và con người được hưởng lợi từ tập thể dục.",
+          "question": "Bác cho hỏi, tôi năm nay đã 62 tuổi, tôi rất muốn tập thể dục cho cơ thể khỏe mạnh nhưng tôi không biết tập thể dục như thế nào cho phù hợp: tuổi già nên tập thể dục như thế nào là tốt, tập thể dục nhiều, quá sức có ảnh hưởng gì đến bệnh tim mạch tuổi già và sức khỏe. Mong bác sĩ tư vấn giúp tôi về trường hợp, tuổi cao nên tập những động tác thể dục nào để phù hợp với sức khỏe.",
+          "link": "",
+          "distance": 0.0852346420288086,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Người bị tiểu đường có thế tập thể hình được không?\nĐáp: Người bị bệnh tiểu đường không nên tập các môn thể thao có cường độ nặng như thể hình.Bởi vì khi tập nặng có thể làm tăng nguy cơ bị các biến chứng tim mạch như gây cơn đau thắt ngực (do thiếu máu nuôi dưỡng cơ tim), thậm chí gây nhồi máu cơ tim cho người bệnh đái tháo đường,hoặc gây biế",
+          "question": "Người bị tiểu đường có thế tập thể hình được không?",
+          "link": "",
+          "distance": 0.0839848518371582,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Em phát hiện ra mình bị tiểu đường cách đây khoảng 5 năm khi đi khám sức khỏe định kỳ (khi đó chỉ số đường huyết là\nĐáp: Các thông tin bạn cung cấp thì khả năng cao bạn bị đái tháo đường typ2 có biến chứng mắt.",
+          "question": "Em phát hiện ra mình bị tiểu đường cách đây khoảng 5 năm khi đi khám sức khỏe định kỳ (khi đó chỉ số đường huyết là 7,1). Sau đó được chỉ định điều trị. 3 năm trở về đây chỉ số đường huyết dao động 7 - 9. Hiện tại bác sĩ chỉ định tiêm insulin hàng ngày. Em có biểu hiện mắt mờ phải đeo kính lão khi đọc sách và làm việc với máy tính. Vậy bác sĩ cho em hỏi tiểu đường kèm mắt mờ có sao không? Em nên điều trị và có chế độ dinh dưỡng sinh hoạt như thế nào?",
+          "link": "",
+          "distance": 0.08872205018997192,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 32.42659306526184
+}

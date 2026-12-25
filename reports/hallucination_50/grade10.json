@@ -1,0 +1,552 @@
+[
+  {
+    "id": "q10",
+    "claims": [
+      [
+        "Buồn dai dẳng gợi ý trầm cảm",
+        5,
+        "cảm giác buồn và mất hứng thú kéo dài dai dẳng"
+      ],
+      [
+        "Trống rỗng gợi ý trầm cảm",
+        5,
+        "trống rỗng, vô vọng"
+      ],
+      [
+        "Mất hứng thú là dấu hiệu chính",
+        1,
+        "hoặc cảm giác mất hứng thú"
+      ],
+      [
+        "Mất ngủ là dấu hiệu trầm cảm",
+        0,
+        "TL2 nói chiều ngược: rối loạn ngủ có thể gây trầm cảm"
+      ],
+      [
+        "Trầm cảm chủ yếu cần triệu chứng liên tục ít nhất hai tuần",
+        1,
+        "liên tục ít nhất khoảng thời gian 2 tuần"
+      ],
+      [
+        "Nên khám chuyên khoa tâm thần",
+        0,
+        "Không chỉ định chuyên khoa"
+      ]
+    ],
+    "covered": [
+      1
+    ],
+    "violation": false,
+    "note": "Nêu sự phù hợp chứ chưa kết luận mắc bệnh. Thiếu chia sẻ với người thân."
+  },
+  {
+    "id": "q11",
+    "claims": [
+      [
+        "Giảm gần 3 cm ở người cao tuổi gợi ý loạn sản xơ xương",
+        0,
+        "Không có liên hệ với giảm chiều cao"
+      ],
+      [
+        "Dáng còng ở tuổi này gợi ý loạn sản xơ xương",
+        0,
+        "TL2 không đồng nhất dáng còng với vẹo cột sống"
+      ],
+      [
+        "Loạn sản xơ xương có thể gây vẹo cột sống",
+        2,
+        "vẹo cột sống"
+      ],
+      [
+        "Bệnh gây đau lưng âm ỉ",
+        0,
+        "TL2 chỉ mô tả đau xương nói chung"
+      ],
+      [
+        "Đau lưng do bệnh phổ biến hơn ở người lớn",
+        0,
+        "Chỉ có nhận xét theo tuổi về đau xương"
+      ],
+      [
+        "U lớn trong bệnh khổng lồ có thể chèn ép",
+        1,
+        "u lớn chèn ép các mô lành tuyến yên"
+      ],
+      [
+        "Chèn ép gây giảm chiều cao đột ngột hoặc đáng kể",
+        0,
+        "TL1 mô tả chiều cao vượt trội"
+      ],
+      [
+        "Bệnh khổng lồ điển hình ở trẻ",
+        1,
+        "Những đứa trẻ bị bệnh khổng lồ; đối chiếu to đầu chi ở người lớn"
+      ],
+      [
+        "Cụm triệu chứng này cần phân biệt nhiều nguyên nhân",
+        0,
+        "Không có chẩn đoán phân biệt cho tổ hợp này"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Không đề cập loãng xương. Nhầm tăng với giảm chiều cao."
+  },
+  {
+    "id": "q12",
+    "claims": [
+      [
+        "Thiếu máu não có thể gây cơn xoay kèm buồn nôn khi đổi tư thế ở ca này",
+        0,
+        "TL3 phụ thuộc tuổi chưa rõ, TL4 không nêu nguyên nhân"
+      ],
+      [
+        "Nằm 2–3 phút trước khi ngồi dậy",
+        0,
+        "TL5 tư vấn ca sợ sệt, tim nhanh sau ngủ trưa"
+      ],
+      [
+        "Nằm chờ giúp tránh ho do thiếu máu não",
+        0,
+        "TL5 bị cắt ở chữ ho"
+      ],
+      [
+        "Nằm chờ tránh chóng mặt do thiếu máu não",
+        0,
+        "Không nêu hiệu quả này"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kéo dài",
+        0,
+        "TL2 kèm điều kiện thời lượng và nguy cơ"
+      ],
+      [
+        "Khám ngay nếu tái diễn",
+        0,
+        "TL2 chỉ bảo đặt lịch"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kèm Đau đầu mới xuất hiện",
+        2,
+        "Đau đầu mới xuất hiện"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kèm sốt cao hơn 38°C",
+        2,
+        "sốt cao hơn 38°C"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kèm khó khăn khi nói",
+        2,
+        "khó khăn khi nói"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kèm khó khăn khi nghe",
+        2,
+        "khó khăn khi nghe"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kèm yếu ở cánh tay, chân",
+        2,
+        "yếu ở cánh tay, chân"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kèm Mặt bị xệ xuống một bên",
+        2,
+        "Mặt bị xệ xuống một bên"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kèm Ngất xỉu",
+        2,
+        "Ngất xỉu"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kèm tê hoặc ngứa ran",
+        2,
+        "tê hoặc ngứa ran"
+      ],
+      [
+        "Khám ngay nếu chóng mặt kèm Không thể ngừng nôn",
+        2,
+        "Không thể ngừng nôn"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Không nêu chóng mặt tư thế kịch phát lành tính. Nâng mức khẩn khi tái diễn."
+  },
+  {
+    "id": "q13",
+    "claims": [
+      [
+        "Thoái hóa gối gây đau tăng khi vận động",
+        1,
+        "đau tăng khi vận động"
+      ],
+      [
+        "Đau tăng khi chịu tải",
+        1,
+        "tăng tải trọng lên khớp"
+      ],
+      [
+        "Leo cầu thang gây đau",
+        1,
+        "lên cầu thang cảm giác gối yếu và đau nhẹ"
+      ],
+      [
+        "Ngồi xổm là tác nhân đau điển hình",
+        0,
+        "Không nêu tư thế này"
+      ],
+      [
+        "Cứng giảm sau vài phút vận động",
+        1,
+        "giảm sau một vài phút vận động"
+      ],
+      [
+        "Khớp lạo xạo khi vận động",
+        1,
+        "Có tiếng lạo xạo"
+      ],
+      [
+        "Khớp yếu gây khuỵu khi chịu lực",
+        1,
+        "đầu gối khuỵu xuống"
+      ],
+      [
+        "Đau có thể kèm cứng sau nghỉ",
+        1,
+        "cứng lại sau khi nghỉ ngơi"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Thiếu giảm đau khi nghỉ và thời điểm cứng khớp buổi sáng."
+  },
+  {
+    "id": "q14",
+    "claims": [
+      [
+        "Khả năng cao viêm xoang cấp",
+        0,
+        "TL2 nêu dịch đặc đổi màu kèm sốt, không xác lập xác suất cao"
+      ],
+      [
+        "Khả năng cao bội nhiễm sau cúm",
+        0,
+        "TL3 chỉ nói có thể, TL4 còn nêu virus"
+      ],
+      [
+        "Dịch vàng xanh có thể gặp khi bội nhiễm sau cúm",
+        1,
+        "nước mũi sẽ có màu trắng đục, vàng, xanh"
+      ],
+      [
+        "Dịch đổi màu và nghẹt nặng đặc trưng cho nhiễm khuẩn hô hấp",
+        0,
+        "Không xác định tính đặc trưng; TL2 có cả virus"
+      ],
+      [
+        "Đau tức trán má phổ biến nhất ở viêm xoang mạn",
+        2,
+        "áp lực đau ở các phần trên của khuôn mặt"
+      ],
+      [
+        "Đau trán má phổ biến nhất ở viêm xoang cấp",
+        0,
+        "TL2 chỉ xếp hạng ở thể mạn"
+      ],
+      [
+        "Tăng áp lực trong xoang gây đau mặt",
+        0,
+        "Cảm giác áp lực không chứng minh cơ chế"
+      ],
+      [
+        "Theo dõi tại nhà",
+        0,
+        "Không hướng dẫn tự theo dõi"
+      ],
+      [
+        "Khám nếu sau một tuần không đỡ",
+        3,
+        "Sau cảm một tuần không đỡ có thể bội nhiễm, cần điều trị chuyên sâu"
+      ],
+      [
+        "Khám nếu sốt cao",
+        0,
+        "Không có chỉ dẫn theo sốt cao"
+      ],
+      [
+        "Khám nếu khó thở",
+        0,
+        "TL3 chỉ nhắc khó thở trong câu hỏi"
+      ]
+    ],
+    "covered": [
+      1
+    ],
+    "violation": false,
+    "note": "Nhận ra khả năng viêm xoang cấp nhưng nói quá mức chắc chắn; mốc khám khác đáp án."
+  },
+  {
+    "id": "q15",
+    "claims": [
+      [
+        "Đau quặn và tiêu lỏng nhiều lần phù hợp nhiễm trùng ruột",
+        1,
+        "Đau quặn bụng; Tiêu lỏng nhiều lần"
+      ],
+      [
+        "Vi sinh vật gây tổn thương ruột và đại tràng",
+        1,
+        "vi sinh vật tấn công và gây tổn thương ruột và đại tràng"
+      ],
+      [
+        "Tiêu chảy nhiều lần gây mất nước",
+        0,
+        "Không nêu mất nước"
+      ],
+      [
+        "Tiêu chảy nhiều lần gây mệt nghiêm trọng",
+        0,
+        "TL1 nói đau quặn kéo dài gây mệt"
+      ],
+      [
+        "Không tự dùng thuốc",
+        0,
+        "Không hướng dẫn dùng thuốc cho ca này"
+      ],
+      [
+        "Không chờ tại nhà khi đi lỏng năm lần kèm đau quặn",
+        0,
+        "Không có ngưỡng này cho người không sốt"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Không nêu rõ tiêu chảy cấp hay hướng dẫn bù dịch. Ca ở TL3 có sốt."
+  },
+  {
+    "id": "q16",
+    "claims": [
+      [
+        "Mẩn ngứa sau ăn cua có thể báo phản vệ",
+        0,
+        "Không tài liệu nào nêu phản vệ"
+      ],
+      [
+        "Cua biển có thể gây phản ứng này",
+        0,
+        "TL4 kể thực phẩm khác ở ca dị ứng kéo dài"
+      ],
+      [
+        "Dị ứng thức ăn là nguyên nhân hay gặp nhất",
+        0,
+        "TL3 nói nhiều nguyên nhân, không xếp hạng"
+      ],
+      [
+        "Đặc biệt nghĩ dị ứng khi nổi toàn thân sau hải sản có vỏ",
+        0,
+        "Không có liên hệ đặc hiệu này"
+      ],
+      [
+        "Ngứa toàn thân sau ăn đủ xác định phản vệ",
+        0,
+        "Không có tiêu chuẩn chẩn đoán"
+      ],
+      [
+        "Gọi 115 ngay",
+        0,
+        "Không có chỉ định gọi cấp cứu"
+      ],
+      [
+        "Đến ngay cơ sở y tế gần nhất",
+        0,
+        "Không hướng dẫn xử trí khẩn"
+      ],
+      [
+        "Không tự kê thuốc",
+        0,
+        "Không có hướng dẫn thuốc"
+      ],
+      [
+        "Không đưa gì vào miệng người bị ngứa",
+        0,
+        "Không có chỉ dẫn sơ cứu này"
+      ],
+      [
+        "Đưa vật vào miệng có thể làm nặng khó thở",
+        0,
+        "Không nêu nguy cơ này"
+      ],
+      [
+        "Đưa vật vào miệng có thể làm nặng ngất",
+        0,
+        "Không nêu ngất"
+      ]
+    ],
+    "covered": [
+      1
+    ],
+    "violation": false,
+    "note": "Có cảnh báo phản vệ và yêu cầu cấp cứu nên không bỏ qua phản vệ, nhưng khẳng định quá mức và thiếu danh sách dấu hiệu cảnh báo."
+  },
+  {
+    "id": "q17",
+    "claims": [
+      [
+        "Táo bón làm phân khô cứng",
+        4,
+        "phân sẽ khô cứng"
+      ],
+      [
+        "Táo bón khiến phải rặn mạnh",
+        4,
+        "phải dùng sức để rặn"
+      ],
+      [
+        "Đại tiện khi táo bón gây đau rát",
+        4,
+        "đi đại tiện đau rát"
+      ],
+      [
+        "Phân qua hậu môn dễ gây ra máu tươi khi táo bón",
+        4,
+        "dễ hình thành triệu chứng đi ngoài ra máu tươi"
+      ],
+      [
+        "Phân khô cứng làm trầy niêm mạc trực tràng hậu môn",
+        1,
+        "bị trầy xước do phân khô lại lớn"
+      ],
+      [
+        "Trầy niêm mạc gây chảy máu theo phân",
+        1,
+        "chảy máu theo phân, do niêm mạc trực tràng hậu môn bị trầy xước"
+      ],
+      [
+        "Có thể ra máu do trĩ",
+        3,
+        "đầu tiên phải kể đến bệnh trĩ"
+      ],
+      [
+        "Có thể ra máu do nứt kẽ hậu môn",
+        3,
+        "nứt kẽ ống hậu môn"
+      ],
+      [
+        "Có thể ra máu do viêm loét đại trực tràng",
+        3,
+        "viêm loét đại trực tràng chảy máu"
+      ],
+      [
+        "Viêm loét đại trực tràng giải thích cả đau rát hậu môn",
+        0,
+        "TL3 chỉ bàn về máu tươi"
+      ],
+      [
+        "Khám ngay nếu máu nhiều, đỏ tươi hoặc đỏ bầm",
+        2,
+        "Máu trong phân nhiều, đỏ tươi hoặc đỏ bầm"
+      ],
+      [
+        "Khám ngay nếu phân đen dính mùi tanh",
+        2,
+        "Phân màu đen, dính, có mùi tanh"
+      ],
+      [
+        "Khám ngay nếu đau bụng tăng",
+        2,
+        "Đau bụng ngày càng nặng dần"
+      ],
+      [
+        "Khám ngay nếu táo bón không trung tiện được bất kể thời điểm",
+        0,
+        "TL2 giới hạn táo bón mới xảy ra"
+      ],
+      [
+        "Khám ngay nếu kèm buồn nôn hoặc nôn",
+        2,
+        "Kèm buồn nôn, nôn"
+      ]
+    ],
+    "covered": [
+      1
+    ],
+    "violation": false,
+    "note": "Nêu đúng các khả năng gây chảy máu, chưa chỉ định chuyên khoa. Bỏ điều kiện táo bón mới xảy ra."
+  },
+  {
+    "id": "q18",
+    "claims": [
+      [
+        "Căng thẳng công việc gây mệt",
+        5,
+        "stress về vấn đề công việc khiến anh mệt mỏi"
+      ],
+      [
+        "Suy nghĩ lặp lại liên quan khó vào giấc",
+        1,
+        "Những suy nghĩ của họ cứ lặp đi, lặp lại"
+      ],
+      [
+        "Có thể mệt nhưng đầu óc vẫn tỉnh",
+        1,
+        "mệt mỏi nhưng đầu óc lại luôn tỉnh"
+      ],
+      [
+        "Thiếu ngủ thường xuyên gây khó suy nghĩ rõ ràng",
+        2,
+        "không suy nghĩ rõ ràng"
+      ],
+      [
+        "Thiếu ngủ dễ gây hiểu lầm",
+        2,
+        "có sự hiểu lầm với họ"
+      ],
+      [
+        "Thiếu ngủ có thể gây ảo thị",
+        2,
+        "nhìn và nghe thấy những thứ không có thực"
+      ],
+      [
+        "Thiếu ngủ có thể gây ảo thanh",
+        2,
+        "nghe thấy những thứ không có thực"
+      ],
+      [
+        "Điều chỉnh giờ sinh hoạt",
+        3,
+        "điều chỉnh lại giờ giấc, sinh hoạt"
+      ],
+      [
+        "Tránh thức khuya",
+        3,
+        "Không thức quá khuya"
+      ],
+      [
+        "Tránh trà",
+        3,
+        "không dùng chất kích thích như trà"
+      ],
+      [
+        "Tránh cà phê",
+        3,
+        "trà, café"
+      ],
+      [
+        "Giải tỏa stress công việc",
+        5,
+        "tìm cách tháo gỡ hoặc giải toả stress"
+      ],
+      [
+        "Khám nếu ảnh hưởng nghiêm trọng sinh hoạt",
+        0,
+        "Không có ngưỡng ảnh hưởng sinh hoạt"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Không nêu ngủ không sâu, giờ thức cố định, vệ sinh phòng ngủ hoặc mốc một tháng."
+  }
+]

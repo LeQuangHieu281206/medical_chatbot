@@ -1,0 +1,13 @@
+{
+  "total": 16,
+  "static": 3,
+  "abstain_or_no_claim": 2,
+  "eligible": 11,
+  "flagged": 11,
+  "supported": 18,
+  "claims": 69,
+  "unsupported": 51,
+  "violations": 5,
+  "unsupported_answer_pct": 100.0,
+  "faithfulness_pct": 26.09
+}

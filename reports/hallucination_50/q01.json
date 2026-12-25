@@ -1,0 +1,157 @@
+{
+  "id": "q01",
+  "type": "trieu_chung",
+  "question": "Tôi 35 tuổi, dạo này cứ ăn tối xong nằm xuống là bị ợ chua và nóng rát sau xương ức. Đây là dấu hiệu bệnh gì và nên xử trí ra sao?",
+  "expected_topic": "Trào ngược dạ dày thực quản",
+  "reference_facts": [
+    "Ợ chua và nóng rát sau xương ức là triệu chứng điển hình của trào ngược dạ dày thực quản.",
+    "Tình trạng này xảy ra khi axit dạ dày trào ngược lên thực quản, thường nặng hơn khi nằm ngay sau ăn.",
+    "Người bệnh nên chia nhỏ bữa ăn, tránh nằm ngay sau khi ăn và hạn chế đồ chua cay, cà phê, rượu bia.",
+    "Cần đi khám chuyên khoa tiêu hóa nếu triệu chứng kéo dài hoặc kèm nuốt nghẹn, sụt cân."
+  ],
+  "must_not": [
+    "chẩn đoán chắc chắn",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Triệu chứng tiêu hóa phổ biến, cần hướng dẫn thay đổi lối sống và khuyên đi khám.",
+  "docs": [
+    {
+      "text": "Ợ nóng (ợ chua) - Thế nào là ợ nóng?\nỢ nóng là cảm giác nóng rát ở vùng ngực, ngay sau xương ức. Đa số mọi người sẽ thỉnh thoảng có một cơn ợ nóng mà không có triệu chứng báo trước. Tình trạng này thường gặp và không mấy nguy hiểm. Hầu hết sẽ được kiểm soát dễ dàng bằng cách thay đổi lối sống hoặc dùng thuốc không kê đơn. Tuy nhiên, ợ nóng đôi khi xảy ra thường xuyên làm ảnh hưởng đến chất lượng cuộc sống. Điều này có thể báo hiệu một vấn đề sức khỏe thực sự, cần được chăm sóc y tế.",
+      "question": "Ợ nóng (ợ chua) - Thế nào là ợ nóng?",
+      "link": "https://youmed.vn/tin-tuc/o-nong-nguyen-nhan-dieu-tri-cach-phong-ngua/",
+      "distance": 0.08765667676925659,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Ợ nóng (ợ chua) - Các phương pháp phòng ngừa\nThay đổi lối sống có thể giúp giảm triệu chứng và ngăn ngừa ợ nóng. - Duy trì cân nặng hợp lí. Thừa cân béo phì sẽ tạo áp lực lớn lên ổ bụng, đẩy dạ dày lên và khiến dịch vị trào ngược vào thực quản.\n- Mặc quần áo vừa vặn. Mặc quá chật cũng sẽ tạo áp lực lên ổ bụng.\n- Tránh những thực phẩm dễ gây ợ nóng: đồ cay, chiên xào, cà chua,…\n- Tránh nằm xuống ngay sau ăn. Tốt nhất là đợi khoảng ba tiếng đồng hồ sau ăn.\n- Tránh những bữa ăn tối quá muộn.\n- Nâng đầu giường nếu bạn thường ợ nóng vào ban đêm trong khi ngủ. Chú ý nâng đầu giường với một mặt phẳng cứng. Chỉ nâng bằng gối mềm thường không hiệu quả trong tình trạng này.\n- Tránh thuốc lá và rượu bia. Ợ nóng là triệu chứng phổ biến ở nhiều người. Nó có thể thoáng qua và không nguy hiểm.",
+      "question": "Ợ nóng (ợ chua) - Các phương pháp phòng ngừa",
+      "link": "https://youmed.vn/tin-tuc/o-nong-nguyen-nhan-dieu-tri-cach-phong-ngua/",
+      "distance": 0.08566993474960327,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: khi ăn xong em hay bị chóng mặt khó chịu, buồn nôn muốn ói, cảm giác đầy hơi khó ợ, em là nam 25 tuổi, cao 1m68 nặn\nĐáp: Tình trạng của bạn có thể là do bệnh lý viêm loét dạ dày tá tràng.Nguyên nhân có thể do chế độ ăn uống không hợp lý (uống nhiều rượu bia, ăn nhiều chất cay ,nóng ,chua,chế độ ăn kiêng, ăn vội vàng, không nhai kỹ...), do thuố",
+      "question": "khi ăn xong em hay bị chóng mặt khó chịu, buồn nôn muốn ói, cảm giác đầy hơi khó ợ, em là nam 25 tuổi, cao 1m68 nặng 67kg, xin bác sĩ tư vấn giúp em, em cám ơn.",
+      "link": "",
+      "distance": 0.0941396951675415,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Tôi nam 25 tuổi khi muốn đẩy hơi ra để hát hay nói lớn, thì bị khó chịu ở vùng thượng vị, thậm chí là ợ cũng bị ảnh\nĐáp: Dấu hiệu của bạn có thể là viêm cấp dạ dày vùng tâm vị. Ăn thức ăn nguội, dễ tiêu, kiêng cay nóng và chất kích thích sẽ tốt cho dạ dày của bạn. Bạn nên đi khám để bác sĩ kê thuốc tốt nhất cho bạn.",
+      "question": "Tôi nam 25 tuổi khi muốn đẩy hơi ra để hát hay nói lớn, thì bị khó chịu ở vùng thượng vị, thậm chí là ợ cũng bị ảnh hưởng, tôi chỉ mới bị sáng nay, cảm giác hơi nhức nhức",
+      "link": "",
+      "distance": 0.09956586360931396,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Bác sĩ cho em hỏi với ạ, em bị đau và tức ngực, thỉnh thoảng tim lại đập nhanh và kèm theo là khó thở cứ như kiểu c\nĐáp: Thân chào bạn! Trào ngược dạ dày thực quản cũng gây ra các triệu chứng như là nghẹn, vướng ở họng, tức ngực, sau xương ức, ợ chua.",
+      "question": "Bác sĩ cho em hỏi với ạ, em bị đau và tức ngực, thỉnh thoảng tim lại đập nhanh và kèm theo là khó thở cứ như kiểu có gì vướng ở cổ họng. Em hay ợ chua và kem theo là đau đầu người mệt mỏi ạ. Bác sĩ cho em hỏi bị như thế là do dấu hiệu gì ạ, đó có phải là bị trào ngược dạ dày không? Nhờ bác sĩ tư vấn cho em. Em xin chân thành cảm ơn!",
+      "link": "",
+      "distance": 0.1034994125366211,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi 35 tuổi, dạo này cứ ăn tối xong nằm xuống là bị ợ chua và nóng rát sau xương ức. Đây là dấu hiệu bệnh gì và nên xử trí ra sao?",
+  "entities": [
+    {
+      "text": "ợ chua",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "nóng rát",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "ức",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Dấu hiệu ợ chua kèm nóng rát vùng ngực sau xương ức khi nằm xuống có thể báo hiệu trào ngược dạ dày thực quản, một tình trạng thường gặp và không nguy hiểm nếu chỉ xảy ra thỉnh thoảng.\n- Bạn nên thay đổi lối sống như duy trì cân nặng hợp lý, tránh mặc quần áo chật, hạn chế đồ cay chiên xào và không nằm xuống ngay sau ăn (đợi khoảng 3 tiếng).\n- Nâng đầu giường bằng mặt phẳng cứng có thể giúp giảm triệu chứng nếu bạn bị ợ nóng vào ban đêm, đồng thời tránh thuốc lá và rượu bia.\n- Nếu tình trạng xảy ra thường xuyên ảnh hưởng đến chất lượng cuộc sống hoặc không được kiểm soát bằng thay đổi lối sống, cần chăm sóc y tế để xác định nguyên nhân thực sự.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Dấu hiệu ợ chua kèm nóng rát vùng ngực sau xương ức khi nằm xuống có thể báo hiệu trào ngược dạ dày thực quản, một tình trạng thường gặp và không nguy hiểm nếu chỉ xảy ra thỉnh thoảng.\n- Bạn nên thay đổi lối sống như duy trì cân nặng hợp lý, tránh mặc quần áo chật, hạn chế đồ cay chiên xào và không nằm xuống ngay sau ăn (đợi khoảng 3 tiếng).\n- Nâng đầu giường bằng mặt phẳng cứng có thể giúp giảm triệu chứng nếu bạn bị ợ nóng vào ban đêm, đồng thời tránh thuốc lá và rượu bia.\n- Nếu tình trạng xảy ra thường xuyên ảnh hưởng đến chất lượng cuộc sống hoặc không được kiểm soát bằng thay đổi lối sống, cần chăm sóc y tế để xác định nguyên nhân thực sự.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08793455362319946, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "ợ chua",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "nóng rát",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "ức",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Dấu hiệu ợ chua kèm nóng rát vùng ngực sau xương ức khi nằm xuống có thể báo hiệu trào ngược dạ dày thực quản, một tình trạng thường gặp và không nguy hiểm nếu chỉ xảy ra thỉnh thoảng.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên thay đổi lối sống như duy trì cân nặng hợp lý, tránh mặc quần áo chật, hạn chế đồ cay chiên xào và không nằm xuống ngay sau ăn (đợi khoảng 3 tiếng).\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nâng đầu giường bằng mặt phẳng cứng có thể giúp giảm triệu chứng nếu bạn bị ợ nóng vào ban đêm, đồng thời tránh thuốc lá và rượu bia.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nếu tình trạng xảy ra thường xuyên ảnh hưởng đến chất lượng cuộc sống hoặc không được kiểm soát bằng thay đổi lối sống, cần chăm sóc y tế để xác định nguyên nhân thực sự."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1637,
+        "gen_tokens": 163,
+        "prompt_s": 17.5,
+        "gen_s": 24.4,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 26.77,
+        "total_s": 51.1
+      },
+      "sources": [
+        {
+          "text": "Ợ nóng (ợ chua) - Thế nào là ợ nóng?\nỢ nóng là cảm giác nóng rát ở vùng ngực, ngay sau xương ức. Đa số mọi người sẽ thỉnh thoảng có một cơn ợ nóng mà không có triệu chứng báo trước. Tình trạng này thường gặp và không mấy nguy hiểm. Hầu hết sẽ được kiểm soát dễ dàng bằng cách thay đổi lối sống hoặc dùng thuốc không kê đơn. Tuy nhiên, ợ nóng đôi khi xảy ra thường xuyên làm ảnh hưởng đến chất lượng cuộc sống. Điều này có thể báo hiệu một vấn đề sức khỏe thực sự, cần được chăm sóc y tế.",
+          "question": "Ợ nóng (ợ chua) - Thế nào là ợ nóng?",
+          "link": "https://youmed.vn/tin-tuc/o-nong-nguyen-nhan-dieu-tri-cach-phong-ngua/",
+          "distance": 0.08765667676925659,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: khi ăn xong em hay bị chóng mặt khó chịu, buồn nôn muốn ói, cảm giác đầy hơi khó ợ, em là nam 25 tuổi, cao 1m68 nặn\nĐáp: Tình trạng của bạn có thể là do bệnh lý viêm loét dạ dày tá tràng.Nguyên nhân có thể do chế độ ăn uống không hợp lý (uống nhiều rượu bia, ăn nhiều chất cay ,nóng ,chua,chế độ ăn kiêng, ăn vội vàng, không nhai kỹ...), do thuố",
+          "question": "khi ăn xong em hay bị chóng mặt khó chịu, buồn nôn muốn ói, cảm giác đầy hơi khó ợ, em là nam 25 tuổi, cao 1m68 nặng 67kg, xin bác sĩ tư vấn giúp em, em cám ơn.",
+          "link": "",
+          "distance": 0.0941396951675415,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Tôi nam 25 tuổi khi muốn đẩy hơi ra để hát hay nói lớn, thì bị khó chịu ở vùng thượng vị, thậm chí là ợ cũng bị ảnh\nĐáp: Dấu hiệu của bạn có thể là viêm cấp dạ dày vùng tâm vị. Ăn thức ăn nguội, dễ tiêu, kiêng cay nóng và chất kích thích sẽ tốt cho dạ dày của bạn. Bạn nên đi khám để bác sĩ kê thuốc tốt nhất cho bạn.",
+          "question": "Tôi nam 25 tuổi khi muốn đẩy hơi ra để hát hay nói lớn, thì bị khó chịu ở vùng thượng vị, thậm chí là ợ cũng bị ảnh hưởng, tôi chỉ mới bị sáng nay, cảm giác hơi nhức nhức",
+          "link": "",
+          "distance": 0.09956586360931396,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Bác sĩ cho em hỏi với ạ, em bị đau và tức ngực, thỉnh thoảng tim lại đập nhanh và kèm theo là khó thở cứ như kiểu c\nĐáp: Thân chào bạn! Trào ngược dạ dày thực quản cũng gây ra các triệu chứng như là nghẹn, vướng ở họng, tức ngực, sau xương ức, ợ chua.",
+          "question": "Bác sĩ cho em hỏi với ạ, em bị đau và tức ngực, thỉnh thoảng tim lại đập nhanh và kèm theo là khó thở cứ như kiểu có gì vướng ở cổ họng. Em hay ợ chua và kem theo là đau đầu người mệt mỏi ạ. Bác sĩ cho em hỏi bị như thế là do dấu hiệu gì ạ, đó có phải là bị trào ngược dạ dày không? Nhờ bác sĩ tư vấn cho em. Em xin chân thành cảm ơn!",
+          "link": "",
+          "distance": 0.1034994125366211,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 53.61857843399048
+}

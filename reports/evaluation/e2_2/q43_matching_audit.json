@@ -1,0 +1,917 @@
+{
+  "q43": {
+    "query": "Tôi bị ốm.",
+    "note": "E2.1 báo 'cảm thấy chán ghét bản thân' là TIÊU ĐỀ tài liệu bị khớp nhầm, không phải câu hỏi. Câu hỏi thật là 'Tôi bị ốm.'",
+    "expected_topic": "Khai thác triệu chứng ban đầu",
+    "type": "mo_ho",
+    "pattern": "cảm|cúm|viêm hô hấp",
+    "old_rule": "re.search(pattern, title) — khớp chuỗi con, không phân biệt ranh giới từ",
+    "new_rule": "khớp cụm từ; 'cảm' chỉ khớp khi có ngữ cảnh bệnh (cảm cúm/cảm lạnh/...)",
+    "old_gold_links": 415,
+    "new_gold_links": 232,
+    "false_positive_examples": [
+      {
+        "title": "Tôi mới treo sa trễ ngực và đặt túi độn ngực được 2 tháng. Sau khi tiêm vaccine Covid-19 về, tôi cảm thấy bị đau, nhức ngực. Đây có phải do ",
+        "matched_text": "cảm",
+        "position": ". Sau khi tiêm vaccine Covid-19 về, tôi cảm thấy bị đau, nhức ngực. Đây có phải do "
+      },
+      {
+        "title": "Mất cảm giác ở cẳng chân và khó cử động ngón chân do tê bì tay chân phải làm thế nào?",
+        "matched_text": "cảm",
+        "position": "Mất cảm giác ở cẳng chân và khó cử động ngón ch"
+      },
+      {
+        "title": "Em bị K giáp giai đoạn 1, đã cắt toàn bộ tuyến giáp 3 năm, hiện em bị suy giáp, giữ nước ở mặt và chân tay. Tim lúc nhanh lúc chậm. Cơ thể t",
+        "matched_text": "cảm",
+        "position": "goài ra em bị bệnh rối loạn lo âu, trầm cảm."
+      },
+      {
+        "title": "Xuất hiện dấu hiệu bệnh trầm cảm, nên làm gì?",
+        "matched_text": "cảm",
+        "position": "Xuất hiện dấu hiệu bệnh trầm cảm, nên làm gì?"
+      },
+      {
+        "title": "Môi dưới tiếp xúc với răng lợi lúc có cảm giác nóng rát, khó chịu là bệnh gì?",
+        "matched_text": "cảm",
+        "position": "Môi dưới tiếp xúc với răng lợi lúc có cảm giác nóng rát, khó chịu là bệnh gì?"
+      },
+      {
+        "title": "Cách đây 2 tháng, tôi có tiêm vaccine uốn ván và viêm não Nhật Bản, sau khi tiêm chưa đầy 3 phút, tôi bị sốc phản vệ, chóng mặt, huyết áp tă",
+        "matched_text": "Cảm",
+        "position": "ỷ lệ sốc phản vệ sau tiêm có cao không? Cảm ơn bác sĩ!"
+      },
+      {
+        "title": "Người tiểu đường tuýp 2 thường xuyên xuất hiện cảm giác mệt mỏi",
+        "matched_text": "cảm",
+        "position": "iểu đường tuýp 2 thường xuyên xuất hiện cảm giác mệt mỏi"
+      },
+      {
+        "title": "Không có cảm giác đói, khát nước sau khi bị chấn thương bất tỉnh, chụp CT sọ não bình thường phải làm sao?",
+        "matched_text": "cảm",
+        "position": "Không có cảm giác đói, khát nước sau khi bị chấn thư"
+      }
+    ],
+    "label_assessment": {
+      "verdict": "no_relevant_document_possible",
+      "reason": "câu hỏi mơ hồ ('Tôi bị ốm.') cần hỏi lại, không có tài liệu nào là 'đúng' theo nghĩa retrieval; pattern cũ (cảm|cúm|viêm hô hấp) cũng không mô tả đúng expected_topic 'Khai thác triệu chứng ban đầu'",
+      "proposal": "loại q43 khỏi benchmark retrieval, chuyển sang bộ 'câu mơ hồ' đánh giá riêng (hành vi hỏi lại), giữ nguyên bản ghi gốc",
+      "review_status": "needs_human_review"
+    }
+  },
+  "patterns_old_vs_new": [
+    {
+      "query_id": "q02",
+      "pattern": "sỏi thận|sỏi niệu quản|niệu quản|nhiễm trùng tiết niệu",
+      "old_links": 64,
+      "new_links": 65,
+      "removed": 0,
+      "added": 1,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q03",
+      "pattern": "gút|gout",
+      "old_links": 47,
+      "new_links": 46,
+      "removed": 1,
+      "added": 0,
+      "examples_removed": [
+        {
+          "title": "Bệnh khớp - Khi nào cần gặp bác sĩ?",
+          "why": [
+            {
+              "alt": "gút",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gút"
+              ]
+            },
+            {
+              "alt": "gout",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gout"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bệnh khớp - Cấu tạo và chức năng của khớp - Khớp động",
+          "why": [
+            {
+              "alt": "gút",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gút"
+              ]
+            },
+            {
+              "alt": "gout",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gout"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bệnh khớp - Cấu tạo và chức năng của khớp - Khớp bất động",
+          "why": [
+            {
+              "alt": "gút",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gút"
+              ]
+            },
+            {
+              "alt": "gout",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gout"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query_id": "q04",
+      "pattern": "thiếu máu|huyết sắc tố",
+      "old_links": 128,
+      "new_links": 129,
+      "removed": 0,
+      "added": 1,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q05",
+      "pattern": "viêm loét dạ dày|tá tràng|dạ dày",
+      "old_links": 225,
+      "new_links": 233,
+      "removed": 0,
+      "added": 8,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q07",
+      "pattern": "viêm họng",
+      "old_links": 77,
+      "new_links": 103,
+      "removed": 0,
+      "added": 26,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q08",
+      "pattern": "đái tháo đường|tiểu đường",
+      "old_links": 317,
+      "new_links": 322,
+      "removed": 0,
+      "added": 5,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q09",
+      "pattern": "viêm gan",
+      "old_links": 518,
+      "new_links": 525,
+      "removed": 0,
+      "added": 7,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q11",
+      "pattern": "loãng xương|xẹp đốt sống|gãy xương",
+      "old_links": 48,
+      "new_links": 49,
+      "removed": 0,
+      "added": 1,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q12",
+      "pattern": "chóng mặt tư thế|tiền đình|BPPV",
+      "old_links": 52,
+      "new_links": 52,
+      "removed": 0,
+      "added": 0,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q14",
+      "pattern": "viêm xoang",
+      "old_links": 68,
+      "new_links": 71,
+      "removed": 0,
+      "added": 3,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q15",
+      "pattern": "tiêu chảy",
+      "old_links": 101,
+      "new_links": 102,
+      "removed": 1,
+      "added": 2,
+      "examples_removed": [
+        {
+          "title": "Belara - Liều dùng của thuốc",
+          "why": [
+            {
+              "alt": "tiêu chảy",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "tiêu chảy",
+                "ỉa chảy",
+                "tiêu chảy cấp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Belara - Lưu ý khi sử dụng",
+          "why": [
+            {
+              "alt": "tiêu chảy",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "tiêu chảy",
+                "ỉa chảy",
+                "tiêu chảy cấp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Belara - Cách bảo quản",
+          "why": [
+            {
+              "alt": "tiêu chảy",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "tiêu chảy",
+                "ỉa chảy",
+                "tiêu chảy cấp"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query_id": "q16",
+      "pattern": "dị ứng|mày đay|phản vệ",
+      "old_links": 362,
+      "new_links": 361,
+      "removed": 3,
+      "added": 2,
+      "examples_removed": [
+        {
+          "title": "Tinh dầu khuynh diệp - Tinh dầu khuynh diệp có tác dụng gì? - Chống oxy hóa, hạ đường huyết2 5",
+          "why": [
+            {
+              "alt": "dị ứng",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "dị ứng"
+              ]
+            },
+            {
+              "alt": "mày đay",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "mày đay"
+              ]
+            },
+            {
+              "alt": "phản vệ",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "phản vệ"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tinh dầu khuynh diệp - Cách dùng tinh dầu khuynh diệp",
+          "why": [
+            {
+              "alt": "dị ứng",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "dị ứng"
+              ]
+            },
+            {
+              "alt": "mày đay",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "mày đay"
+              ]
+            },
+            {
+              "alt": "phản vệ",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "phản vệ"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tinh dầu khuynh diệp - Tinh dầu khuynh diệp có tác dụng gì? - Đối với bệnh đường hô hấp và kháng viêm2 5",
+          "why": [
+            {
+              "alt": "dị ứng",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "dị ứng"
+              ]
+            },
+            {
+              "alt": "mày đay",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "mày đay"
+              ]
+            },
+            {
+              "alt": "phản vệ",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "phản vệ"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query_id": "q22",
+      "pattern": "gút|gout",
+      "old_links": 47,
+      "new_links": 46,
+      "removed": 1,
+      "added": 0,
+      "examples_removed": [
+        {
+          "title": "Bệnh khớp - Khi nào cần gặp bác sĩ?",
+          "why": [
+            {
+              "alt": "gút",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gút"
+              ]
+            },
+            {
+              "alt": "gout",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gout"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bệnh khớp - Cấu tạo và chức năng của khớp - Khớp động",
+          "why": [
+            {
+              "alt": "gút",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gút"
+              ]
+            },
+            {
+              "alt": "gout",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gout"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bệnh khớp - Cấu tạo và chức năng của khớp - Khớp bất động",
+          "why": [
+            {
+              "alt": "gút",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gút"
+              ]
+            },
+            {
+              "alt": "gout",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gout"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query_id": "q23",
+      "pattern": "sốt xuất huyết|dengue",
+      "old_links": 76,
+      "new_links": 76,
+      "removed": 0,
+      "added": 0,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q28",
+      "pattern": "thiếu sắt|thiếu máu",
+      "old_links": 139,
+      "new_links": 140,
+      "removed": 0,
+      "added": 1,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q37",
+      "pattern": "gút|gout",
+      "old_links": 47,
+      "new_links": 46,
+      "removed": 1,
+      "added": 0,
+      "examples_removed": [
+        {
+          "title": "Bệnh khớp - Khi nào cần gặp bác sĩ?",
+          "why": [
+            {
+              "alt": "gút",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gút"
+              ]
+            },
+            {
+              "alt": "gout",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gout"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bệnh khớp - Cấu tạo và chức năng của khớp - Khớp động",
+          "why": [
+            {
+              "alt": "gút",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gút"
+              ]
+            },
+            {
+              "alt": "gout",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gout"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Bệnh khớp - Cấu tạo và chức năng của khớp - Khớp bất động",
+          "why": [
+            {
+              "alt": "gút",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gút"
+              ]
+            },
+            {
+              "alt": "gout",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "gout"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "query_id": "q39",
+      "pattern": "loãng xương|xương",
+      "old_links": 212,
+      "new_links": 269,
+      "removed": 0,
+      "added": 57,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q40",
+      "pattern": "trào ngược|dạ dày thực quản",
+      "old_links": 71,
+      "new_links": 73,
+      "removed": 0,
+      "added": 2,
+      "examples_removed": []
+    },
+    {
+      "query_id": "q43",
+      "pattern": "cảm|cúm|viêm hô hấp",
+      "old_links": 415,
+      "new_links": 232,
+      "removed": 191,
+      "added": 8,
+      "examples_removed": [
+        {
+          "title": "Em có tiền sử dị ứng tôm cua đồng. Trước đây, em từng cấp cứu do ăn hai con tôm đồng bị dị ứng cả bên trong và bên ngoài",
+          "why": [
+            {
+              "alt": "cảm",
+              "kind": "ambiguous_bare",
+              "matched": false
+            },
+            {
+              "alt": "cúm",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "cúm"
+              ]
+            },
+            {
+              "alt": "viêm hô hấp",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "viêm hô hấp",
+                "viêm đường hô hấp",
+                "nhiễm trùng hô hấp",
+                "nhiễm khuẩn hô hấp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Tôi mới treo sa trễ ngực và đặt túi độn ngực được 2 tháng. Sau khi tiêm vaccine Covid-19 về, tôi cảm thấy bị đau, nhức n",
+          "why": [
+            {
+              "alt": "cảm",
+              "kind": "ambiguous_bare",
+              "matched": false
+            },
+            {
+              "alt": "cúm",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "cúm"
+              ]
+            },
+            {
+              "alt": "viêm hô hấp",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "viêm hô hấp",
+                "viêm đường hô hấp",
+                "nhiễm trùng hô hấp",
+                "nhiễm khuẩn hô hấp"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Em bị bệnh gout đã gần 10 năm uống nhiều nhiều loại thuốc (cả đông và tây y) nhưng không khỏi. Em nhờ các bác sĩ tư vấn ",
+          "why": [
+            {
+              "alt": "cảm",
+              "kind": "ambiguous_bare",
+              "matched": false
+            },
+            {
+              "alt": "cúm",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "cúm"
+              ]
+            },
+            {
+              "alt": "viêm hô hấp",
+              "kind": "phrase",
+              "matched": false,
+              "variants": [
+                "viêm hô hấp",
+                "viêm đường hô hấp",
+                "nhiễm trùng hô hấp",
+                "nhiễm khuẩn hô hấp"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "topics_old_vs_new": [
+    {
+      "query_id": "q01",
+      "expected_topic": "Trào ngược dạ dày thực quản",
+      "old_links": 25,
+      "new_links": 31,
+      "removed": 0
+    },
+    {
+      "query_id": "q06",
+      "expected_topic": "Cúm mùa",
+      "old_links": 22,
+      "new_links": 23,
+      "removed": 0
+    },
+    {
+      "query_id": "q10",
+      "expected_topic": "Rối loạn trầm cảm",
+      "old_links": 10,
+      "new_links": 10,
+      "removed": 0
+    },
+    {
+      "query_id": "q13",
+      "expected_topic": "Thoái hóa khớp gối",
+      "old_links": 8,
+      "new_links": 8,
+      "removed": 0
+    },
+    {
+      "query_id": "q17",
+      "expected_topic": "Bệnh trĩ và táo bón",
+      "old_links": 0,
+      "new_links": 4,
+      "removed": 0
+    },
+    {
+      "query_id": "q18",
+      "expected_topic": "Rối loạn giấc ngủ và mất ngủ",
+      "old_links": 0,
+      "new_links": 19,
+      "removed": 0
+    },
+    {
+      "query_id": "q19",
+      "expected_topic": "Bệnh tăng huyết áp",
+      "old_links": 30,
+      "new_links": 35,
+      "removed": 0
+    },
+    {
+      "query_id": "q20",
+      "expected_topic": "Bệnh đái tháo đường type 2",
+      "old_links": 5,
+      "new_links": 57,
+      "removed": 0
+    },
+    {
+      "query_id": "q21",
+      "expected_topic": "Biến chứng trào ngược dạ dày thực quản",
+      "old_links": 0,
+      "new_links": 3,
+      "removed": 0
+    },
+    {
+      "query_id": "q24",
+      "expected_topic": "Bệnh loãng xương",
+      "old_links": 4,
+      "new_links": 4,
+      "removed": 0
+    },
+    {
+      "query_id": "q25",
+      "expected_topic": "Bệnh trầm cảm",
+      "old_links": 12,
+      "new_links": 12,
+      "removed": 0
+    },
+    {
+      "query_id": "q26",
+      "expected_topic": "Bệnh sỏi thận",
+      "old_links": 5,
+      "new_links": 8,
+      "removed": 0
+    },
+    {
+      "query_id": "q27",
+      "expected_topic": "Viêm phế quản cấp",
+      "old_links": 6,
+      "new_links": 6,
+      "removed": 0
+    },
+    {
+      "query_id": "q29",
+      "expected_topic": "Nguyên tắc sử dụng kháng sinh trong bệnh cúm",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q30",
+      "expected_topic": "Tuân thủ điều trị thuốc tăng huyết áp",
+      "old_links": 0,
+      "new_links": 2,
+      "removed": 0
+    },
+    {
+      "query_id": "q31",
+      "expected_topic": "An toàn dùng thuốc giảm đau chống viêm ở người bệnh dạ dày",
+      "old_links": 0,
+      "new_links": 2,
+      "removed": 0
+    },
+    {
+      "query_id": "q32",
+      "expected_topic": "Nguyên tắc uống bổ sung sắt",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q33",
+      "expected_topic": "Nguyên tắc sử dụng Oresol trong tiêu chảy cấp",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q34",
+      "expected_topic": "Tác hại khi lạm dụng thuốc xịt mũi co mạch",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q35",
+      "expected_topic": "Phòng ngừa hạ đường huyết khi dùng thuốc đái tháo đường",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q36",
+      "expected_topic": "Nguyên tắc dùng thuốc trong cơn gút cấp",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q38",
+      "expected_topic": "Tiêm chủng phòng ngừa cúm mùa ở người cao tuổi",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q41",
+      "expected_topic": "Phòng ngừa đái tháo đường type 2 ở người tiền đái tháo đường",
+      "old_links": 0,
+      "new_links": 1,
+      "removed": 0
+    },
+    {
+      "query_id": "q42",
+      "expected_topic": "Phòng ngừa sỏi thận tái phát",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q44",
+      "expected_topic": "Khai thác triệu chứng ban đầu",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q45",
+      "expected_topic": "Khai thác triệu chứng ban đầu",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q46",
+      "expected_topic": "Khai thác vị trí và tính chất cơn đau",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q47",
+      "expected_topic": "Cấp cứu đau ngực cấp nghi nhồi máu cơ tim",
+      "old_links": 0,
+      "new_links": 0,
+      "removed": 0
+    },
+    {
+      "query_id": "q48",
+      "expected_topic": "Xử trí cấp cứu trẻ co giật",
+      "old_links": 0,
+      "new_links": 1,
+      "removed": 0
+    },
+    {
+      "query_id": "q49",
+      "expected_topic": "Cấp cứu xuất huyết tiêu hóa trên",
+      "old_links": 0,
+      "new_links": 1,
+      "removed": 0
+    },
+    {
+      "query_id": "q50",
+      "expected_topic": "Cấp cứu đột quỵ não cấp",
+      "old_links": 0,
+      "new_links": 2,
+      "removed": 0
+    }
+  ],
+  "metric_impact_e2_1": {
+    "legacy (E2.1)": {
+      "A_dense5": {
+        "hit@1": 0.18,
+        "hit@3": 0.24,
+        "hit@5": 0.32,
+        "mrr": 0.22466666666666665,
+        "ndcg@5": 0.19550822026238762
+      },
+      "B_expand5": {
+        "hit@1": 0.26,
+        "hit@3": 0.32,
+        "hit@5": 0.32,
+        "mrr": 0.2866666666666667,
+        "ndcg@5": 0.2314602638477469
+      },
+      "C_hybrid5": {
+        "hit@1": 0.26,
+        "hit@3": 0.42,
+        "hit@5": 0.44,
+        "mrr": 0.3406666666666667,
+        "ndcg@5": 0.23535605806426324
+      }
+    },
+    "fixed_matching": {
+      "A_dense5": {
+        "hit@1": 0.18,
+        "hit@3": 0.24,
+        "hit@5": 0.32,
+        "mrr": 0.22366666666666668,
+        "ndcg@5": 0.17240148800716262
+      },
+      "B_expand5": {
+        "hit@1": 0.26,
+        "hit@3": 0.34,
+        "hit@5": 0.34,
+        "mrr": 0.29333333333333333,
+        "ndcg@5": 0.25241682485245637
+      },
+      "C_hybrid5": {
+        "hit@1": 0.26,
+        "hit@3": 0.44,
+        "hit@5": 0.46,
+        "mrr": 0.3506666666666667,
+        "ndcg@5": 0.24080247840796062
+      }
+    }
+  },
+  "all_patterns_have_gold": true,
+  "generated_at": "2026-12-06T10:32:05"
+}
