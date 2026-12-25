@@ -286,7 +286,10 @@ def chat(request: ChatRequest) -> StreamingResponse:
         if not known[provider]["ready"]:
             raise HTTPException(
                 status_code=400,
-                detail=f"{known[provider]['label']} chưa sẵn sàng: cần GEMINI_API_KEY trong .env.",
+                detail=(f"{known[provider]['label']} chưa sẵn sàng: cần "
+                        f"GEMINI_API_KEY trong .env." if provider == "gemini"
+                        else f"{known[provider]['label']} chưa sẵn sàng: "
+                             "không kết nối được Ollama hoặc chưa có model."),
             )
 
     try:

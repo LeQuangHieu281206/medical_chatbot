@@ -18,11 +18,17 @@ services:
     ports:
       - "8000:8000"
     environment:
-      # Gọi Ollama trên Windows host (Docker Desktop mở sẵn host.docker.internal)
-      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
-      OLLAMA_HOST: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434}
+      # Gọi Ollama trong container `ollama` (bật bằng --profile ollama)
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://ollama:11434}
+      OLLAMA_HOST: ${OLLAMA_BASE_URL:-http://ollama:11434}
+      LLM_PROVIDER: ${LLM_PROVIDER:-ollama}
       OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3.5:4b}
-      LLM_PROVIDER: ollama
+      # API bên thứ ba (OpenAI-compatible), lấy từ .env cạnh docker-compose.yml
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_BASE_URL: ${GEMINI_BASE_URL:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-}
+      GEMINI_MODEL_FAST: ${GEMINI_MODEL_FAST:-}
+      GEMINI_THINKING: ${GEMINI_THINKING:-off}
       # Đường dẫn trong container (khớp volume bên dưới)
       NER_MODEL_PATH: /app/models/ner_model
       CHROMA_DB_PATH: /app/app/db/chroma_db
@@ -49,6 +55,37 @@ services:
       retries: 3
     restart: "no"
 
+  ollama:
+    # Tuỳ chọn: docker compose --profile ollama up -d ollama
+    # Tắt: docker compose --profile ollama stop ollama (backend vẫn chạy)
+    image: ollama/ollama:latest
+    container_name: medbot-ollama
+    profiles: ["ollama"]
+    expose:
+      - "11434"
+    environment:
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3.5:4b}
+      OLLAMA_KEEP_ALIVE: ${KEEP_ALIVE:-30m}
+    volumes:
+      # Mặc định volume riêng; có thể trỏ vào bộ model Ollama sẵn có trên máy,
+      # vd OLLAMA_MODELS_DIR=/usr/share/ollama/.ollama/models trong .env
+      - ${OLLAMA_MODELS_DIR:-ollama-models}:/root/.ollama/models
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        ollama serve &
+        pid=$$!
+        until ollama list >/dev/null 2>&1; do sleep 1; done
+        ollama show "$$OLLAMA_MODEL" >/dev/null 2>&1 || ollama pull "$$OLLAMA_MODEL"
+        wait $$pid
+    healthcheck:
+      test: ["CMD-SHELL", "ollama show $$OLLAMA_MODEL >/dev/null 2>&1"]
+      interval: 30s
+      timeout: 5s
+      start_period: 120s
+      retries: 3
+    restart: "no"
+
   frontend:
     build:
       context: ./frontend
@@ -67,3 +104,4 @@ services:
 
 volumes:
   hf-cache:
+  ollama-models:

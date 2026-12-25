@@ -105,7 +105,16 @@ docker run --rm curlimages/curl -s http://host.docker.internal:11434/api/tags
 docker compose up --build
 ```
 
-Lần đầu: build 2 ảnh ~8–12 phút; backend tải model embedding `e5-small` (~470 MB, cần internet).
+Ollama trong Docker là tuỳ chọn (profile `ollama`); backend vẫn chạy nếu không bật:
+
+```powershell
+docker compose --profile ollama up -d ollama   # bật Qwen trong Docker
+docker compose stop ollama                     # tắt Qwen, backend không bị ảnh hưởng
+```
+
+Lần đầu: build ảnh ~8–12 phút; backend tải model embedding `e5-small` (~470 MB, cần internet).
+Muốn dùng lại bộ model Ollama sẵn có trên máy thay vì tải, đặt
+`OLLAMA_MODELS_DIR=/usr/share/ollama/.ollama/models` trong `.env` (hoặc trỏ vào thư mục model của bạn).
 
 **6. Mở giao diện**
 

@@ -38,6 +38,21 @@ def main() -> int:
         print("  4. Chạy lại script này")
         return 1
 
+    if llm.GEMINI_BASE_URL:
+        import httpx
+        try:
+            resp = httpx.get(llm._compat_url("/models"),
+                             headers={"Authorization": f"Bearer {llm.GEMINI_KEY}"},
+                             timeout=20.0)
+            resp.raise_for_status()
+            items = resp.json().get("data", [])
+        except Exception as exc:                  # noqa: BLE001
+            print(f"Không lấy được danh sách model: {type(exc).__name__}: {exc}")
+            return 1
+        for m in sorted((m.get("id", "") for m in items if m.get("id"))):
+            print(m)
+        return 0
+
     client = llm._gemini_client_get()
     try:
         models = list(client.models.list())

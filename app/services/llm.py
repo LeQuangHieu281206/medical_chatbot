@@ -27,11 +27,15 @@ của pipeline không cần biết đang chạy model nào:
 from __future__ import annotations
 
 import itertools
+import json
 import os
 import re
 import time
 from pathlib import Path
 from typing import Iterator
+from urllib.parse import urlsplit
+
+import httpx
 
 # Địa chỉ Ollama: chấp nhận OLLAMA_BASE_URL (Docker/Windows host) hoặc
 # OLLAMA_HOST (tên chuẩn của ollama-python). Phải đặt TRƯỚC `import ollama` vì
@@ -83,6 +87,9 @@ PROVIDER = _env("LLM_PROVIDER", "ollama").strip().lower()
 OLLAMA_MODEL = _env("OLLAMA_MODEL", "qwen3.5:4b")
 GEMINI_MODEL = _env("GEMINI_MODEL", "gemini-3.5-flash")
 GEMINI_KEY = (os.getenv("GEMINI_API_KEY") or os.getenv("GOOGLE_API_KEY") or "").strip()
+# Nếu đặt (vd https://api.shopdonk.com/v1), gọi endpoint OpenAI-compatible thay
+# cho SDK Google — dùng cho API key mua qua bên thứ ba.
+GEMINI_BASE_URL = _env("GEMINI_BASE_URL", "").rstrip("/")
 # Model rẻ/nhanh cho việc phân loại YES/NO (chỉ cần 8 token), tách khỏi model sinh
 # câu trả lời để bộ lọc không kéo độ trễ và chi phí của model lớn.
 GEMINI_MODEL_FAST = _env("GEMINI_MODEL_FAST", "gemini-3.5-flash-lite")
@@ -126,7 +133,7 @@ def available_providers() -> list:
             "id": "ollama",
             "label": f"Qwen · {OLLAMA_MODEL}",
             "model": OLLAMA_MODEL,
-            "ready": True,
+            "ready": ollama_ready(),
             "note": "Chạy trên máy, câu hỏi không rời khỏi máy.",
         },
         {
@@ -134,7 +141,9 @@ def available_providers() -> list:
             "label": f"Gemini · {GEMINI_MODEL}",
             "model": GEMINI_MODEL,
             "ready": gemini_ready(),
-            "note": "Cần mạng; nội dung câu hỏi được gửi tới Google.",
+            "note": ("Dịch vụ bên thứ ba; câu hỏi được gửi ra ngoài."
+                     if GEMINI_BASE_URL else
+                     "Cần mạng; nội dung câu hỏi được gửi tới Google."),
         },
     ]
 
@@ -155,6 +164,21 @@ def chain_for(provider: str | None) -> list:
 def ollama_endpoint() -> str:
     """Địa chỉ Ollama đang dùng (để báo lỗi cho người dùng cuối)."""
     return _env("OLLAMA_BASE_URL", _env("OLLAMA_HOST", "http://127.0.0.1:11434"))
+
+
+def ollama_ready() -> bool:
+    """Ollama sống và đã có đúng model Qwen cần dùng chưa."""
+    base = ollama_endpoint().rstrip("/")
+    if "://" not in base:
+        base = f"http://{base}"
+    try:
+        resp = httpx.get(f"{base}/api/tags", timeout=0.8)
+        if resp.status_code != 200:
+            return False
+        models = resp.json().get("models") or []
+        return any(m.get("name") == OLLAMA_MODEL for m in models)
+    except (httpx.HTTPError, ValueError):
+        return False
 
 
 def ollama_hint(exc: Exception) -> str:
@@ -231,6 +255,90 @@ def _ollama_stream(messages, temperature, max_tokens, num_ctx, model=None):
 
 # ---------------------------------------------------------------- Gemini
 
+def _compat_headers() -> dict:
+    return {"Authorization": f"Bearer {GEMINI_KEY}",
+            "Content-Type": "application/json"}
+
+
+def _compat_url(path: str) -> str:
+    """Base URL kiểu gốc (https://host) hoặc đã có /v1 đều dùng được."""
+    base = GEMINI_BASE_URL.rstrip("/")
+    if urlsplit(base).path in ("", "/"):
+        base += "/v1"
+    return f"{base}{path}"
+
+
+def _compat_chat(messages, temperature, max_tokens, model=None) -> str:
+    name = model or GEMINI_MODEL
+    url = _compat_url("/chat/completions")
+    payload = {"model": name, "messages": messages,
+               "temperature": temperature, "max_tokens": max_tokens}
+    try:
+        with httpx.Client(timeout=httpx.Timeout(120.0, connect=10.0)) as client:
+            resp = client.post(url, headers=_compat_headers(), json=payload)
+    except httpx.HTTPError as exc:
+        raise RuntimeError(f"Không kết nối được API bên thứ ba tại {GEMINI_BASE_URL}: {exc}") from exc
+    if resp.status_code >= 400:
+        raise RuntimeError(f"API bên thứ ba trả lỗi HTTP {resp.status_code}: "
+                           f"{resp.text[:300]}")
+    data = resp.json()
+    try:
+        text = (data["choices"][0]["message"].get("content") or "").strip()
+    except (KeyError, IndexError, TypeError) as exc:
+        raise RuntimeError(f"Phản hồi API bên thứ ba không hợp lệ: {str(data)[:300]}") from exc
+    if not text:
+        raise RuntimeError(f"{name} trả về rỗng.")
+    return text
+
+
+def _compat_stream(messages, temperature, max_tokens, model=None):
+    name = model or GEMINI_MODEL
+    url = _compat_url("/chat/completions")
+    payload = {"model": name, "messages": messages,
+               "temperature": temperature, "max_tokens": max_tokens, "stream": True}
+    t0 = time.perf_counter()
+    ttft = None
+    usage = {}
+    try:
+        with httpx.Client(timeout=httpx.Timeout(180.0, connect=10.0)) as client:
+            with client.stream("POST", url, headers=_compat_headers(), json=payload) as resp:
+                if resp.status_code >= 400:
+                    body = resp.read().decode("utf-8", "replace")[:300]
+                    raise RuntimeError(f"API bên thứ ba trả lỗi HTTP {resp.status_code}: {body}")
+                for line in resp.iter_lines():
+                    if not line.startswith("data:"):
+                        continue
+                    raw = line[5:].strip()
+                    if raw == "[DONE]":
+                        break
+                    try:
+                        obj = json.loads(raw)
+                    except json.JSONDecodeError:
+                        continue
+                    if obj.get("usage"):
+                        usage = obj["usage"]
+                    choices = obj.get("choices") or []
+                    if not choices:
+                        continue
+                    piece = (choices[0].get("delta") or {}).get("content")
+                    if piece:
+                        if ttft is None:
+                            ttft = time.perf_counter() - t0
+                        yield "token", piece
+    except httpx.HTTPError as exc:
+        raise RuntimeError(f"Không kết nối được API bên thứ ba tại {GEMINI_BASE_URL}: {exc}") from exc
+    yield "stats", {
+        "prompt_tokens": usage.get("prompt_tokens"),
+        "gen_tokens": usage.get("completion_tokens"),
+        "prompt_s": None,
+        "gen_s": round(time.perf_counter() - t0, 1),
+        "model": name,
+        "provider": "gemini",
+        "ttft_s": round(ttft, 2) if ttft is not None else None,
+        "total_s": round(time.perf_counter() - t0, 1),
+    }
+
+
 def _gemini_client_get():
     global _gemini_client
     if not GEMINI_KEY:
@@ -305,6 +413,8 @@ def _gemini_payload(messages, temperature, max_tokens, model=None):
 
 
 def _gemini_chat(messages, temperature, max_tokens, num_ctx=None, model=None) -> str:
+    if GEMINI_BASE_URL:
+        return _compat_chat(messages, temperature, max_tokens, model)
     client = _gemini_client_get()
     name = model or GEMINI_MODEL
     for attempt in (0, 1):
@@ -327,6 +437,9 @@ def _gemini_chat(messages, temperature, max_tokens, num_ctx=None, model=None) ->
 
 
 def _gemini_stream(messages, temperature, max_tokens, num_ctx=None, model=None):
+    if GEMINI_BASE_URL:
+        yield from _compat_stream(messages, temperature, max_tokens, model)
+        return
     client = _gemini_client_get()
     name = model or GEMINI_MODEL
     t0 = time.perf_counter()
