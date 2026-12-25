@@ -35,12 +35,10 @@ cd frontend && npm install && npm run dev
 Bước 1 cần `data/processed/kb_merged_v3.jsonl` (sinh từ `scripts/build_kb_merged.py`
 trên dữ liệu nguồn trong `data/raw/`). Bước 2 tự tải ViMedAQA từ HuggingFace
 
-> **Script nạp cũ đã ngừng dùng.** `app/services/ingest.py` và
-> `app/services/ingest_kb_v2.py` xoá collection đích trước khi nhúng lại (không
-> staging, không rollback). Cả hai giờ từ chối chạy nếu thiếu `--force-legacy`,
-> và luôn từ chối khi collection đích đang là collection runtime. Đừng dùng
-> chúng cho KB thật; quy trình đúng là `ingest_kb.py` / `ingest_vimedaqa.py`
-> như trên.
+> **Script nạp cũ đã được xoá.** `app/services/ingest.py` và
+> `app/services/ingest_kb_v2.py` (xoá collection đích trước khi nhúng lại,
+> không staging, không rollback) đã bị xoá khỏi repo. Quy trình đúng là
+> `ingest_kb.py` / `ingest_vimedaqa.py` như trên.
 
 ## Nếu đổi model nhúng (embedding)
 

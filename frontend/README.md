@@ -40,8 +40,7 @@ src/
       chat-sidebar.tsx      # lịch sử, cuộc trò chuyện mới, chế độ kỹ thuật
       chat-header.tsx
       empty-state.tsx       # màn hình bắt đầu + câu hỏi gợi ý
-      message-bubble.tsx    # tin nhắn, markdown, thực thể, nguồn
-      source-list.tsx
+      message-bubble.tsx    # tin nhắn, markdown, thực thể
       entity-chips.tsx
       composer.tsx          # ô nhập, Enter/Shift+Enter, nút dừng
     ui/brand-mark.tsx

@@ -14,11 +14,9 @@ share_kb/
 artifacts/
 graphify-out/
 .zcode/
-training/
 models/
 data/
 app/db/chroma_db/
-app/db/chroma_db.bak/
 # app/db/embed_model.txt được giữ lại: kb_store dùng để phát hiện lệch model embedding
 
 # Rác build / cache

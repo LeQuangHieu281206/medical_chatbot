@@ -5,8 +5,7 @@ chủ đề và truy xuất, ghi `timings["chuan_hoa"]`, và trả `normalized` 
 `meta`. Kiểm tra: `grep -c "self.normalizer" app/services/pipeline.py` > 0.
 
 Guard hiện tại: nếu `pipeline.py` đã có `self.normalizer` thì in "đã được vá" và
-không làm gì. Script tự sao lưu `.py.bak` trước khi ghi. Đề xuất chuyển về
-`scripts/oneoff/` khi được duyệt.
+không làm gì. Script tự sao lưu `.py.bak` trước khi ghi. Đã chuyển về `scripts/oneoff/`.
 """
 import py_compile
 import shutil

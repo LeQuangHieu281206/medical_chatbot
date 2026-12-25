@@ -113,7 +113,7 @@ Lần đầu: build 2 ảnh ~8–12 phút; backend tải model embedding `e5-sma
 - Kiểm tra backend: <http://localhost:8000/health> và <http://localhost:8000/ready>
 
 Lần đầu `/ready` có thể mất 1–2 phút (nạp NER + embedding). Chi tiết từng bước và bảng lỗi:
-[`HUONG_DAN_DOCKER_WINDOWS.md`](HUONG_DAN_DOCKER_WINDOWS.md).
+[`HUONG_DAN_DOCKER_WINDOWS.md`](docs/HUONG_DAN_DOCKER_WINDOWS.md).
 
 ## Kiến trúc
 
@@ -197,9 +197,6 @@ sẵn, xem [`share_kb/README.md`](share_kb/README.md) (gói này chỉ để loc
 
 - `--append`: sao KB đang chạy sang staging rồi thêm dữ liệu mới (vẫn rollback được).
 - Activate xong phải **khởi động lại server** để đọc con trỏ mới.
-- Hai script cũ `app/services/ingest.py` và `app/services/ingest_kb_v2.py` **không dùng nữa**
-  (chúng xoá collection trước khi nhúng); chỉ chạy khi có cờ `--force-legacy` và luôn từ chối
-  nếu collection đích đang được dùng.
 - Chi tiết dữ liệu/nguồn: [`data/DATA_CONTRACT.md`](data/DATA_CONTRACT.md).
 
 ## Kiểm tra chất lượng
@@ -207,7 +204,7 @@ sẵn, xem [`share_kb/README.md`](share_kb/README.md) (gói này chỉ để loc
 ```bash
 ./scripts/check.sh                        # 7 bước: compileall → unit test → validate data
                                           # → red-flag regression → frontend lint/tsc/test
-.venv/bin/python -m unittest discover -s tests/unit      # 284 test
+.venv/bin/python -m unittest discover -s tests/unit      # 274 test
 node --test tests/frontend/*.test.mjs                    # 15 test frontend
 ```
 
@@ -260,13 +257,13 @@ Cách chấm, cách chạy lại và giới hạn: [`reports/evaluation/e2_2/REA
 | `port is already allocated` | cổng 3000/8000 đang bận | đổi `ports` trong `docker-compose.yml` |
 | Trả lời rất chậm | chạy CPU | bình thường; hoặc `OLLAMA_MODEL=qwen3.5:2b` |
 
-Chi tiết đầy đủ: [`HUONG_DAN_DOCKER_WINDOWS.md`](HUONG_DAN_DOCKER_WINDOWS.md).
+Chi tiết đầy đủ: [`HUONG_DAN_DOCKER_WINDOWS.md`](docs/HUONG_DAN_DOCKER_WINDOWS.md).
 
 ## Tài liệu chi tiết
 
 | Tài liệu | Nội dung |
 |---|---|
-| [`HUONG_DAN_DOCKER_WINDOWS.md`](HUONG_DAN_DOCKER_WINDOWS.md) | Cài Docker/Ollama trên Windows, xử lý lỗi |
+| [`HUONG_DAN_DOCKER_WINDOWS.md`](docs/HUONG_DAN_DOCKER_WINDOWS.md) | Cài Docker/Ollama trên Windows, xử lý lỗi |
 | [`docs/trien_khai_may_moi.md`](docs/trien_khai_may_moi.md) | Triển khai máy mới, biến môi trường, nạp KB |
 | [`docs/windows.md`](docs/windows.md) | Ghi chú chạy trực tiếp trên Windows (không Docker) |
 | [`data/DATA_CONTRACT.md`](data/DATA_CONTRACT.md) | Hợp đồng dữ liệu, nguồn, quy trình thêm dữ liệu |
@@ -274,7 +271,7 @@ Chi tiết đầy đủ: [`HUONG_DAN_DOCKER_WINDOWS.md`](HUONG_DAN_DOCKER_WINDOW
 | [`reports/evaluation/BAO_CAO_E1_E2_20261206.md`](reports/evaluation/BAO_CAO_E1_E2_20261206.md) | Báo cáo audit kho + benchmark E2 |
 | [`reports/retrieval_e2_1_equal_quota.md`](reports/retrieval_e2_1_equal_quota.md) | Phân tích E2.1 (quota đều, ảnh hưởng thứ tự encyc-first) |
 | [`reports/evaluation/e2_2/README.md`](reports/evaluation/e2_2/README.md) | Quy trình E2.2 + cách chạy lại đánh giá |
-| [`reports/cleanup_review_20261206.md`](reports/cleanup_review_20261206.md) | Rà soát dọn dẹp repo (mức an toàn khi xoá) |
+| [`reports/cleanup/cleanup_review_20261206.md`](reports/cleanup/cleanup_review_20261206.md) | Rà soát dọn dẹp repo (mức an toàn khi xoá) |
 
 ## Cấu trúc thư mục
 
@@ -284,9 +281,15 @@ app/services/pipeline.py  Luồng trả lời: chuẩn hoá → lọc chủ đ�
 app/services/             kb_store, hybrid, topic_filter, red_flags, ors, llm, ner, grounding…
 frontend/                 Giao diện Next.js (route handler proxy sang backend)
 scripts/check.sh          7 bước kiểm tra (compile, unit, validate, red-flag, frontend)
-tests/unit/               284 unit test (không cần model)
+scripts/data_prep/        Tiền xử lý dữ liệu NER/KB (prepare_ner, prepare_data)
+scripts/oneoff/           Script vá một lần (đã áp dụng, không chạy lại)
+scripts/charts/           Vẽ biểu đồ đánh giá (Colab/local)
+tests/unit/               274 unit test (không cần model)
 tests/frontend/           15 test frontend (node --test)
+tests/                    Công cụ đo thủ công đánh số + fixtures
 reports/                  Báo cáo E1/E2/E2.1/E2.2 + công cụ đánh giá
+reports/cleanup/          Biên bản các đợt dọn dẹp repo
+docs/                     Tài liệu triển khai, thiết kế, hướng dẫn Windows/Docker
 Dockerfile.backend        Ảnh backend FastAPI
 frontend/Dockerfile       Ảnh giao diện Next.js
 docker-compose.yml        backend (:8000) + frontend (:3000)

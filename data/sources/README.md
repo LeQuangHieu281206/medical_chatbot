@@ -27,7 +27,7 @@ bảo vệ từ đã đúng, KHÔNG được ép thay một chiều.
 
 | Thư mục | Nội dung |
 |---|---|
-| `data/corpus/` | 300.000 câu thật (fineweb-2 + Wikipedia), sinh bằng `build_vietnamese_corpus.py`. **Đây là nguồn dựng lexicon.** |
+| `data/corpus/` | 300.000 câu thật (fineweb-2 + Wikipedia), sinh bằng `scripts/build_vietnamese_corpus.py`. **Đây là nguồn dựng lexicon.** |
 | `corpus_mau/` | 300.000 dòng do nguồn khác cấp. Văn bản mẫu lặp: 45.205 từ duy nhất ở bộ thật so với rất thấp ở đây; nhiều từ thông dụng có tần suất 0 (`mười`, `im`, `top`). **Không dùng** — giữ để tham chiếu, xoá được nếu không cần: `rm -rf data/sources/corpus_mau`. |
 
 ## Ghi chú khi cập nhật dữ liệu

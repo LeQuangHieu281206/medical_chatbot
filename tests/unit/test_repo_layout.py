@@ -37,7 +37,10 @@ class ReadmeTest(unittest.TestCase):
         self.assertIn("ingest_kb.py", self.text)
         self.assertNotIn("python app/services/ingest.py", self.text)
         self.assertNotIn("python app/services/ingest_kb_v2.py", self.text)
-        self.assertIn("--force-legacy", self.text)
+        self.assertNotIn("--force-legacy", self.text)
+        # Hai script nạp cũ đã bị xoá khỏi repo.
+        self.assertFalse((ROOT / "app" / "services" / "ingest.py").exists())
+        self.assertFalse((ROOT / "app" / "services" / "ingest_kb_v2.py").exists())
 
     def test_lien_ket_toi_tai_lieu_chi_tiet(self):
         for link in ("data/DATA_CONTRACT.md", "docs/trien_khai_may_moi.md",

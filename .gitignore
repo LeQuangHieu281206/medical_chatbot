@@ -5,13 +5,11 @@ __pycache__/
 venv/
 
 # Du lieu lon va model — khong dua vao git vi GitHub chan file >100 MB.
-# Phan nay duoc phan phoi qua file medical_chatbot_windows.zip o muc Releases
-# (tao bang scripts/pack_windows.sh).
+# Phan nay duoc phan phoi qua asset part1/part2 o muc GitHub Releases.
 models/
 data/raw/
 data/processed/
 app/db/chroma_db/
-app/db/chroma_db.bak/
 *.zip
 
 # Model da chon tren may cuc bo (do scripts/chon_model.ps1 ghi)
@@ -25,7 +23,7 @@ Thumbs.db
 # graphify (knowledge graph artifacts)
 graphify-out/
 
-# Corpus tho (lon, dung lai duoc bang build_vietnamese_corpus.py)
+# Corpus tho (lon, dung lai duoc bang scripts/build_vietnamese_corpus.py)
 data/corpus/
 data/sources/corpus_mau/
 

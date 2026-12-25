@@ -5,7 +5,6 @@ import remarkGfm from "remark-gfm";
 import { Children } from "react";
 import type { ReactNode } from "react";
 import { BotAvatar } from "bot-avatars";
-import { SourceList } from "./source-list";
 import type { ChatMessage } from "@/lib/types";
 import { cn } from "@/lib/cn";
 import { linkLabel } from "@/lib/hide-links";
@@ -113,10 +112,6 @@ export function MessageBubble({
             Câu trả lời bị gián đoạn khi tải lại trang. Hỏi lại để nhận câu trả
             lời đầy đủ.
           </p>
-        )}
-
-        {message.sources && message.sources.length > 0 && (
-          <SourceList sources={message.sources} />
         )}
       </div>
     </article>

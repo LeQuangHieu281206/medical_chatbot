@@ -6,8 +6,7 @@ quyết định, bằng `QueryNormalizer._ambiguous()`.
 Hiện trạng: logic này đã được thay bằng `QueryNormalizer._shadowed()` (so tần
 suất âm tiết thật, xử lý cả viết tắt y tế nhiều từ) nên `_ambiguous` không còn
 trong `normalizer.py`. Vì vậy guard của script không khớp nữa: chạy lại sẽ in
-"Điểm neo ... khớp 0 lần" và thoát 1 **trước khi sửa gì**. Đề xuất chuyển về
-`scripts/oneoff/` khi được duyệt.
+"Điểm neo ... khớp 0 lần" và thoát 1 **trước khi sửa gì**. Đã chuyển về `scripts/oneoff/`.
 """
 import py_compile
 import shutil

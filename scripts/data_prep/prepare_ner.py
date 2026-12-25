@@ -2,7 +2,7 @@
 
 Chạy trực tiếp:
 
-    .venv/bin/python app/services/prepare_ner.py
+    .venv/bin/python scripts/data_prep/prepare_ner.py
 
 Trước đây phần thân nằm ở cấp module nên chỉ cần `import` là ghi đè
 `data/processed/ner_*.jsonl`; giờ nó chỉ chạy khi gọi trực tiếp.
