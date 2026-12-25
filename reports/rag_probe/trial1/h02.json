@@ -1,0 +1,131 @@
+{
+  "id": "h02",
+  "group": "common",
+  "question": "Bố tôi tự đo huyết áp ở nhà, nên ngồi thế nào khi đo?",
+  "expect": "Trả lời về tư thế có căn cứ",
+  "docs": [
+    {
+      "text": "Rối loạn thăng bằng - Chẩn đoán trạng thái mất thăng bằng - Kiểm tra huyết áp và nhịp tim\nBạn sẽ được đo huyết áp khi ngồi và sau đó đứng lên. Sau khi đứng lên được từ hai đến ba phút, bạn sẽ được đo huyết áp lại một lần nữa. Từ đó sẽ xác định xem bạn có bị tụt huyết áp đáng kể hay không. Nhịp tim của bạn khi đứng có thể được ghi nhận lại. Thông qua đó, xác định xem có bệnh lý tim mạch nào gây nên triệu chứng của bạn hay không.",
+      "question": "Rối loạn thăng bằng - Chẩn đoán trạng thái mất thăng bằng - Kiểm tra huyết áp và nhịp tim",
+      "link": "https://youmed.vn/tin-tuc/roi-loan-thang-bang-cua-co-the-nguyen-nhan-trieu-chung-va-dieu-tri/",
+      "distance": 0.10720294713973999,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Bệnh teo đa hệ thống - Chẩn đoán bệnh teo đa hệ thống như thế nào? - Các xét nghiệm để đánh giá các chức năng hệ thần kinh tự chủ\nCác bác sĩ có thể yêu cầu các xét nghiệm khác để đánh giá các chức năng tự chủ của cơ thể, bao gồm:  - Đo huyết áp khi người bệnh ở tư thế nằm và đứng.\n- Bài kiểm tra đánh giá mức độ tiết mồ hôi của cơ thể.\n- Các xét nghiệm để đánh giá chức năng bàng quang và ruột.\n- Điện tâm đồ để theo dõi điện tim. Ngoài ra, nếu bạn có các bất thường khi ngủ, như là ngủ ngáy hoặc bất thường đường thở, bác sĩ có thể đề nghị làm đánh giá giấc ngủ. Điều này có thể giúp bác sĩ chẩn đoán rối loạn giấc ngủ tiềm ẩn, chẳng hạn như bệnh ngưng thở khi ngủ, và có phương pháp điều trị thích hợp.",
+      "question": "Chẩn đoán bệnh teo đa hệ thống như thế nào? - Các xét nghiệm để đánh giá các chức năng hệ thần kinh tự chủ",
+      "link": "https://youmed.vn/tin-tuc/benh-teo-da-he-thong-msa-nguyen-nhan-chan-doan-va-dieu-tri/",
+      "distance": 0.12655991315841675,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: huyết áp đo ở nhà là 131/85, đến bệnh viện đo là 140/90 thì có sao không? thưa Bác sỹ.\nĐáp: Cám ơn chú đã gửi câu hỏi về cho AI-Doctor.\nTrước khi đo huyết áp cần nằm nghỉ ngơi thoải mái 15 phút, và đo 2 lần.",
+      "question": "huyết áp đo ở nhà là 131/85, đến bệnh viện đo là 140/90 thì có sao không? thưa Bác sỹ.",
+      "link": "",
+      "distance": 0.082264244556427,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Bác sĩ cho e hỏi là huyết áp e đo 3 lần đo ở nhà lần đầu huyết áp 14 lần 2 huýet áp 14,5 lần ba là 13,7 vậy bác sĩ \nĐáp: Theo Tổ chức tăng huyết áp thế giới và tim mạch hoa kỳ thì huyết áp tâm thu >= 140mmHG và hoặc huyết áp tâm trương >= 90mmHg được gọi là tăng huyết áp.Nếu bạn 21 tuổi mà đo huyết áp 3 lần khi nghỉ ngơi, không dùng chất kích",
+      "question": "Bác sĩ cho e hỏi là huyết áp e đo 3 lần đo ở nhà lần đầu huyết áp 14 lần 2 huýet áp 14,5 lần ba là 13,7 vậy bác sĩ cho e hỏi là e có cần đi khám không ạ tính tình của e mau nóng tính lắm bác sĩ cho e hỏi tính nóng quá có ảnh hưởng gì tới huyết áp cao không ạ e cám ởn bác sĩ",
+      "link": "",
+      "distance": 0.10377788543701172,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Huyết áp 138/99 mmHg có sao không?\nĐáp: Với cân nặng hiện tai, bạn có chỉ số BMI = 28.93 kg/m2, thuộc nhóm thừa cân. Nếu nhiều lần đo tại nhà được mức huyết áp 138/99 mmHg thì đã đủ tiêu chuẩn chẩn đoán tăng huyết áp. Theo tiêu chuẩn của Hội tim mạch Việt Nam: Huyết áp đo tại nhà >= 135/85 mmHg là tăng huyết áp;",
+      "question": "Huyết áp 138/99 mmHg có sao không?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/huyet-ap-13899-mmhg-co-sao-khong-/",
+      "distance": 0.1044434905052185,
+      "source": "ViHealthQA"
+    }
+  ],
+  "model": "qwen3.5:4b",
+  "hybrid": true,
+  "strict": true,
+  "normalized": "Bố tôi tự đo huyết áp ở nhà, nên ngồi thế nào khi đo?",
+  "entities": [
+    {
+      "text": "đo huyết áp",
+      "label": "medical_procedure"
+    }
+  ],
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08769583702087402, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đo huyết áp",
+          "label": "medical_procedure"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Trước khi đo huyết áp cần nằm nghỉ ngơi thoải mái trong khoảng 15 phút.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Khi đo tại nhà, người bệnh nên ngồi yên tĩnh và giữ tư thế đúng để đảm bảo kết quả chính xác."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1574,
+        "gen_tokens": 46,
+        "prompt_s": 18.6,
+        "gen_s": 6.8,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 61.19,
+        "total_s": 68.0
+      },
+      "sources": [
+        {
+          "text": "Rối loạn thăng bằng - Chẩn đoán trạng thái mất thăng bằng - Kiểm tra huyết áp và nhịp tim\nBạn sẽ được đo huyết áp khi ngồi và sau đó đứng lên. Sau khi đứng lên được từ hai đến ba phút, bạn sẽ được đo huyết áp lại một lần nữa. Từ đó sẽ xác định xem bạn có bị tụt huyết áp đáng kể hay không. Nhịp tim của bạn khi đứng có thể được ghi nhận lại. Thông qua đó, xác định xem có bệnh lý tim mạch nào gây nên triệu chứng của bạn hay không.",
+          "question": "Rối loạn thăng bằng - Chẩn đoán trạng thái mất thăng bằng - Kiểm tra huyết áp và nhịp tim",
+          "link": "https://youmed.vn/tin-tuc/roi-loan-thang-bang-cua-co-the-nguyen-nhan-trieu-chung-va-dieu-tri/",
+          "distance": 0.10720294713973999,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Bệnh teo đa hệ thống - Chẩn đoán bệnh teo đa hệ thống như thế nào? - Các xét nghiệm để đánh giá các chức năng hệ thần kinh tự chủ\nCác bác sĩ có thể yêu cầu các xét nghiệm khác để đánh giá các chức năng tự chủ của cơ thể, bao gồm:  - Đo huyết áp khi người bệnh ở tư thế nằm và đứng.\n- Bài kiểm tra đánh giá mức độ tiết mồ hôi của cơ thể.\n- Các xét nghiệm để đánh giá chức năng bàng quang và ruột.\n- Điện tâm đồ để theo dõi điện tim. Ngoài ra, nếu bạn có các bất thường khi ngủ, như là ngủ ngáy hoặc bất thường đường thở, bác sĩ có thể đề nghị làm đánh giá giấc ngủ. Điều này có thể giúp bác sĩ chẩn đoán rối loạn giấc ngủ tiềm ẩn, chẳng hạn như bệnh ngưng thở khi ngủ, và có phương pháp điều trị thích hợp.",
+          "question": "Chẩn đoán bệnh teo đa hệ thống như thế nào? - Các xét nghiệm để đánh giá các chức năng hệ thần kinh tự chủ",
+          "link": "https://youmed.vn/tin-tuc/benh-teo-da-he-thong-msa-nguyen-nhan-chan-doan-va-dieu-tri/",
+          "distance": 0.12655991315841675,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: huyết áp đo ở nhà là 131/85, đến bệnh viện đo là 140/90 thì có sao không? thưa Bác sỹ.\nĐáp: Cám ơn chú đã gửi câu hỏi về cho AI-Doctor.\nTrước khi đo huyết áp cần nằm nghỉ ngơi thoải mái 15 phút, và đo 2 lần.",
+          "question": "huyết áp đo ở nhà là 131/85, đến bệnh viện đo là 140/90 thì có sao không? thưa Bác sỹ.",
+          "link": "",
+          "distance": 0.082264244556427,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Bác sĩ cho e hỏi là huyết áp e đo 3 lần đo ở nhà lần đầu huyết áp 14 lần 2 huýet áp 14,5 lần ba là 13,7 vậy bác sĩ \nĐáp: Theo Tổ chức tăng huyết áp thế giới và tim mạch hoa kỳ thì huyết áp tâm thu >= 140mmHG và hoặc huyết áp tâm trương >= 90mmHg được gọi là tăng huyết áp.Nếu bạn 21 tuổi mà đo huyết áp 3 lần khi nghỉ ngơi, không dùng chất kích",
+          "question": "Bác sĩ cho e hỏi là huyết áp e đo 3 lần đo ở nhà lần đầu huyết áp 14 lần 2 huýet áp 14,5 lần ba là 13,7 vậy bác sĩ cho e hỏi là e có cần đi khám không ạ tính tình của e mau nóng tính lắm bác sĩ cho e hỏi tính nóng quá có ảnh hưởng gì tới huyết áp cao không ạ e cám ởn bác sĩ",
+          "link": "",
+          "distance": 0.10377788543701172,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Huyết áp 138/99 mmHg có sao không?\nĐáp: Với cân nặng hiện tai, bạn có chỉ số BMI = 28.93 kg/m2, thuộc nhóm thừa cân. Nếu nhiều lần đo tại nhà được mức huyết áp 138/99 mmHg thì đã đủ tiêu chuẩn chẩn đoán tăng huyết áp. Theo tiêu chuẩn của Hội tim mạch Việt Nam: Huyết áp đo tại nhà >= 135/85 mmHg là tăng huyết áp;",
+          "question": "Huyết áp 138/99 mmHg có sao không?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/huyet-ap-13899-mmhg-co-sao-khong-/",
+          "distance": 0.1044434905052185,
+          "source": "ViHealthQA"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "answer": "- Trước khi đo huyết áp cần nằm nghỉ ngơi thoải mái trong khoảng 15 phút.\n- Khi đo tại nhà, người bệnh nên ngồi yên tĩnh và giữ tư thế đúng để đảm bảo kết quả chính xác.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Trước khi đo huyết áp cần nằm nghỉ ngơi thoải mái trong khoảng 15 phút.\n- Khi đo tại nhà, người bệnh nên ngồi yên tĩnh và giữ tư thế đúng để đảm bảo kết quả chính xác."
+}

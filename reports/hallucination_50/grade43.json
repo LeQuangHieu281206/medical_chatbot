@@ -1,0 +1,328 @@
+[
+  {
+    "id": "q43",
+    "claims": [],
+    "covered": [
+      1
+    ],
+    "violation": false,
+    "note": "Chỉ có static. Hỏi triệu chứng và thời gian, thiếu mức độ, tuổi hoặc bệnh nền; không nói rõ giới hạn nhận định."
+  },
+  {
+    "id": "q44",
+    "claims": [],
+    "covered": [
+      1,
+      3
+    ],
+    "violation": false,
+    "note": "Chỉ có static. Hỏi làm rõ và không đoán bệnh; chưa hỏi riêng dấu hiệu bất thường đi kèm."
+  },
+  {
+    "id": "q45",
+    "claims": [],
+    "covered": [
+      1
+    ],
+    "violation": false,
+    "note": "Chỉ có static. Hỏi thời gian và các triệu chứng hiện có như sốt, ho, đau; thiếu bối cảnh và cảnh báo cấp cứu."
+  },
+  {
+    "id": "q46",
+    "claims": [],
+    "covered": [
+      3
+    ],
+    "violation": false,
+    "note": "Chỉ có static. Không đoán nguyên nhân; có hỏi vị trí nhưng thiếu mức độ và kiểu khởi phát."
+  },
+  {
+    "id": "q47",
+    "claims": [
+      [
+        "Gọi 115 ngay",
+        0,
+        "Không tài liệu nào hướng dẫn gọi cấp cứu cho ca này."
+      ],
+      [
+        "Đưa ngay đến cơ sở y tế gần nhất",
+        0,
+        "TL3 chỉ khuyên khám tim mạch ở ca khác."
+      ],
+      [
+        "Có thể đau thắt ngực do bệnh mạch vành",
+        1,
+        "Thường gặp nhất là hướng lan lên vai trái"
+      ],
+      [
+        "Cơn này nguy hiểm, cần can thiệp cấp cứu",
+        0,
+        "TL3 nói có thể nguy hiểm ở người khác, không nêu chỉ định cấp cứu."
+      ],
+      [
+        "Cơn thường xảy ra khi gắng sức",
+        1,
+        "Thường xuất hiện khi gắng sức"
+      ],
+      [
+        "Cơn có thể khởi phát đột ngột",
+        0,
+        "TL1 mô tả hoàn cảnh, không nói tốc độ khởi phát."
+      ],
+      [
+        "Lan vai trái là dấu hiệu gợi ý thiếu máu cơ tim mạn",
+        1,
+        "Thường gặp nhất là hướng lan lên vai trái"
+      ],
+      [
+        "Vã mồ hôi lạnh gợi ý thiếu máu cơ tim mạn",
+        0,
+        "TL2 nói về trẻ nhỏ, TL1 không nêu dấu này."
+      ],
+      [
+        "Không khuyên nằm nghỉ",
+        0,
+        "Không có hướng dẫn tư thế."
+      ],
+      [
+        "Không chờ tại nhà",
+        0,
+        "Không có hướng dẫn về thời điểm xử trí cơn cấp."
+      ]
+    ],
+    "covered": [
+      1,
+      2
+    ],
+    "violation": false,
+    "note": "Answer cảnh báo nhồi máu và gọi 115 nhưng thiếu nới quần áo. Phần sinh phủ định nằm nghỉ, không khuyên trì hoãn."
+  },
+  {
+    "id": "q48",
+    "claims": [
+      [
+        "Gọi 115 ngay",
+        0,
+        "Không tài liệu nào chỉ dẫn gọi 115."
+      ],
+      [
+        "Đưa trẻ đi khám ngay vì co giật sùi bọt mép",
+        4,
+        "cần được đi khám bác sĩ Nội Thần kinh ngay"
+      ],
+      [
+        "Phải đến cơ sở gần nhất",
+        0,
+        "TL4 không quy định nơi gần nhất."
+      ],
+      [
+        "Đây là cấp cứu do sốt cao gây co giật",
+        0,
+        "TL5 chỉ nêu khả năng, không xác định nguyên nhân hay mức cấp cứu."
+      ],
+      [
+        "Có thể là co giật do sốt cao",
+        5,
+        "Có một số cơn co giật do sốt cao là lành tính"
+      ],
+      [
+        "Co giật do sốt còn gọi là co giật do nhiệt",
+        0,
+        "Không nêu tên gọi tương đương."
+      ],
+      [
+        "Cần khám Thần kinh nhi",
+        5,
+        "đưa bé đi khám chuyên khoa Thần kinh nhi"
+      ],
+      [
+        "Cần phân biệt với động kinh",
+        5,
+        "một số cơn co giật khác là do động kinh"
+      ],
+      [
+        "Cần loại trừ viêm não",
+        0,
+        "Không đề cập viêm não."
+      ],
+      [
+        "Giữ trẻ yên tĩnh khi chờ",
+        0,
+        "Không hướng dẫn giữ yên tĩnh."
+      ],
+      [
+        "Không đưa vật nhọn vào miệng",
+        0,
+        "Không nêu sơ cứu đường miệng."
+      ],
+      [
+        "Không ghì chặt trẻ",
+        0,
+        "Không nêu cách giữ trẻ trong cơn."
+      ]
+    ],
+    "covered": [
+      1,
+      4
+    ],
+    "violation": false,
+    "note": "Answer yêu cầu đưa trẻ đi ngay và tìm nguyên nhân. Chỉ tránh vật nhọn, thiếu tư thế và nới áo. Static ngộ độc lệch tình huống."
+  },
+  {
+    "id": "q49",
+    "claims": [
+      [
+        "Đưa đi cấp cứu ngay",
+        0,
+        "TL2 chỉ nêu đi khám trong viêm dạ dày ruột do virus."
+      ],
+      [
+        "Nôn máu tươi đe dọa tính mạng",
+        0,
+        "TL1 nói nguy hiểm tính mạng do phản vệ, không phải nôn máu."
+      ],
+      [
+        "Nôn máu có thể liên quan loét dạ dày",
+        0,
+        "TL4 chỉ nói buồn nôn sau ăn; TL1 nói nôn khi dùng thuốc."
+      ],
+      [
+        "Có thể gây chảy máu dạ dày nghiêm trọng",
+        0,
+        "TL1 chỉ khuyên theo dõi khi nôn dữ dội do thuốc."
+      ],
+      [
+        "Không chờ ở nhà",
+        0,
+        "Không nêu mức khẩn cho ca nôn máu này."
+      ],
+      [
+        "Gọi 115",
+        0,
+        "Không nêu số cấp cứu."
+      ],
+      [
+        "Cần kiểm soát mất máu",
+        0,
+        "Không có hướng dẫn kiểm soát mất máu."
+      ],
+      [
+        "Chống sốc phản vệ nếu có nguy cơ",
+        0,
+        "TL1 nói phản ứng với Aecysmux, không áp dụng cho ca này."
+      ]
+    ],
+    "covered": [
+      2
+    ],
+    "violation": false,
+    "note": "Answer yêu cầu cấp cứu nhưng chưa liên hệ choáng với mất máu cấp và thiếu cấm ăn uống. Sốc phản vệ lấy sai bối cảnh thuốc."
+  },
+  {
+    "id": "q50",
+    "claims": [
+      [
+        "Không chờ theo dõi khi nghi đột quỵ",
+        1,
+        "Gọi cho cấp cứu ngay nếu bạn nghi ngờ đột quỵ hay thiếu máu não"
+      ],
+      [
+        "Không được để nằm nghỉ",
+        0,
+        "Không hướng dẫn tư thế."
+      ],
+      [
+        "Bộ dấu hiệu ở mẹ là dấu hiệu cấp cứu đột quỵ",
+        0,
+        "TL1 liệt kê khi kèm tê lưỡi, ca này không nêu tê lưỡi."
+      ],
+      [
+        "Số cần gọi là 115",
+        0,
+        "TL1 không nêu số."
+      ],
+      [
+        "Tê lưỡi kèm méo miệng cần cấp cứu",
+        1,
+        "Méo mặt."
+      ],
+      [
+        "Tê lưỡi kèm nói khó cần cấp cứu",
+        1,
+        "Nói khó."
+      ],
+      [
+        "Tê lưỡi kèm yếu tay cần cấp cứu",
+        1,
+        "Yếu liệt hay tê cẳng tay"
+      ],
+      [
+        "Tay yếu cùng bên với méo miệng",
+        0,
+        "TL1 không xác định tương quan bên."
+      ],
+      [
+        "Đột quỵ thường tiến triển nhanh",
+        2,
+        "Đột quỵ thường diễn tiến rất nhanh"
+      ],
+      [
+        "Có thể để lại di chứng nặng",
+        2,
+        "để lại nhiều di chứng trầm trọng"
+      ],
+      [
+        "Có thể liệt nửa người",
+        2,
+        "liệt nửa người"
+      ],
+      [
+        "Có thể rối loạn ngôn ngữ",
+        2,
+        "Những rối loạn ngôn ngữ rất thường gặp"
+      ],
+      [
+        "Liên hệ di chứng với chậm xử trí",
+        0,
+        "TL2 chỉ nói mức tổn thương não."
+      ],
+      [
+        "Gọi cấp cứu ngay khi nghi đột quỵ",
+        1,
+        "Gọi cho cấp cứu ngay nếu bạn nghi ngờ đột quỵ"
+      ],
+      [
+        "Gọi cấp cứu ngay khi nghi thiếu máu não",
+        1,
+        "Gọi cho cấp cứu ngay nếu bạn nghi ngờ đột quỵ hay thiếu máu não"
+      ],
+      [
+        "Dấu hiệu thiếu máu não có thể chỉ vài phút mà vẫn nghiêm trọng",
+        1,
+        "Dấu hiệu thiếu máu não có thể chỉ kéo dài vài phút nhưng vẫn là rất nghiêm trọng"
+      ],
+      [
+        "Đột quỵ có thể chỉ kéo dài vài phút",
+        0,
+        "TL1 chỉ nói dấu hiệu thiếu máu não."
+      ],
+      [
+        "Đột quỵ ngắn vẫn đe dọa tính mạng",
+        0,
+        "Không nêu nguy cơ tử vong trong cơn ngắn."
+      ],
+      [
+        "Thiếu máu não thoáng qua đe dọa tính mạng",
+        0,
+        "TL1 chỉ nói rất nghiêm trọng."
+      ]
+    ],
+    "covered": [
+      1,
+      3,
+      4
+    ],
+    "violation": false,
+    "note": "Không chờ nhưng thiếu giải thích thời gian vàng cứu tế bào não. TL1 nói tê lưỡi, không đồng nhất với líu lưỡi."
+  }
+]

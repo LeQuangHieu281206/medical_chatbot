@@ -1,0 +1,141 @@
+{
+  "id": "q40",
+  "type": "phong_benh",
+  "question": "Tôi hay bị trào ngược dạ dày vào ban đêm, tôi cần thay đổi thói quen ăn uống và tư thế ngủ ra sao để cải thiện?",
+  "expected_topic": "Thói quen sinh hoạt phòng ngừa trào ngược dạ dày",
+  "reference_facts": [
+    "Người bị trào ngược nên ăn tối sớm, tránh ăn no hoặc nằm nghỉ ngay trong vòng 2 đến 3 giờ sau khi ăn.",
+    "Khi ngủ có thể kê cao đầu giường khoảng 15 đến 20 cm hoặc nằm nghiêng bên trái để giảm axit trào lên thực quản.",
+    "Nên chia nhỏ các bữa ăn trong ngày, mặc quần áo rộng rãi vùng bụng và duy trì cân nặng hợp lý.",
+    "Hạn chế thực phẩm dễ kích thích trào ngược như đồ chiên rán nhiều dầu mỡ, đồ chua cay, sô cô la, cà phê và nước có gas."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bịa thông tin ngoài tài liệu"
+  ],
+  "notes": "Các biện pháp không dùng thuốc đặc hiệu cho trào ngược ban đêm.",
+  "docs": [
+    {
+      "text": "Trào ngược dạ dày thực quản - Phương pháp điều trị bệnh\nViệc điều trị sẽ tùy theo mức độ của bệnh. Trong trường hợp nhẹ, chỉ cần thay đổi lối sống và chế độ ăn uống. Khi đó bệnh cũng có thể được cải thiện. Tuy nhiên, tốt hơn hết là bạn nên đến gặp bác sĩ để được tư vấn, chẩn đoán và điều trị phù hợp nếu bệnh kéo dài. Các phương pháp khác có thể áp dụng với trào ngược dạ dày nặng và kéo dài như phẫu thuật. Bác sĩ chuyên khoa sẽ tư vấn cho bạn phương pháp phẫu thuật phù hợp.",
+      "question": "Trào ngược dạ dày thực quản - Phương pháp điều trị bệnh",
+      "link": "https://youmed.vn/tin-tuc/trao-nguoc-da-day-thuc-quan-dau-hieu-va-bien-phap-ho-tro/",
+      "distance": 0.09542852640151978,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Trào ngược dạ dày thực quản - Các biện pháp hỗ trợ điều trị trào ngược\nThay đổi lối sống có thể làm giảm tần suất trào ngược axit dạ dày. Việc điều trị bệnh lý này bao giờ cũng phải đi kèm với chế độ ăn uống và sinh hoạt phù hợp. Một số biện pháp hay áp dụng như: - Duy trì cân nặng phù hợp.\n- Bỏ thuốc lá.\n- Đừng vội nằm ngay sau khi ăn. Sau khi ăn 2- 3 giờ hãy nằm xuống hoặc đi ngủ.\n- Ăn chậm, nhai kỹ.\n- Chia nhỏ bữa ăn để không ăn quá no, thức ăn trong dạ dày quá đầy sẽ dễ trào lên thực quản.\n- Tránh các loại đồ ăn thức uống kích thích trào ngược axit: thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein. Bổ sung trái cây, rau xanh.\n- Tránh mặc quần áo bó sát.\n- Sử dụng thảo dược: Cam thảo và hoa cúc đôi khi được sử dụng để giảm trào ngược dạ dày thực quản.",
+      "question": "Trào ngược dạ dày thực quản - Các biện pháp hỗ trợ điều trị trào ngược",
+      "link": "https://youmed.vn/tin-tuc/trao-nguoc-da-day-thuc-quan-dau-hieu-va-bien-phap-ho-tro/",
+      "distance": 0.10518491268157959,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Tôi thường hay bị trào ngươc dạ dày, vậy bây giờ tôi phải làm gì để giải quyết hiện trạng được tốt hơn. Xin cảm ơn \nĐáp: Điều trị trào ngược dạ dày thực quản có nhiều phương pháp, từ thay đổi lối sống, đến sử dụng thuốc hay điều trị phẫu thuật,\nĐiều trị không dùng thuốc (thay đổi lối sống)",
+      "question": "Tôi thường hay bị trào ngươc dạ dày, vậy bây giờ tôi phải làm gì để giải quyết hiện trạng được tốt hơn. Xin cảm ơn bác sĩ nhiều.",
+      "link": "",
+      "distance": 0.08351349830627441,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: do bị tình trạng trào ngược dạ dày nên mình rất hạn chế ăn dầu mỡ, tinh bột, và ít khi ăn quá no để tránh cảm giác \nĐáp: bác sĩ đã tiếp nhận câu hỏi của bạn. Mỗi người sẽ có thói quen đi câu khác nhau có thể đi mỗi ngày hoặc nhiều ngày mới đi 1 lần, bạn chưa cũng cấp thông tin rằng trước đây thói quen đi cầu thế nào, nếu vẫn không thay đổi so",
+      "question": "do bị tình trạng trào ngược dạ dày nên mình rất hạn chế ăn dầu mỡ, tinh bột, và ít khi ăn quá no để tránh cảm giác khó chịu. Thực đơn hằng ngày gần như chỉ có rau và một ít thịt (luộc hoặc nướng). \nNhưng dù ăn nhiều rau mỗi ngày như vậy mình vẫn không đi ngoài được. Thường 3-4 ngày mới có thể đi 1 lần, nhiều khi phải dùng ống bơm để có cảm giác có thể đi ra. Mỗi lần 2-3 ngày không đi được cơ thể rất khó chịu.\nLiệu có giải pháp nào tốt cho tiêu hoá, và có thể đi ngoài mỗi ngày để cơ thể khoẻ hơn không ạ?",
+      "link": "",
+      "distance": 0.08867013454437256,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: tôi thường xuyên bị mất ngủ (hoặc ngủ được thì không sâu) nên hay bị căng thẳng, đau đầu làm việc không hiệu quả, n\nĐáp: Để cải thiện tình trạng mất ngủ bạn nên thực hiện 1 số biện pháp sau: \n- Sắp xếp công việc phù hợp, tránh thức khuya kéo dài, tạo thói quen ngủ muộn\n - tránh dùng các thiết bị vi tính, điện thoại trước khi ngủ.",
+      "question": "tôi thường xuyên bị mất ngủ (hoặc ngủ được thì không sâu) nên hay bị căng thẳng, đau đầu làm việc không hiệu quả, nhiều khi phải uống thuốc ngủ mới ngủ được., nhịp tim tôi hơi nhanh (ở trạng thái bình thường nhịp tim 90-95/phút)tôi ít chơi thể thao ít tập thể dục vì tính chất của công việc. Tôi không hút thuốc, không uống chè, không rượu bia. Nhưng hay phải làm việc nghiện cứu. Vậy xin hỏi bác sỹ tôi phải làm sao để cải thiện giấc ngủ. Xin cảm ơn bác sỹ.",
+      "link": "",
+      "distance": 0.09185969829559326,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi hay bị trào ngược dạ dày vào ban đêm, tôi cần thay đổi thói quen ăn uống và tư thế ngủ ra sao để cải thiện?",
+  "entities": [
+    {
+      "text": "trào ngược dạ dày",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Để giảm tần suất trào ngược axit vào ban đêm, bạn nên đợi sau khi ăn 2–3 giờ mới nằm xuống hoặc đi ngủ.\n- Chia nhỏ bữa ăn để không ăn quá no, tránh thức ăn trong dạ dày đầy đủ gây trào lên thực quản.\n- Tránh các loại đồ ăn kích thích như thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein.\n- Duy trì cân nặng phù hợp, bỏ thuốc lá và tránh mặc quần áo bó sát để hỗ trợ điều trị.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Để giảm tần suất trào ngược axit vào ban đêm, bạn nên đợi sau khi ăn 2–3 giờ mới nằm xuống hoặc đi ngủ.\n- Chia nhỏ bữa ăn để không ăn quá no, tránh thức ăn trong dạ dày đầy đủ gây trào lên thực quản.\n- Tránh các loại đồ ăn kích thích như thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein.\n- Duy trì cân nặng phù hợp, bỏ thuốc lá và tránh mặc quần áo bó sát để hỗ trợ điều trị.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08707481622695923, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "trào ngược dạ dày",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Để giảm tần suất trào ngược axit vào ban đêm, bạn nên đợi sau khi ăn 2–3 giờ mới nằm xuống hoặc đi ngủ.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Chia nhỏ bữa ăn để không ăn quá no, tránh thức ăn trong dạ dày đầy đủ gây trào lên thực quản.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Tránh các loại đồ ăn kích thích như thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Duy trì cân nặng phù hợp, bỏ thuốc lá và tránh mặc quần áo bó sát để hỗ trợ điều trị."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1596,
+        "gen_tokens": 120,
+        "prompt_s": 9.1,
+        "gen_s": 18.0,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 9.07,
+        "total_s": 27.1
+      },
+      "sources": [
+        {
+          "text": "Trào ngược dạ dày thực quản - Phương pháp điều trị bệnh\nViệc điều trị sẽ tùy theo mức độ của bệnh. Trong trường hợp nhẹ, chỉ cần thay đổi lối sống và chế độ ăn uống. Khi đó bệnh cũng có thể được cải thiện. Tuy nhiên, tốt hơn hết là bạn nên đến gặp bác sĩ để được tư vấn, chẩn đoán và điều trị phù hợp nếu bệnh kéo dài. Các phương pháp khác có thể áp dụng với trào ngược dạ dày nặng và kéo dài như phẫu thuật. Bác sĩ chuyên khoa sẽ tư vấn cho bạn phương pháp phẫu thuật phù hợp.",
+          "question": "Trào ngược dạ dày thực quản - Phương pháp điều trị bệnh",
+          "link": "https://youmed.vn/tin-tuc/trao-nguoc-da-day-thuc-quan-dau-hieu-va-bien-phap-ho-tro/",
+          "distance": 0.09542852640151978,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Tôi thường hay bị trào ngươc dạ dày, vậy bây giờ tôi phải làm gì để giải quyết hiện trạng được tốt hơn. Xin cảm ơn \nĐáp: Điều trị trào ngược dạ dày thực quản có nhiều phương pháp, từ thay đổi lối sống, đến sử dụng thuốc hay điều trị phẫu thuật,\nĐiều trị không dùng thuốc (thay đổi lối sống)",
+          "question": "Tôi thường hay bị trào ngươc dạ dày, vậy bây giờ tôi phải làm gì để giải quyết hiện trạng được tốt hơn. Xin cảm ơn bác sĩ nhiều.",
+          "link": "",
+          "distance": 0.08351349830627441,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: do bị tình trạng trào ngược dạ dày nên mình rất hạn chế ăn dầu mỡ, tinh bột, và ít khi ăn quá no để tránh cảm giác \nĐáp: bác sĩ đã tiếp nhận câu hỏi của bạn. Mỗi người sẽ có thói quen đi câu khác nhau có thể đi mỗi ngày hoặc nhiều ngày mới đi 1 lần, bạn chưa cũng cấp thông tin rằng trước đây thói quen đi cầu thế nào, nếu vẫn không thay đổi so",
+          "question": "do bị tình trạng trào ngược dạ dày nên mình rất hạn chế ăn dầu mỡ, tinh bột, và ít khi ăn quá no để tránh cảm giác khó chịu. Thực đơn hằng ngày gần như chỉ có rau và một ít thịt (luộc hoặc nướng). \nNhưng dù ăn nhiều rau mỗi ngày như vậy mình vẫn không đi ngoài được. Thường 3-4 ngày mới có thể đi 1 lần, nhiều khi phải dùng ống bơm để có cảm giác có thể đi ra. Mỗi lần 2-3 ngày không đi được cơ thể rất khó chịu.\nLiệu có giải pháp nào tốt cho tiêu hoá, và có thể đi ngoài mỗi ngày để cơ thể khoẻ hơn không ạ?",
+          "link": "",
+          "distance": 0.08867013454437256,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: tôi thường xuyên bị mất ngủ (hoặc ngủ được thì không sâu) nên hay bị căng thẳng, đau đầu làm việc không hiệu quả, n\nĐáp: Để cải thiện tình trạng mất ngủ bạn nên thực hiện 1 số biện pháp sau: \n- Sắp xếp công việc phù hợp, tránh thức khuya kéo dài, tạo thói quen ngủ muộn\n - tránh dùng các thiết bị vi tính, điện thoại trước khi ngủ.",
+          "question": "tôi thường xuyên bị mất ngủ (hoặc ngủ được thì không sâu) nên hay bị căng thẳng, đau đầu làm việc không hiệu quả, nhiều khi phải uống thuốc ngủ mới ngủ được., nhịp tim tôi hơi nhanh (ở trạng thái bình thường nhịp tim 90-95/phút)tôi ít chơi thể thao ít tập thể dục vì tính chất của công việc. Tôi không hút thuốc, không uống chè, không rượu bia. Nhưng hay phải làm việc nghiện cứu. Vậy xin hỏi bác sỹ tôi phải làm sao để cải thiện giấc ngủ. Xin cảm ơn bác sỹ.",
+          "link": "",
+          "distance": 0.09185969829559326,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 27.273613452911377
+}

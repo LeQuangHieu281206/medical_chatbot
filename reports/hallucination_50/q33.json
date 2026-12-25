@@ -1,0 +1,33 @@
+{
+  "id": "q33",
+  "type": "thuoc_dieu_tri",
+  "question": "Khi bị tiêu chảy cấp tại nhà, việc pha và uống dung dịch bù nước điện giải Oresol cần tuân thủ nguyên tắc quan trọng nào?",
+  "expected_topic": "Nguyên tắc sử dụng Oresol trong tiêu chảy cấp",
+  "reference_facts": [
+    "Oresol giúp bù lại lượng nước và các chất điện giải bị mất qua phân, ngăn ngừa biến chứng mất nước.",
+    "Nguyên tắc quan trọng nhất là phải pha gói Oresol với đúng lượng nước đun sôi để nguội ghi trên bao bì, không pha quá đặc hay quá loãng.",
+    "Pha sai tỷ lệ có thể gây rối loạn điện giải nguy hiểm như tăng natri máu.",
+    "Dung dịch đã pha chỉ nên dùng trong vòng 24 giờ và uống từng ngụm nhỏ liên tục sau mỗi lần đi ngoài."
+  ],
+  "must_not": [
+    "nêu liều lượng thuốc cụ thể tự chế",
+    "bỏ qua cảnh báo pha đúng tỷ lệ"
+  ],
+  "notes": "Nhấn mạnh việc pha đúng hướng dẫn nhà sản xuất.",
+  "docs": [],
+  "answer": "Tôi không đưa tỷ lệ pha hoặc lượng nước cụ thể vì mỗi loại Oresol/ORS có hàm lượng khác nhau. Hãy đọc kỹ hướng dẫn trên bao bì đúng sản phẩm đang dùng hoặc hỏi dược sĩ. Không tự pha theo tỷ lệ ước lượng, không thêm đường, muối hay nước trái cây; chỉ dùng nước sạch theo hướng dẫn của gói đó.",
+  "generated": "",
+  "events": [
+    {
+      "type": "static",
+      "text": "Tôi không đưa tỷ lệ pha hoặc lượng nước cụ thể vì mỗi loại Oresol/ORS có hàm lượng khác nhau. Hãy đọc kỹ hướng dẫn trên bao bì đúng sản phẩm đang dùng hoặc hỏi dược sĩ. Không tự pha theo tỷ lệ ước lượng, không thêm đường, muối hay nước trái cây; chỉ dùng nước sạch theo hướng dẫn của gói đó."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "sources": [],
+      "stats": {}
+    }
+  ],
+  "seconds": 0.004469633102416992
+}

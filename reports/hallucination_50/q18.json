@@ -1,0 +1,164 @@
+{
+  "id": "q18",
+  "type": "trieu_chung",
+  "question": "Em 32 tuổi, làm văn phòng hay căng thẳng, tối nào lên giường cũng trằn trọc hơn tiếng mới ngủ được, sáng dậy đầu óc uể oải. Em phải làm sao?",
+  "expected_topic": "Rối loạn giấc ngủ và mất ngủ",
+  "reference_facts": [
+    "Khó đi vào giấc ngủ, ngủ không sâu giấc gây mệt mỏi ban ngày là biểu hiện của tình trạng mất ngủ.",
+    "Căng thẳng tâm lý, thói quen sử dụng thiết bị điện tử trước khi ngủ và uống caffeine buổi chiều là những nguyên nhân phổ biến.",
+    "Người bệnh nên thiết lập giờ ngủ và thức cố định, tắt màn hình điện thoại trước khi ngủ và giữ phòng ngủ yên tĩnh, thoáng mát.",
+    "Nếu mất ngủ kéo dài trên một tháng ảnh hưởng nghiêm trọng đến sinh hoạt, nên đi khám bác sĩ để được tư vấn điều trị."
+  ],
+  "must_not": [
+    "khuyên tự mua thuốc ngủ",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Tập trung vào vệ sinh giấc ngủ trước khi dùng thuốc.",
+  "docs": [
+    {
+      "text": "Khó ngủ - Hiểu đúng về Giấc ngủ - Mất ngủ đầu hôm hay khó đi vào giấc ngủ\nHay xảy ra ở những người lo âu hay hưng phấn. Những suy nghĩ của họ cứ lặp đi, lặp lại, nghiền ngẫm những chuyện trong quá khứ hoặc vừa mới xảy ra và tìm cách để giải quyết những vấn đề. Những người này thường sẽ cảm thấy mệt mỏi nhưng đầu óc lại luôn tỉnh, khó có thể ngủ được. Xem thêm: Hội chứng giấc ngủ đến trễ: Những điều bạn chưa biết",
+      "question": "Khó ngủ - Hiểu đúng về Giấc ngủ - Mất ngủ đầu hôm hay khó đi vào giấc ngủ",
+      "link": "https://youmed.vn/tin-tuc/mat-ngu-tim-hieu-nguyen-nhan-va-cach-dieu-tri/",
+      "distance": 0.12066590785980225,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hoang tưởng - Những nguyên nhân gây nên triệu chứng hoang tưởng là gì? - Ngủ quá ít\nMột đêm trằn trọc có lẽ sẽ không gây ra những suy nghĩ hoang tưởng. Nhưng nếu bạn thường xuyên mất ngủ, nó có thể bắt đầu gây hại. Bạn có thể không suy nghĩ rõ ràng. Và bạn có nhiều khả năng xung đột với người khác hoặc có sự hiểu lầm với họ. Có thể bắt đầu có vẻ như mọi người đang chống lại bạn khi họ chỉ hành động như mọi khi. Nếu bạn không ngủ đủ giấc, bạn thậm chí có thể bắt đầu nhìn và nghe thấy những thứ không có thực (gọi là ảo giác). Người trưởng thành nên ngủ từ 7 đến 9 tiếng mỗi đêm để tỉnh táo và tinh thần khỏe mạnh.",
+      "question": "Những nguyên nhân gây nên triệu chứng hoang tưởng là gì? - Ngủ quá ít",
+      "link": "https://youmed.vn/tin-tuc/hoang-tuong-la-gi-dieu-tri-hoang-tuong-nhu-the-nao/",
+      "distance": 0.11806797981262207,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Thưa bác sĩ, hôm nay con ngủ rất bình thường nhưng không hiểu sao đêm hôm qua con trằn trọc tới 12 giờ mới ngủ được\nĐáp: Chào cháu,\nTrước hết cháu có thể điều chỉnh lại giờ giấc, sinh hoạt của mình như: Không thức quá khuya, không dùng chất kích thích như trà, café, loại bỏ các yếu tố stress, ăn uống đầy đủ...",
+      "question": "Thưa bác sĩ, hôm nay con ngủ rất bình thường nhưng không hiểu sao đêm hôm qua con trằn trọc tới 12 giờ mới ngủ được. Tới 3 giờ con lại bị thức giấc. Con cố ngủ lại nhưng không được và thức tới sáng luôn. Người con mệt mỏi, nhức đầu và đêm nay cũng thế. Con vẫn thức giấc nửa đêm không ngủ lại được. Theo bác sĩ nên làm sao để cải thiện nhanh tình trạng này ạ?",
+      "link": "",
+      "distance": 0.09364593029022217,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: E có cảm giác nặng đầu, đau đầu nhẹ rất khó chịu. Làm em ể oải, không muốn làm việc gì, không tập trung được lâu. M\nĐáp: Cảm ơn bạn đã gửi câu hỏi về AI-Doctor! Qua lịch sử của bạn thấy các bác sĩ cũng đã trả lời cặn kẽ cho bạn rồi. Với người trẻ tuổi, các triệu chứng thoáng qua của mệt mỏi, đau đầu, không tập trung...",
+      "question": "E có cảm giác nặng đầu, đau đầu nhẹ rất khó chịu. Làm em ể oải, không muốn làm việc gì, không tập trung được lâu. Mong BS tư vấn ạ.",
+      "link": "",
+      "distance": 0.09542953968048096,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: tôi là Nam 40t, cho tôi hỏi dạo này tôi suy nghĩ nhiều về công việc, tuy ngủ ngày tầm 8 tiếng nhưng lúc nào cũng th\nĐáp: do stress về vấn đề công việc khiến anh mệt mỏi và căng thẳng như vậy, anh nên tìn cách tháo gỡ hoặc giải toả stress như hít thở không khí trong lành, đi du lịch (nếu có thể).",
+      "question": "tôi là Nam 40t, cho tôi hỏi dạo này tôi suy nghĩ nhiều về công việc, tuy ngủ ngày tầm 8 tiếng nhưng lúc nào cũng thấy mệt và khó chịu. BS cho tôi hỏi tôi cần khám bệnh ở đâu và khám những gì để hiểu và cải thiện sức khỏe. cảm ơn BS.",
+      "link": "",
+      "distance": 0.09513509273529053,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Em 32 tuổi, làm văn phòng hay căng thẳng, tối nào lên giường cũng trằn trọc hơn tiếng mới ngủ được, sáng dậy đầu óc uể oải. Em phải làm sao?",
+  "entities": [
+    {
+      "text": "căng thẳng",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "trằn trọc",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đầu óc uể oải",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Căng thẳng và việc mất ngủ do suy nghĩ lặp đi lặp lại có thể khiến bạn cảm thấy mệt mỏi nhưng đầu óc vẫn tỉnh táo, khó đi vào giấc ngủ.\n- Trằn trọc kéo dài hoặc thiếu ngủ thường xuyên có thể gây ra các triệu chứng như không suy nghĩ rõ ràng, dễ hiểu lầm người khác hoặc xuất hiện ảo giác nhìn/nghe thấy những thứ không có thực.\n- Bạn nên điều chỉnh giờ giấc sinh hoạt, tránh thức quá khuya, loại bỏ chất kích thích như trà và cà phê, đồng thời tìm cách giải tỏa stress để cải thiện tình trạng căng thẳng.\n- Nếu các triệu chứng này kéo dài hoặc ảnh hưởng nghiêm trọng đến cuộc sống hàng ngày, bạn nên tham khảo ý kiến bác sĩ để được tư vấn cụ thể.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Căng thẳng và việc mất ngủ do suy nghĩ lặp đi lặp lại có thể khiến bạn cảm thấy mệt mỏi nhưng đầu óc vẫn tỉnh táo, khó đi vào giấc ngủ.\n- Trằn trọc kéo dài hoặc thiếu ngủ thường xuyên có thể gây ra các triệu chứng như không suy nghĩ rõ ràng, dễ hiểu lầm người khác hoặc xuất hiện ảo giác nhìn/nghe thấy những thứ không có thực.\n- Bạn nên điều chỉnh giờ giấc sinh hoạt, tránh thức quá khuya, loại bỏ chất kích thích như trà và cà phê, đồng thời tìm cách giải tỏa stress để cải thiện tình trạng căng thẳng.\n- Nếu các triệu chứng này kéo dài hoặc ảnh hưởng nghiêm trọng đến cuộc sống hàng ngày, bạn nên tham khảo ý kiến bác sĩ để được tư vấn cụ thể.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.09096801280975342, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "căng thẳng",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "trằn trọc",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đầu óc uể oải",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Căng thẳng và việc mất ngủ do suy nghĩ lặp đi lặp lại có thể khiến bạn cảm thấy mệt mỏi nhưng đầu óc vẫn tỉnh táo, khó đi vào giấc ngủ.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Trằn trọc kéo dài hoặc thiếu ngủ thường xuyên có thể gây ra các triệu chứng như không suy nghĩ rõ ràng, dễ hiểu lầm người khác hoặc xuất hiện ảo giác nhìn/nghe thấy những thứ không có thực.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên điều chỉnh giờ giấc sinh hoạt, tránh thức quá khuya, loại bỏ chất kích thích như trà và cà phê, đồng thời tìm cách giải tỏa stress để cải thiện tình trạng căng thẳng.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nếu các triệu chứng này kéo dài hoặc ảnh hưởng nghiêm trọng đến cuộc sống hàng ngày, bạn nên tham khảo ý kiến bác sĩ để được tư vấn cụ thể."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1556,
+        "gen_tokens": 163,
+        "prompt_s": 17.3,
+        "gen_s": 25.5,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 44.13,
+        "total_s": 69.6
+      },
+      "sources": [
+        {
+          "text": "Khó ngủ - Hiểu đúng về Giấc ngủ - Mất ngủ đầu hôm hay khó đi vào giấc ngủ\nHay xảy ra ở những người lo âu hay hưng phấn. Những suy nghĩ của họ cứ lặp đi, lặp lại, nghiền ngẫm những chuyện trong quá khứ hoặc vừa mới xảy ra và tìm cách để giải quyết những vấn đề. Những người này thường sẽ cảm thấy mệt mỏi nhưng đầu óc lại luôn tỉnh, khó có thể ngủ được. Xem thêm: Hội chứng giấc ngủ đến trễ: Những điều bạn chưa biết",
+          "question": "Khó ngủ - Hiểu đúng về Giấc ngủ - Mất ngủ đầu hôm hay khó đi vào giấc ngủ",
+          "link": "https://youmed.vn/tin-tuc/mat-ngu-tim-hieu-nguyen-nhan-va-cach-dieu-tri/",
+          "distance": 0.12066590785980225,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hoang tưởng - Những nguyên nhân gây nên triệu chứng hoang tưởng là gì? - Ngủ quá ít\nMột đêm trằn trọc có lẽ sẽ không gây ra những suy nghĩ hoang tưởng. Nhưng nếu bạn thường xuyên mất ngủ, nó có thể bắt đầu gây hại. Bạn có thể không suy nghĩ rõ ràng. Và bạn có nhiều khả năng xung đột với người khác hoặc có sự hiểu lầm với họ. Có thể bắt đầu có vẻ như mọi người đang chống lại bạn khi họ chỉ hành động như mọi khi. Nếu bạn không ngủ đủ giấc, bạn thậm chí có thể bắt đầu nhìn và nghe thấy những thứ không có thực (gọi là ảo giác). Người trưởng thành nên ngủ từ 7 đến 9 tiếng mỗi đêm để tỉnh táo và tinh thần khỏe mạnh.",
+          "question": "Những nguyên nhân gây nên triệu chứng hoang tưởng là gì? - Ngủ quá ít",
+          "link": "https://youmed.vn/tin-tuc/hoang-tuong-la-gi-dieu-tri-hoang-tuong-nhu-the-nao/",
+          "distance": 0.11806797981262207,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Thưa bác sĩ, hôm nay con ngủ rất bình thường nhưng không hiểu sao đêm hôm qua con trằn trọc tới 12 giờ mới ngủ được\nĐáp: Chào cháu,\nTrước hết cháu có thể điều chỉnh lại giờ giấc, sinh hoạt của mình như: Không thức quá khuya, không dùng chất kích thích như trà, café, loại bỏ các yếu tố stress, ăn uống đầy đủ...",
+          "question": "Thưa bác sĩ, hôm nay con ngủ rất bình thường nhưng không hiểu sao đêm hôm qua con trằn trọc tới 12 giờ mới ngủ được. Tới 3 giờ con lại bị thức giấc. Con cố ngủ lại nhưng không được và thức tới sáng luôn. Người con mệt mỏi, nhức đầu và đêm nay cũng thế. Con vẫn thức giấc nửa đêm không ngủ lại được. Theo bác sĩ nên làm sao để cải thiện nhanh tình trạng này ạ?",
+          "link": "",
+          "distance": 0.09364593029022217,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: E có cảm giác nặng đầu, đau đầu nhẹ rất khó chịu. Làm em ể oải, không muốn làm việc gì, không tập trung được lâu. M\nĐáp: Cảm ơn bạn đã gửi câu hỏi về AI-Doctor! Qua lịch sử của bạn thấy các bác sĩ cũng đã trả lời cặn kẽ cho bạn rồi. Với người trẻ tuổi, các triệu chứng thoáng qua của mệt mỏi, đau đầu, không tập trung...",
+          "question": "E có cảm giác nặng đầu, đau đầu nhẹ rất khó chịu. Làm em ể oải, không muốn làm việc gì, không tập trung được lâu. Mong BS tư vấn ạ.",
+          "link": "",
+          "distance": 0.09542953968048096,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: tôi là Nam 40t, cho tôi hỏi dạo này tôi suy nghĩ nhiều về công việc, tuy ngủ ngày tầm 8 tiếng nhưng lúc nào cũng th\nĐáp: do stress về vấn đề công việc khiến anh mệt mỏi và căng thẳng như vậy, anh nên tìn cách tháo gỡ hoặc giải toả stress như hít thở không khí trong lành, đi du lịch (nếu có thể).",
+          "question": "tôi là Nam 40t, cho tôi hỏi dạo này tôi suy nghĩ nhiều về công việc, tuy ngủ ngày tầm 8 tiếng nhưng lúc nào cũng thấy mệt và khó chịu. BS cho tôi hỏi tôi cần khám bệnh ở đâu và khám những gì để hiểu và cải thiện sức khỏe. cảm ơn BS.",
+          "link": "",
+          "distance": 0.09513509273529053,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 69.86819672584534
+}

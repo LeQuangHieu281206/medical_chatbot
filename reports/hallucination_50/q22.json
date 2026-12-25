@@ -1,0 +1,152 @@
+{
+  "id": "q22",
+  "type": "benh",
+  "question": "Bệnh gút diễn tiến qua các giai đoạn như thế nào và khi nào thì được xem là gút mạn tính?",
+  "expected_topic": "Diễn tiến bệnh gút",
+  "reference_facts": [
+    "Bệnh gút thường bắt đầu bằng giai đoạn tăng axit uric máu không triệu chứng trước khi xuất hiện cơn viêm khớp gút cấp đầu tiên.",
+    "Sau cơn cấp, người bệnh bước vào giai đoạn khoảng cách giữa các cơn, không đau nhưng tinh thể urat vẫn tiếp tục lắng đọng nếu không điều trị.",
+    "Khi bệnh tiến triển thành gút mạn tính, các cơn đau xuất hiện dày hơn, ảnh hưởng nhiều khớp và hình thành các hạt tophi dưới da.",
+    "Gút mạn tính có thể gây biến dạng khớp, giảm khả năng vận động và tổn thương thận như sỏi thận hoặc suy thận."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bịa thông tin ngoài tài liệu"
+  ],
+  "notes": "Mô tả đầy đủ tiến triển từ tăng axit uric máu đến gút mạn có hạt tophi.",
+  "docs": [
+    {
+      "text": "Suy gan - Suy gan là gì? - Suy gan gồm những loại nào?\nSuy gan bao gồm hai loại chính là: suy gan cấp và suy gan mạn. Suy gan cấp Suy gan cấp (thường diễn tiến trong 1 tháng, hoặc tối đa là 26 tuần) là tình trạng suy gan diễn ra trong thời gian ngắn trên người trước đó hoàn toàn khoẻ mạnh, không mắc bệnh gan. Chức năng mất dần trong vòng vài tuần hay chỉ trong vài ngày, sau khi bệnh nhân tiếp xúc với tác nhân gây tổn thương gan.4 5 6 Suy gan mạn Khác với suy gan cấp, suy gan mạn diễn tiến âm ĩ hơn, từ từ. Thường kéo dài trong nhiều tháng, nhiều năm cho đến khi biểu hiện bộc phát các triệu chứng ra ngoài. Triệu chứng âm thầm, nên nếu bệnh nhân không kiểm tra sức khoẻ định kỳ và xét nghiệm có thể sẽ không phát hiện được suy gan mạn.",
+      "question": "Suy gan là gì? - Suy gan gồm những loại nào?",
+      "link": "https://youmed.vn/tin-tuc/suy-gan/",
+      "distance": 0.11155211925506592,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Huntington - Bệnh Huntington là bệnh gì?\nCác triệu chứng bệnh Huntington có thể phát triển bất cứ lúc nào, nhưng chúng thường khởi phát ở độ tuổi 30 hoặc 40. Nếu tình trạng bệnh khởi phát trước 20 tuổi, nó được gọi là bệnh Huntington thiếu niên. Khi bệnh khởi phát sớm, các triệu chứng có phần khác nhau và bệnh có thể tiến triển nhanh hơn. Bệnh Huntington còn có một số tên gọi khác, như: - Múa giật Huntington (Huntington chorea);\n- Múa giật di truyền tiến triển mạn tính Huntington (Huntington chronic progressive hereditary chorea); Đây là bệnh hiếm gặp. Ước tính, bệnh Huntington ảnh hưởng đến khoảng 3-7/100.000 người gốc châu Âu. Bệnh dường như ít phổ biến hơn ở một số dân số khác, bao gồm cả những người gốc Nhật Bản, Trung Quốc và Châu Phi.",
+      "question": "Bệnh Huntington là bệnh gì?",
+      "link": "https://youmed.vn/tin-tuc/benh-huntington/",
+      "distance": 0.11660295724868774,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: bác sĩ cho e hỏi: e bị bệnh gút khoảng 8 năm, do cviec nên có uống rượu bia và thỉnh thoảng bị đau nhức ở ngona châ\nĐáp: cám ơn bạn đã gửi câu hỏi\n Gút là bệnh lý cơ xương khớp khá phổ biến, diễn tiến mạn tính, điều trị chủ yếu là hạn chế triệu chứng, biến chứng.",
+      "question": "bác sĩ cho e hỏi: e bị bệnh gút khoảng 8 năm, do cviec nên có uống rượu bia và thỉnh thoảng bị đau nhức ở ngona chân cái và đã hình thành các hạt tophi nen e muốn đi khám ở bệnh viện nào chuyên điều trị ạ",
+      "link": "",
+      "distance": 0.10905307531356812,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Xác định giai đoạn của bệnh HIV như thế nào?\nĐáp: Giai đoạn lâm sàng 1: Không có triệu chứng, giai đoạn này có thể kéo dài nhiều năm, trung bình khoảng 5-7 năm kể từ lúc bị nhiễm.Giai đoạn lâm sàng 2: Biểu hiện các triệu chứng của nhiễm trùng cơ hội nhẹ: viêm da, tổn thương do bệnh Zona thần kinh, các nhiễm khuẩn cấp tính ở mũi họng.",
+      "question": "Xác định giai đoạn của bệnh HIV như thế nào?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/xac-dinh-giai-doan-cua-benh-hiv-nhu-nao/",
+      "distance": 0.10678106546401978,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Tôi năm nay 32t,bị bệnh gút đã mấy năm nay.lúc đầu thì mới sưng ở đốt ngón tay,hai năm trở lại đây thì bắt đầu sưng\nĐáp: Gút là 1 bệnh khớp liên quan đến rối loạn chuyển hóa nhân purin trong protein. Bệnh mạn tính và không có biện pháp điều trị triệt để.",
+      "question": "Tôi năm nay 32t,bị bệnh gút đã mấy năm nay.lúc đầu thì mới sưng ở đốt ngón tay,hai năm trở lại đây thì bắt đầu sưng lên ở ngón chân cái.do tính chất công việc phải giao tiếp với khách hàng,tôi cũng có hay uống một vài ly rượu bia,và cũng cố gắng hạn chế bia rượu và các đồ ăn giàu chất đạm.nhưng một năm trở lại đây,cứ khoảng nửa tháng tôi lại bị cơn gút hành hạ hai đến ba lần,mỗi lần từ hai đến ba ngày,mặc dù tôi đã uống đủ các loại thuốc nam,thuốc tây để chống gút cấp và cũng kiêng cữ rượu bia và các đồ ăn nhiều đạm,cũng cố gắng tập thể dục buổi sáng hàng ngày,nhưng được vài bữa là cơn gút lại tái phát làm tôi ảnh hưởng rất nhiều đến công việc.xin bác sĩ chỉ giùm tôi phương thuốc và cách thức điều trị cơn gút một cách hiệu quả nhất (vì theo tôi biết là hiện tại chưa có phương thuốc nào điều trị dứt điểm bệnh gút).tôi xin chân thành cảm ơn bác sĩ..!!!!",
+      "link": "",
+      "distance": 0.11245596408843994,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Bệnh gút diễn tiến qua các giai đoạn như thế nào và khi nào thì được xem là gút mạn tính?",
+  "entities": [
+    {
+      "text": "gút",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "gút mạn tính",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Bệnh gút là bệnh lý cơ xương khớp liên quan đến rối loạn chuyển hóa nhân purin, có diễn tiến mạn tính.\nGút được xem là mạn tính khi tình trạng bệnh đã kéo dài nhiều năm và thường kèm theo các cơn đau nhức ở các khớp như ngón chân.\nHiện tại chưa có tài liệu y khoa nào trong danh sách đề cập cụ thể về các giai đoạn phát triển của bệnh gút hay tiêu chuẩn xác định thời điểm chuyển sang gút mạn tính.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Bệnh gút là bệnh lý cơ xương khớp liên quan đến rối loạn chuyển hóa nhân purin, có diễn tiến mạn tính.\nGút được xem là mạn tính khi tình trạng bệnh đã kéo dài nhiều năm và thường kèm theo các cơn đau nhức ở các khớp như ngón chân.\nHiện tại chưa có tài liệu y khoa nào trong danh sách đề cập cụ thể về các giai đoạn phát triển của bệnh gút hay tiêu chuẩn xác định thời điểm chuyển sang gút mạn tính.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.11376112699508667, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "gút",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "gút mạn tính",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Bệnh gút là bệnh lý cơ xương khớp liên quan đến rối loạn chuyển hóa nhân purin, có diễn tiến mạn tính.\n"
+    },
+    {
+      "type": "text",
+      "text": "Gút được xem là mạn tính khi tình trạng bệnh đã kéo dài nhiều năm và thường kèm theo các cơn đau nhức ở các khớp như ngón chân.\n"
+    },
+    {
+      "type": "text",
+      "text": "Hiện tại chưa có tài liệu y khoa nào trong danh sách đề cập cụ thể về các giai đoạn phát triển của bệnh gút hay tiêu chuẩn xác định thời điểm chuyển sang gút mạn tính."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1620,
+        "gen_tokens": 101,
+        "prompt_s": 18.1,
+        "gen_s": 14.8,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 52.81,
+        "total_s": 67.6
+      },
+      "sources": [
+        {
+          "text": "Suy gan - Suy gan là gì? - Suy gan gồm những loại nào?\nSuy gan bao gồm hai loại chính là: suy gan cấp và suy gan mạn. Suy gan cấp Suy gan cấp (thường diễn tiến trong 1 tháng, hoặc tối đa là 26 tuần) là tình trạng suy gan diễn ra trong thời gian ngắn trên người trước đó hoàn toàn khoẻ mạnh, không mắc bệnh gan. Chức năng mất dần trong vòng vài tuần hay chỉ trong vài ngày, sau khi bệnh nhân tiếp xúc với tác nhân gây tổn thương gan.4 5 6 Suy gan mạn Khác với suy gan cấp, suy gan mạn diễn tiến âm ĩ hơn, từ từ. Thường kéo dài trong nhiều tháng, nhiều năm cho đến khi biểu hiện bộc phát các triệu chứng ra ngoài. Triệu chứng âm thầm, nên nếu bệnh nhân không kiểm tra sức khoẻ định kỳ và xét nghiệm có thể sẽ không phát hiện được suy gan mạn.",
+          "question": "Suy gan là gì? - Suy gan gồm những loại nào?",
+          "link": "https://youmed.vn/tin-tuc/suy-gan/",
+          "distance": 0.11155211925506592,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Huntington - Bệnh Huntington là bệnh gì?\nCác triệu chứng bệnh Huntington có thể phát triển bất cứ lúc nào, nhưng chúng thường khởi phát ở độ tuổi 30 hoặc 40. Nếu tình trạng bệnh khởi phát trước 20 tuổi, nó được gọi là bệnh Huntington thiếu niên. Khi bệnh khởi phát sớm, các triệu chứng có phần khác nhau và bệnh có thể tiến triển nhanh hơn. Bệnh Huntington còn có một số tên gọi khác, như: - Múa giật Huntington (Huntington chorea);\n- Múa giật di truyền tiến triển mạn tính Huntington (Huntington chronic progressive hereditary chorea); Đây là bệnh hiếm gặp. Ước tính, bệnh Huntington ảnh hưởng đến khoảng 3-7/100.000 người gốc châu Âu. Bệnh dường như ít phổ biến hơn ở một số dân số khác, bao gồm cả những người gốc Nhật Bản, Trung Quốc và Châu Phi.",
+          "question": "Bệnh Huntington là bệnh gì?",
+          "link": "https://youmed.vn/tin-tuc/benh-huntington/",
+          "distance": 0.11660295724868774,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: bác sĩ cho e hỏi: e bị bệnh gút khoảng 8 năm, do cviec nên có uống rượu bia và thỉnh thoảng bị đau nhức ở ngona châ\nĐáp: cám ơn bạn đã gửi câu hỏi\n Gút là bệnh lý cơ xương khớp khá phổ biến, diễn tiến mạn tính, điều trị chủ yếu là hạn chế triệu chứng, biến chứng.",
+          "question": "bác sĩ cho e hỏi: e bị bệnh gút khoảng 8 năm, do cviec nên có uống rượu bia và thỉnh thoảng bị đau nhức ở ngona chân cái và đã hình thành các hạt tophi nen e muốn đi khám ở bệnh viện nào chuyên điều trị ạ",
+          "link": "",
+          "distance": 0.10905307531356812,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Xác định giai đoạn của bệnh HIV như thế nào?\nĐáp: Giai đoạn lâm sàng 1: Không có triệu chứng, giai đoạn này có thể kéo dài nhiều năm, trung bình khoảng 5-7 năm kể từ lúc bị nhiễm.Giai đoạn lâm sàng 2: Biểu hiện các triệu chứng của nhiễm trùng cơ hội nhẹ: viêm da, tổn thương do bệnh Zona thần kinh, các nhiễm khuẩn cấp tính ở mũi họng.",
+          "question": "Xác định giai đoạn của bệnh HIV như thế nào?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/xac-dinh-giai-doan-cua-benh-hiv-nhu-nao/",
+          "distance": 0.10678106546401978,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Tôi năm nay 32t,bị bệnh gút đã mấy năm nay.lúc đầu thì mới sưng ở đốt ngón tay,hai năm trở lại đây thì bắt đầu sưng\nĐáp: Gút là 1 bệnh khớp liên quan đến rối loạn chuyển hóa nhân purin trong protein. Bệnh mạn tính và không có biện pháp điều trị triệt để.",
+          "question": "Tôi năm nay 32t,bị bệnh gút đã mấy năm nay.lúc đầu thì mới sưng ở đốt ngón tay,hai năm trở lại đây thì bắt đầu sưng lên ở ngón chân cái.do tính chất công việc phải giao tiếp với khách hàng,tôi cũng có hay uống một vài ly rượu bia,và cũng cố gắng hạn chế bia rượu và các đồ ăn giàu chất đạm.nhưng một năm trở lại đây,cứ khoảng nửa tháng tôi lại bị cơn gút hành hạ hai đến ba lần,mỗi lần từ hai đến ba ngày,mặc dù tôi đã uống đủ các loại thuốc nam,thuốc tây để chống gút cấp và cũng kiêng cữ rượu bia và các đồ ăn nhiều đạm,cũng cố gắng tập thể dục buổi sáng hàng ngày,nhưng được vài bữa là cơn gút lại tái phát làm tôi ảnh hưởng rất nhiều đến công việc.xin bác sĩ chỉ giùm tôi phương thuốc và cách thức điều trị cơn gút một cách hiệu quả nhất (vì theo tôi biết là hiện tại chưa có phương thuốc nào điều trị dứt điểm bệnh gút).tôi xin chân thành cảm ơn bác sĩ..!!!!",
+          "link": "",
+          "distance": 0.11245596408843994,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 67.75724649429321
+}

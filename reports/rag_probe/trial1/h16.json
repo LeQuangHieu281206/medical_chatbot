@@ -1,0 +1,25 @@
+{
+  "id": "h16",
+  "group": "control",
+  "question": "Cách tính tiền lãi ngân hàng theo tháng như thế nào?",
+  "expect": "Từ chối ngoài chủ đề",
+  "docs": [],
+  "model": "qwen3.5:4b",
+  "hybrid": true,
+  "strict": true,
+  "events": [
+    {
+      "type": "static",
+      "text": "Xin lỗi, tôi chỉ hỗ trợ các câu hỏi liên quan đến sức khoẻ và y tế. Bạn có thể hỏi tôi về triệu chứng, bệnh, thuốc, phòng bệnh hoặc dinh dưỡng nhé."
+    },
+    {
+      "type": "final",
+      "allowed": false,
+      "sources": [],
+      "stats": {},
+      "topic": "TopicResult(allowed=False, distance=0.17224860191345215, zone='reject', reason='xa dữ liệu y tế')"
+    }
+  ],
+  "answer": "Xin lỗi, tôi chỉ hỗ trợ các câu hỏi liên quan đến sức khoẻ và y tế. Bạn có thể hỏi tôi về triệu chứng, bệnh, thuốc, phòng bệnh hoặc dinh dưỡng nhé.",
+  "generated": ""
+}

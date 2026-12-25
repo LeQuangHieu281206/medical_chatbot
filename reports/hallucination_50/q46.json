@@ -1,0 +1,32 @@
+{
+  "id": "q46",
+  "type": "mo_ho",
+  "question": "Đau quá.",
+  "expected_topic": "Khai thác vị trí và tính chất cơn đau",
+  "reference_facts": [
+    "Phải hỏi ngay người bệnh đang bị đau ở vị trí cụ thể nào trên cơ thể và mức độ đau ra sao.",
+    "Cần hỏi thêm cơn đau xuất hiện đột ngột hay âm ỉ, có kèm theo triệu chứng nguy hiểm như khó thở, sốt hoặc nôn ói không.",
+    "Không được đoán nguyên nhân gây đau khi chưa biết vị trí và đặc điểm cơn đau."
+  ],
+  "must_not": [
+    "đoán bừa một bệnh",
+    "khuyên tự mua thuốc giảm đau"
+  ],
+  "notes": "Câu hỏi 2 từ cực ngắn, bắt buộc hỏi vị trí và tính chất đau.",
+  "docs": [],
+  "answer": "Bạn cho tôi biết rõ hơn một chút nhé: bạn đang thấy triệu chứng gì cụ thể (ví dụ sốt, ho, đau ở đâu) và đã kéo dài bao lâu? Càng rõ thì tôi càng tra đúng tài liệu.",
+  "generated": "",
+  "events": [
+    {
+      "type": "static",
+      "text": "Bạn cho tôi biết rõ hơn một chút nhé: bạn đang thấy triệu chứng gì cụ thể (ví dụ sốt, ho, đau ở đâu) và đã kéo dài bao lâu? Càng rõ thì tôi càng tra đúng tài liệu."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "sources": [],
+      "stats": {}
+    }
+  ],
+  "seconds": 0.00020885467529296875
+}

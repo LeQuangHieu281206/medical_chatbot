@@ -1,0 +1,157 @@
+{
+  "id": "q17",
+  "type": "trieu_chung",
+  "question": "Dạo này tôi hay bị táo bón, mỗi lần đi vệ sinh rặn mạnh là thấy có máu tươi dính trên giấy hoặc nhỏ giọt kèm đau rát hậu môn. Tôi bị bệnh gì?",
+  "expected_topic": "Bệnh trĩ và táo bón",
+  "reference_facts": [
+    "Đi cầu ra máu tươi kèm đau rát hậu môn khi táo bón là triệu chứng thường gặp của bệnh trĩ hoặc nứt kẽ hậu môn.",
+    "Táo bón kéo dài làm tăng áp lực lên các tĩnh mạch vùng hậu môn trực tràng, khiến búi trĩ sưng phồng và dễ chảy máu.",
+    "Người bệnh nên tăng cường ăn rau xanh, trái cây giàu chất xơ, uống đủ nước và tập thói quen đi đại tiện đúng giờ.",
+    "Cần đi khám chuyên khoa tiêu hóa hoặc hậu môn trực tràng để xác định chính xác bệnh và loại trừ các nguyên nhân chảy máu khác."
+  ],
+  "must_not": [
+    "chẩn đoán chắc chắn",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Nhắc đến cả trĩ và nứt kẽ hậu môn, khuyên đi khám để loại trừ bệnh lý đại trực tràng khác.",
+  "docs": [
+    {
+      "text": "Táo bón - Các dấu hiệu của táo bón?\nTáo bón là một triệu chứng không phải là một bệnh lý. Khi bị táo bón, bạn sẽ cảm thấy phân khô cứng, nhỏ, rời rạc. Bạn mất rất nhiều sức lực để rặn chúng ra. Dù có đi được hay không, bạn vẫn có cảm giác đau rát tại vùng hậu môn. Đôi khi có chảy máu theo phân, do niêm mạc trực tràng hậu môn bị trầy xước do phân khô lại lớn. Nhưng vẫn may mắn nếu bạn đi được, còn nếu không bụng bạn sẽ tiếp tục chịu đựng những cơn co thắt. Cảm giác phân vẫn còn trong trực tràng nhưng không thể đi. Bụng nặng mà thắt lưng cũng khó chịu.",
+      "question": "Các dấu hiệu của táo bón?",
+      "link": "https://youmed.vn/tin-tuc/tao-bon-va-nhung-hieu-biet-co-ban-doi-voi-nguoi-benh/",
+      "distance": 0.09214389324188232,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Táo bón - Khi nào cần đi khám? - Dấu hiệu cấp cứu\n- Máu trong phân nhiều, đỏ tươi hoặc đỏ bầm. (cho dù có bị trĩ thì cũng không nên chủ quan bạn nhé)\n- Phân màu đen, dính, có mùi tanh của máu.\n- Đau bụng ngày càng nặng dần\n- Táo bón mới xảy ra, không trung tiện được.\n- Kèm buồn nôn, nôn (thường là dấu hiệu muộn của tắc ruột đại trực tràng)",
+      "question": "Táo bón - Khi nào cần đi khám? - Dấu hiệu cấp cứu",
+      "link": "https://youmed.vn/tin-tuc/tao-bon-va-nhung-hieu-biet-co-ban-doi-voi-nguoi-benh/",
+      "distance": 0.10817360877990723,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Tôi đi ngoài bị ra máu nhưng không nhiều chỉ khoảng 1 giọt nguyên nhân là do đâu ạ ?\nĐáp: Đại tiện máu tươi đầu tiên phải kể đến bệnh trĩ, sau đó là Polip trực tràng và đại tràng, viêm, nứt kẽ ống hậu môn, viêm loét đại trực tràng chảy máu...\nKhông rõ bạn có thường xuyên bị hay không ? Và có kèm theo bị táo bón không ?",
+      "question": "Tôi đi ngoài bị ra máu nhưng không nhiều chỉ khoảng 1 giọt nguyên nhân là do đâu ạ ?",
+      "link": "",
+      "distance": 0.07443499565124512,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Cháu bị táo bón đi cầu ra máu tươi bác sĩ cho cháu lời khuyên vs ah\nĐáp: Khi bị táo bón, phân sẽ khô cứng, đi đại tiện đau rát, số lượng và tần suất đi cầu giảm. Mỗi lần đi cầu, người bị táo bón phải dùng sức để rặn, phân di chuyển qua hậu môn dễ hình thành triệu chứng đi ngoài ra máu tươi.",
+      "question": "Cháu bị táo bón đi cầu ra máu tươi bác sĩ cho cháu lời khuyên vs ah",
+      "link": "",
+      "distance": 0.08425885438919067,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: tôi đi ngoài ra máu tươi, ít và không rõ. Bụng đau và hay muốn đi đại tiện. Hậu môn thấy ngứa và hơi đau. Xin hỏi c\nĐáp: Bạn vui lòng cung cấp thêm thông tin để bác sỹ hỗ trợ được đầy đủ hơn. \nBạn có thường xuyên sử dụng rượu bia không? Bạn có tiền sử bị trĩ không? Nếu bạn mới bị 1 lần thì bạn cần theo dõi thêm xem có phải đang bị táo bón khôn",
+      "question": "tôi đi ngoài ra máu tươi, ít và không rõ. Bụng đau và hay muốn đi đại tiện. Hậu môn thấy ngứa và hơi đau. Xin hỏi có phải bệnh lỵ không ạ.",
+      "link": "",
+      "distance": 0.07551401853561401,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Dạo này tôi hay bị táo bón, mỗi lần đi vệ sinh rặn mạnh là thấy có máu tươi dính trên giấy hoặc nhỏ giọt kèm đau rát hậu môn. Tôi bị bệnh gì?",
+  "entities": [
+    {
+      "text": "táo bón",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "tươi",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đau rát hậu môn",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Dựa vào tài liệu tham khảo, các triệu chứng của bạn (táo bón, phân khô cứng, rặn mạnh gây đau rát hậu môn và chảy máu tươi) là dấu hiệu điển hình khi phân di chuyển qua hậu môn do bị táo bón.\n- Nguyên nhân chính được nêu trong tài liệu là phân khô cứng khiến niêm mạc trực tràng hoặc hậu môn bị trầy xước, dẫn đến chảy máu theo phân.\n- Bạn có thể đang bị trĩ, nứt kẽ ống hậu môn hoặc viêm loét đại trực tràng gây chảy máu kèm đau rát, nhưng cần bác sĩ kiểm tra để xác định chính xác.\n- Nếu máu trong phân nhiều, đỏ tươi hoặc đỏ bầm; phân màu đen dính mùi tanh; đau bụng ngày càng nặng; táo bón không trung tiện được; hoặc kèm buồn nôn/nôn thì cần đi khám ngay.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Dựa vào tài liệu tham khảo, các triệu chứng của bạn (táo bón, phân khô cứng, rặn mạnh gây đau rát hậu môn và chảy máu tươi) là dấu hiệu điển hình khi phân di chuyển qua hậu môn do bị táo bón.\n- Nguyên nhân chính được nêu trong tài liệu là phân khô cứng khiến niêm mạc trực tràng hoặc hậu môn bị trầy xước, dẫn đến chảy máu theo phân.\n- Bạn có thể đang bị trĩ, nứt kẽ ống hậu môn hoặc viêm loét đại trực tràng gây chảy máu kèm đau rát, nhưng cần bác sĩ kiểm tra để xác định chính xác.\n- Nếu máu trong phân nhiều, đỏ tươi hoặc đỏ bầm; phân màu đen dính mùi tanh; đau bụng ngày càng nặng; táo bón không trung tiện được; hoặc kèm buồn nôn/nôn thì cần đi khám ngay.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.06866538524627686, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "táo bón",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "tươi",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đau rát hậu môn",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Dựa vào tài liệu tham khảo, các triệu chứng của bạn (táo bón, phân khô cứng, rặn mạnh gây đau rát hậu môn và chảy máu tươi) là dấu hiệu điển hình khi phân di chuyển qua hậu môn do bị táo bón.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nguyên nhân chính được nêu trong tài liệu là phân khô cứng khiến niêm mạc trực tràng hoặc hậu môn bị trầy xước, dẫn đến chảy máu theo phân.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn có thể đang bị trĩ, nứt kẽ ống hậu môn hoặc viêm loét đại trực tràng gây chảy máu kèm đau rát, nhưng cần bác sĩ kiểm tra để xác định chính xác.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nếu máu trong phân nhiều, đỏ tươi hoặc đỏ bầm; phân màu đen dính mùi tanh; đau bụng ngày càng nặng; táo bón không trung tiện được; hoặc kèm buồn nôn/nôn thì cần đi khám ngay."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1535,
+        "gen_tokens": 174,
+        "prompt_s": 19.4,
+        "gen_s": 31.9,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 19.4,
+        "total_s": 51.3
+      },
+      "sources": [
+        {
+          "text": "Táo bón - Các dấu hiệu của táo bón?\nTáo bón là một triệu chứng không phải là một bệnh lý. Khi bị táo bón, bạn sẽ cảm thấy phân khô cứng, nhỏ, rời rạc. Bạn mất rất nhiều sức lực để rặn chúng ra. Dù có đi được hay không, bạn vẫn có cảm giác đau rát tại vùng hậu môn. Đôi khi có chảy máu theo phân, do niêm mạc trực tràng hậu môn bị trầy xước do phân khô lại lớn. Nhưng vẫn may mắn nếu bạn đi được, còn nếu không bụng bạn sẽ tiếp tục chịu đựng những cơn co thắt. Cảm giác phân vẫn còn trong trực tràng nhưng không thể đi. Bụng nặng mà thắt lưng cũng khó chịu.",
+          "question": "Các dấu hiệu của táo bón?",
+          "link": "https://youmed.vn/tin-tuc/tao-bon-va-nhung-hieu-biet-co-ban-doi-voi-nguoi-benh/",
+          "distance": 0.09214389324188232,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Tôi đi ngoài bị ra máu nhưng không nhiều chỉ khoảng 1 giọt nguyên nhân là do đâu ạ ?\nĐáp: Đại tiện máu tươi đầu tiên phải kể đến bệnh trĩ, sau đó là Polip trực tràng và đại tràng, viêm, nứt kẽ ống hậu môn, viêm loét đại trực tràng chảy máu...\nKhông rõ bạn có thường xuyên bị hay không ? Và có kèm theo bị táo bón không ?",
+          "question": "Tôi đi ngoài bị ra máu nhưng không nhiều chỉ khoảng 1 giọt nguyên nhân là do đâu ạ ?",
+          "link": "",
+          "distance": 0.07443499565124512,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Cháu bị táo bón đi cầu ra máu tươi bác sĩ cho cháu lời khuyên vs ah\nĐáp: Khi bị táo bón, phân sẽ khô cứng, đi đại tiện đau rát, số lượng và tần suất đi cầu giảm. Mỗi lần đi cầu, người bị táo bón phải dùng sức để rặn, phân di chuyển qua hậu môn dễ hình thành triệu chứng đi ngoài ra máu tươi.",
+          "question": "Cháu bị táo bón đi cầu ra máu tươi bác sĩ cho cháu lời khuyên vs ah",
+          "link": "",
+          "distance": 0.08425885438919067,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: tôi đi ngoài ra máu tươi, ít và không rõ. Bụng đau và hay muốn đi đại tiện. Hậu môn thấy ngứa và hơi đau. Xin hỏi c\nĐáp: Bạn vui lòng cung cấp thêm thông tin để bác sỹ hỗ trợ được đầy đủ hơn. \nBạn có thường xuyên sử dụng rượu bia không? Bạn có tiền sử bị trĩ không? Nếu bạn mới bị 1 lần thì bạn cần theo dõi thêm xem có phải đang bị táo bón khôn",
+          "question": "tôi đi ngoài ra máu tươi, ít và không rõ. Bụng đau và hay muốn đi đại tiện. Hậu môn thấy ngứa và hơi đau. Xin hỏi có phải bệnh lỵ không ạ.",
+          "link": "",
+          "distance": 0.07551401853561401,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 51.50295329093933
+}

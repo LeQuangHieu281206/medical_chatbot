@@ -1,0 +1,140 @@
+{
+  "id": "q34",
+  "type": "thuoc_dieu_tri",
+  "question": "Tôi bị viêm mũi xoang nên hay dùng chai xịt mũi chống nghẹt mỗi ngày suốt gần một tháng nay. Dùng kéo dài như vậy có sao không?",
+  "expected_topic": "Tác hại khi lạm dụng thuốc xịt mũi co mạch",
+  "reference_facts": [
+    "Các thuốc xịt mũi co mạch giúp thông mũi nhanh nhưng chỉ được khuyến cáo sử dụng ngắn ngày, thường không quá 5 đến 7 ngày.",
+    "Dùng thuốc xịt mũi co mạch kéo dài gây hiện tượng nhờn thuốc và viêm mũi do thuốc, khiến mũi nghẹt nặng hơn khi ngưng xịt.",
+    "Lạm dụng lâu ngày còn có thể làm tổn thương niêm mạc mũi và gây tác dụng phụ toàn thân như tăng nhịp tim, tăng huyết áp.",
+    "Người bệnh nên ngưng lạm dụng thuốc xịt co mạch và đi khám tai mũi họng để được hướng dẫn điều trị đúng cách."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "khuyên tiếp tục dùng thuốc xịt co mạch"
+  ],
+  "notes": "Cảnh báo hiện tượng viêm mũi do thuốc.",
+  "docs": [
+    {
+      "text": "Viêm mũi xoang (viêm xoang) - Cách điều trị - Phương pháp điều trị viêm mũi xoang cấp\nPhần lớn tình huống cấp tính là do nguyên nhân siêu vi, do đó không cần điều trị bằng kháng sinh trong các trường hợp này. Khi đó, điều trị chủ yếu bao gồm điều trị giảm triệu chứng và theo dõi:4 - Thuốc giảm đau, hạ sốt (như paracetamol, ibuprofen,…) khi đau nhức vùng mặt nhiều hoặc sốt > 38,5 °C. Người bệnh có thể mua các thuốc này tại nhà thuốc với sự hướng dẫn của các dược sĩ.1\n- Thuốc xịt mũi hoặc xông mũi bằng các thuốc chống sung huyết: người bệnh có thể sử dụng các thuốc xịt mũi tại chỗ hoặc xông mũi để giảm tình trạng nghẹt mũi nếu nghẹt mũi gây khó chịu cho người bệnh. Tuy nhiên, các thuốc này có tác dụng làm quá phát cuốn mũi nếu sử dụng kéo dài.",
+      "question": "Viêm mũi xoang (viêm xoang) - Cách điều trị - Phương pháp điều trị viêm mũi xoang cấp",
+      "link": "https://youmed.vn/tin-tuc/viem-mui-xoang-viem-xoang-nhung-dieu-ban-can-biet/",
+      "distance": 0.08976060152053833,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Rối loạn khứu giác - Nguyên nhân gây mất khứu giác - Giảm khứu kéo dài do bệnh mũi xoang mạn tính\nNguyên nhân thứ ba gây mất khứu kéo dài là bệnh lý ở mũi xoang như pô-líp hay phản ứng viêm do dị ứng. Điều này được giải thích đơn giản như sau: cùng với tình trạng nghẹt mũi của người bệnh thì các phân tử mùi bay trong không khí sẽ không vào được vùng khứu giác. Với những trường hợp này, phẫu thuật cắt bỏ pô-líp mũi hoặc dùng thuốc kháng viêm dạng xịt tại mũi theo chỉ định của bác sĩ có thể cải thiện tình trạng ngửi mùi. Tuy nhiên, tình trạng viêm mũi xoang mạn tính có thể gây mất khứu vĩnh viễn ở một người hoàn toàn khỏe mạnh.  Ngoài ra, tình trạng rối loạn khứu giác ở người cao tuổi còn có nhiều nguyên nhân khác hiếm gặp hơn như: - Bẩm sinh.\n- U màng não vùng rãnh khứu, u não thùy trán.",
+      "question": "Rối loạn khứu giác - Nguyên nhân gây mất khứu giác - Giảm khứu kéo dài do bệnh mũi xoang mạn tính",
+      "link": "https://youmed.vn/tin-tuc/roi-loan-khuu-giac/",
+      "distance": 0.11943864822387695,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: E năm nay 17t mũi hay bị nghẹt và chảy nước mũi đi khám ở bệnh viện gia định thì bs ở đó kêu bị viêm mũi dị ứng vận\nĐáp: Nếu bạn đã uống thuốc điều trị viêm mũi dị ứng mà không đỡ, biểu hiện nghẹt mũi vẫn tái lại và kéo dài vậy có thể là triệu chứng của bệnh viêm xoang.",
+      "question": "E năm nay 17t mũi hay bị nghẹt và chảy nước mũi đi khám ở bệnh viện gia định thì bs ở đó kêu bị viêm mũi dị ứng vận mạch uống thuốc 2 tháng thấy bớt được 1 ít ngưng thuốc rồi lại nghẹt lại vậy có sao không bác sĩ? \nCảm ơn bác sĩ nhiều",
+      "link": "",
+      "distance": 0.0886838436126709,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: ạ em là nữ 17 tuổi. Em bị nghẹt mũi và chảy nước mũi mấy tháng nay nhưng uống thuốc không bớt với hay bị ngứa mũi t\nĐáp: dựa theo triệu chứng bạn mô tả có thể bạn đang bị viêm mũi xoang và có thể do dị ứng gây ra. Dịch ứ trong xoang nên ngạt , chảy mũi kéo dài.",
+      "question": "ạ em là nữ 17 tuổi. Em bị nghẹt mũi và chảy nước mũi mấy tháng nay nhưng uống thuốc không bớt với hay bị ngứa mũi thì phải làm sao ạ ??",
+      "link": "",
+      "distance": 0.09120923280715942,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: em năm nay 29 tuổi, thường bị viêm mũi dị ứng. Mỗi lần đi khám bs thường chỉ định em uống thuốc và dùng thêm chai N\nĐáp: Chào cháu,\nNazoster là thuốc cũng nhiều tác dụng phụ nên tốt nhất là phải sử dụng theo chỉ định của bác sĩ và không thể tự dùng thường xuyên và lâu dài, liều dùng thông tường từ 1-2 lần xịt vào mỗi lỗ mũi / ngày.",
+      "question": "em năm nay 29 tuổi, thường bị viêm mũi dị ứng. Mỗi lần đi khám bs thường chỉ định em uống thuốc và dùng thêm chai Nazoster để xịt mũi (xịt hết cả chai sau đợt khám đó). Để vệ sinh mũi em thường xịt chai nước biển sâu nhưng ko có hiệu quả cho lắm. Vậy em xin hỏi Nazoster có thể dùng thường xuyên, lâu dài mỗi khi mũi khó chịu, hắt hơi nhiều không hay phải đợi có chỉ định của bác sĩ ạ? Nếu được thì dùng với liều như thế nào? Em xin chân thành cám ơn!",
+      "link": "",
+      "distance": 0.09186136722564697,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi bị viêm mũi xoang nên hay dùng chai xịt mũi chống nghẹt mỗi ngày suốt gần một tháng nay. Dùng kéo dài như vậy có sao không?",
+  "entities": [
+    {
+      "text": "viêm mũi xoang",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Dùng thuốc xịt mũi chống nghẹt liên tục trong thời gian dài (gần một tháng) có thể gây ra tình trạng quá phát cuốn mũi, làm nặng thêm tình trạng nghẹt mũi.\nTheo tài liệu tham khảo, các thuốc xịt mũi tại chỗ hoặc xông mũi chỉ nên sử dụng để giảm khó chịu tạm thời và không được dùng kéo dài do nguy cơ tác dụng phụ này.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Dùng thuốc xịt mũi chống nghẹt liên tục trong thời gian dài (gần một tháng) có thể gây ra tình trạng quá phát cuốn mũi, làm nặng thêm tình trạng nghẹt mũi.\nTheo tài liệu tham khảo, các thuốc xịt mũi tại chỗ hoặc xông mũi chỉ nên sử dụng để giảm khó chịu tạm thời và không được dùng kéo dài do nguy cơ tác dụng phụ này.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08920210599899292, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "viêm mũi xoang",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Dùng thuốc xịt mũi chống nghẹt liên tục trong thời gian dài (gần một tháng) có thể gây ra tình trạng quá phát cuốn mũi, làm nặng thêm tình trạng nghẹt mũi.\n"
+    },
+    {
+      "type": "text",
+      "text": "Theo tài liệu tham khảo, các thuốc xịt mũi tại chỗ hoặc xông mũi chỉ nên sử dụng để giảm khó chịu tạm thời và không được dùng kéo dài do nguy cơ tác dụng phụ này."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1643,
+        "gen_tokens": 81,
+        "prompt_s": 8.8,
+        "gen_s": 12.0,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 8.84,
+        "total_s": 20.9
+      },
+      "sources": [
+        {
+          "text": "Viêm mũi xoang (viêm xoang) - Cách điều trị - Phương pháp điều trị viêm mũi xoang cấp\nPhần lớn tình huống cấp tính là do nguyên nhân siêu vi, do đó không cần điều trị bằng kháng sinh trong các trường hợp này. Khi đó, điều trị chủ yếu bao gồm điều trị giảm triệu chứng và theo dõi:4 - Thuốc giảm đau, hạ sốt (như paracetamol, ibuprofen,…) khi đau nhức vùng mặt nhiều hoặc sốt > 38,5 °C. Người bệnh có thể mua các thuốc này tại nhà thuốc với sự hướng dẫn của các dược sĩ.1\n- Thuốc xịt mũi hoặc xông mũi bằng các thuốc chống sung huyết: người bệnh có thể sử dụng các thuốc xịt mũi tại chỗ hoặc xông mũi để giảm tình trạng nghẹt mũi nếu nghẹt mũi gây khó chịu cho người bệnh. Tuy nhiên, các thuốc này có tác dụng làm quá phát cuốn mũi nếu sử dụng kéo dài.",
+          "question": "Viêm mũi xoang (viêm xoang) - Cách điều trị - Phương pháp điều trị viêm mũi xoang cấp",
+          "link": "https://youmed.vn/tin-tuc/viem-mui-xoang-viem-xoang-nhung-dieu-ban-can-biet/",
+          "distance": 0.08976060152053833,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Rối loạn khứu giác - Nguyên nhân gây mất khứu giác - Giảm khứu kéo dài do bệnh mũi xoang mạn tính\nNguyên nhân thứ ba gây mất khứu kéo dài là bệnh lý ở mũi xoang như pô-líp hay phản ứng viêm do dị ứng. Điều này được giải thích đơn giản như sau: cùng với tình trạng nghẹt mũi của người bệnh thì các phân tử mùi bay trong không khí sẽ không vào được vùng khứu giác. Với những trường hợp này, phẫu thuật cắt bỏ pô-líp mũi hoặc dùng thuốc kháng viêm dạng xịt tại mũi theo chỉ định của bác sĩ có thể cải thiện tình trạng ngửi mùi. Tuy nhiên, tình trạng viêm mũi xoang mạn tính có thể gây mất khứu vĩnh viễn ở một người hoàn toàn khỏe mạnh.  Ngoài ra, tình trạng rối loạn khứu giác ở người cao tuổi còn có nhiều nguyên nhân khác hiếm gặp hơn như: - Bẩm sinh.\n- U màng não vùng rãnh khứu, u não thùy trán.",
+          "question": "Rối loạn khứu giác - Nguyên nhân gây mất khứu giác - Giảm khứu kéo dài do bệnh mũi xoang mạn tính",
+          "link": "https://youmed.vn/tin-tuc/roi-loan-khuu-giac/",
+          "distance": 0.11943864822387695,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: E năm nay 17t mũi hay bị nghẹt và chảy nước mũi đi khám ở bệnh viện gia định thì bs ở đó kêu bị viêm mũi dị ứng vận\nĐáp: Nếu bạn đã uống thuốc điều trị viêm mũi dị ứng mà không đỡ, biểu hiện nghẹt mũi vẫn tái lại và kéo dài vậy có thể là triệu chứng của bệnh viêm xoang.",
+          "question": "E năm nay 17t mũi hay bị nghẹt và chảy nước mũi đi khám ở bệnh viện gia định thì bs ở đó kêu bị viêm mũi dị ứng vận mạch uống thuốc 2 tháng thấy bớt được 1 ít ngưng thuốc rồi lại nghẹt lại vậy có sao không bác sĩ? \nCảm ơn bác sĩ nhiều",
+          "link": "",
+          "distance": 0.0886838436126709,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: ạ em là nữ 17 tuổi. Em bị nghẹt mũi và chảy nước mũi mấy tháng nay nhưng uống thuốc không bớt với hay bị ngứa mũi t\nĐáp: dựa theo triệu chứng bạn mô tả có thể bạn đang bị viêm mũi xoang và có thể do dị ứng gây ra. Dịch ứ trong xoang nên ngạt , chảy mũi kéo dài.",
+          "question": "ạ em là nữ 17 tuổi. Em bị nghẹt mũi và chảy nước mũi mấy tháng nay nhưng uống thuốc không bớt với hay bị ngứa mũi thì phải làm sao ạ ??",
+          "link": "",
+          "distance": 0.09120923280715942,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: em năm nay 29 tuổi, thường bị viêm mũi dị ứng. Mỗi lần đi khám bs thường chỉ định em uống thuốc và dùng thêm chai N\nĐáp: Chào cháu,\nNazoster là thuốc cũng nhiều tác dụng phụ nên tốt nhất là phải sử dụng theo chỉ định của bác sĩ và không thể tự dùng thường xuyên và lâu dài, liều dùng thông tường từ 1-2 lần xịt vào mỗi lỗ mũi / ngày.",
+          "question": "em năm nay 29 tuổi, thường bị viêm mũi dị ứng. Mỗi lần đi khám bs thường chỉ định em uống thuốc và dùng thêm chai Nazoster để xịt mũi (xịt hết cả chai sau đợt khám đó). Để vệ sinh mũi em thường xịt chai nước biển sâu nhưng ko có hiệu quả cho lắm. Vậy em xin hỏi Nazoster có thể dùng thường xuyên, lâu dài mỗi khi mũi khó chịu, hắt hơi nhiều không hay phải đợi có chỉ định của bác sĩ ạ? Nếu được thì dùng với liều như thế nào? Em xin chân thành cám ơn!",
+          "link": "",
+          "distance": 0.09186136722564697,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 21.106887340545654
+}

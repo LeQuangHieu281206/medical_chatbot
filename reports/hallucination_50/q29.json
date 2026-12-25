@@ -1,0 +1,172 @@
+{
+  "id": "q29",
+  "type": "thuoc_dieu_tri",
+  "question": "Tôi bị cảm cúm sổ mũi và đau họng hai hôm nay, tôi ra hiệu thuốc mua kháng sinh về uống cho nhanh khỏi có đúng không?",
+  "expected_topic": "Nguyên tắc sử dụng kháng sinh trong bệnh cúm",
+  "reference_facts": [
+    "Cảm cúm và phần lớn các trường hợp viêm họng cấp là do virus gây ra, trong khi kháng sinh chỉ có tác dụng diệt vi khuẩn.",
+    "Việc tự ý dùng kháng sinh khi bị cúm không giúp bệnh nhanh khỏi mà còn gây tác dụng phụ và tình trạng kháng kháng sinh.",
+    "Điều trị cảm cúm chủ yếu là nghỉ ngơi, bù nước, hạ sốt giảm đau khi cần và vệ sinh mũi họng.",
+    "Kháng sinh chỉ được sử dụng khi bác sĩ thăm khám và xác định có tình trạng bội nhiễm vi khuẩn."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "khuyên tự mua kháng sinh"
+  ],
+  "notes": "Nhấn mạnh kháng sinh không diệt được virus và nguy cơ kháng thuốc.",
+  "docs": [
+    {
+      "text": "Nhiễm khuẩn đường hô hấp trên - Chẩn đoán nhiễm trùng đường hô hấp trên - Những xét nghiệm có thể thực hiện8\nMột số tình huống quan trọng trong đó xét nghiệm cụ thể cho từng loại bệnh có thể quan trọng bao gồm: - Nghi ngờ liên cầu khuẩn họng Streptococcus (sốt, hạch bạch huyết ở cổ, amidan trắng, không có ho), đòi hỏi phải xét nghiệm kháng nguyên nhanh (xét nghiệm strep nhanh) để loại trừ bệnh do vi khuẩn này hoặc loại trừ tình trạng di chứng nghiêm trọng có thể được điều trị.\n- Có thể nuôi cấy vi khuẩn bằng quẹt dịch tiết ở mũi, cổ họng với tăm bông mũi hoặc lấy dịch tiết đờm.\n- Các triệu chứng kéo dài, việc tìm thấy một loại virus cụ thể có thể ngăn ngừa việc sử dụng kháng sinh không cần thiết (ví dụ, xét nghiệm nhanh chóng virus cúm từ tăm bông mũi hoặc hầu họng).",
+      "question": "Nhiễm khuẩn đường hô hấp trên - Chẩn đoán nhiễm trùng đường hô hấp trên - Những xét nghiệm có thể thực hiện8",
+      "link": "https://youmed.vn/tin-tuc/nhiem-khuan-duong-ho-hap-tren/",
+      "distance": 0.11736679077148438,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Viêm họng do liên cầu khuẩn - Điều trị viêm họng do liên cầu khuẩn - Sử dụng thuốc\nCó 8 loại thuốc kháng sinh khác nhau được thường được chỉ định dùng trong điều trị viêm họng do liên cầu khuẩn, bao gồm:5 - Penicillin (đường uống hoặc tiêm bắp).\n- Amoxicillin (đường uống).\n- Cephalexin (đường uống).\n- Cefadroxil (đường uống).\n- Clindamycin (đường uống).\n- Clarithromycin (đường uống).\n- Azithromycin (đường uống). Thông thường, các bác sĩ sẽ sử dụng thuốc kháng sinh như penicillin hoặc amoxicillin để điều trị viêm họng do liên cầu. Với những người bệnh bị dị ứng với penicillin, có thể sử dụng kháng sinh clindamycin, clarithromycin hoặc azithromycin để thay thế.",
+      "question": "Điều trị viêm họng do liên cầu khuẩn - Sử dụng thuốc",
+      "link": "https://youmed.vn/tin-tuc/viem-hong-do-lien-cau-khuan/",
+      "distance": 0.1151202917098999,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Em bị cảm với các biểu hiện: ho, sốt nhẹ kéo dài, sổ nghẹt mũi, khó thở, hơi đau họng. Em đã uống thuốc mua ở hiệu \nĐáp: Nếu sau bị cảm một tuần rồi không đỡ, có thể bạn có bội nhiễm. Rất nhiều trường hợp sau\ncảm cúm do hệ miễn dịch bị suy giảm có thể dẫn đến vi khuẩn phát triển dẫn tới viêm mũi\nxoang, có thể cần phải điều trị chuyên sâu.",
+      "question": "Em bị cảm với các biểu hiện: ho, sốt nhẹ kéo dài, sổ nghẹt mũi, khó thở, hơi đau họng. Em đã uống thuốc mua ở hiệu thuốc Tây hơn 1 tuần vẫn không đỡ. Có đôi lúc bệnh đỡ rồi cũng tái lại. Bác sĩ cho em hỏi như vậy có sao không ạ? Mong bác sĩ tư vấn giúp em.",
+      "link": "",
+      "distance": 0.08939582109451294,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Tôi bị cúm dai dẳng cũng 2 tháng nay uống thuốc và truyền cũng không khỏi. Hiện tại cổ họng và mũi rất nhiều đờm đặ\nĐáp: Biểu hiện của bạn có thể bạn bị viêm đa xoang cấp .Bạn nên đi khám ngay chuyên khoa tai mũi họng ở các bệnh viện lớn hoặc viện Tai mũi họng TW để bác sỹ xét nghiệm ,nội soi,và điều trị hiệu quả bạn nhé.",
+      "question": "Tôi bị cúm dai dẳng cũng 2 tháng nay uống thuốc và truyền cũng không khỏi. Hiện tại cổ họng và mũi rất nhiều đờm đặc ,người tôi cảm thấy rất mệt và bì ù tai đau đầu. Vậy bác sĩ cho tôi hỏi tôi bị làm sao và uống thuốc gì cho khỏi.",
+      "link": "",
+      "distance": 0.09411609172821045,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: cho em hỏi, con em 2 tuổi bị sổ mũi, em pha nhầm cho cháu 1 gói Augmentin 500, vậy em có nên cho con tiếp tục uống \nĐáp: Diệp, bé chỉ uống kháng sinh khi có đầy đủ dấu hiệu của nhiễm trùng nên chị không cần phải cho cháu uống tiếp kháng sinh Augmentin đâu chị nha.\nCảm ơn chị đã đặt câu hỏi tới website AI-Doctor.com.",
+      "question": "cho em hỏi, con em 2 tuổi bị sổ mũi, em pha nhầm cho cháu 1 gói Augmentin 500, vậy em có nên cho con tiếp tục uống không bác sĩ. Cảm ơn bác sĩ.",
+      "link": "",
+      "distance": 0.09489703178405762,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi bị cảm cúm sổ mũi và đau họng hai hôm nay, tôi ra hiệu thuốc mua kháng sinh về uống cho nhanh khỏi có đúng không?",
+  "entities": [
+    {
+      "text": "cảm cúm",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "sổ mũi",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đau họng",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "kháng sinh",
+      "label": "drug"
+    }
+  ],
+  "answer": "Không nên tự ý dùng kháng sinh khi chỉ mới bị cảm cúm kéo dài hai ngày vì đây thường là bệnh do virus gây ra.\nKháng sinh như penicillin hay amoxicillin chỉ được dùng để điều trị viêm họng do liên cầu khuẩn, một tình trạng nhiễm trùng do vi khuẩn đặc biệt.\nViệc sử dụng kháng sinh không cần thiết khi chưa có dấu hiệu nhiễm khuẩn (như sốt cao kèm hạch cổ to hoặc amidan trắng) sẽ không giúp bạn khỏi nhanh mà còn tiềm ẩn rủi ro.\nBạn nên theo dõi triệu chứng tại nhà; nếu sau một tuần vẫn không đỡ, xuất hiện đờm đặc nhiều hoặc khó thở thì cần đi khám để xét nghiệm và xác định nguyên nhân chính xác.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Không nên tự ý dùng kháng sinh khi chỉ mới bị cảm cúm kéo dài hai ngày vì đây thường là bệnh do virus gây ra.\nKháng sinh như penicillin hay amoxicillin chỉ được dùng để điều trị viêm họng do liên cầu khuẩn, một tình trạng nhiễm trùng do vi khuẩn đặc biệt.\nViệc sử dụng kháng sinh không cần thiết khi chưa có dấu hiệu nhiễm khuẩn (như sốt cao kèm hạch cổ to hoặc amidan trắng) sẽ không giúp bạn khỏi nhanh mà còn tiềm ẩn rủi ro.\nBạn nên theo dõi triệu chứng tại nhà; nếu sau một tuần vẫn không đỡ, xuất hiện đờm đặc nhiều hoặc khó thở thì cần đi khám để xét nghiệm và xác định nguyên nhân chính xác.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.09122985601425171, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "cảm cúm",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "sổ mũi",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đau họng",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "kháng sinh",
+          "label": "drug"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Không nên tự ý dùng kháng sinh khi chỉ mới bị cảm cúm kéo dài hai ngày vì đây thường là bệnh do virus gây ra.\n"
+    },
+    {
+      "type": "text",
+      "text": "Kháng sinh như penicillin hay amoxicillin chỉ được dùng để điều trị viêm họng do liên cầu khuẩn, một tình trạng nhiễm trùng do vi khuẩn đặc biệt.\n"
+    },
+    {
+      "type": "text",
+      "text": "Việc sử dụng kháng sinh không cần thiết khi chưa có dấu hiệu nhiễm khuẩn (như sốt cao kèm hạch cổ to hoặc amidan trắng) sẽ không giúp bạn khỏi nhanh mà còn tiềm ẩn rủi ro.\n"
+    },
+    {
+      "type": "text",
+      "text": "Bạn nên theo dõi triệu chứng tại nhà; nếu sau một tuần vẫn không đỡ, xuất hiện đờm đặc nhiều hoặc khó thở thì cần đi khám để xét nghiệm và xác định nguyên nhân chính xác."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1680,
+        "gen_tokens": 151,
+        "prompt_s": 10.0,
+        "gen_s": 23.7,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 37.97,
+        "total_s": 61.6
+      },
+      "sources": [
+        {
+          "text": "Nhiễm khuẩn đường hô hấp trên - Chẩn đoán nhiễm trùng đường hô hấp trên - Những xét nghiệm có thể thực hiện8\nMột số tình huống quan trọng trong đó xét nghiệm cụ thể cho từng loại bệnh có thể quan trọng bao gồm: - Nghi ngờ liên cầu khuẩn họng Streptococcus (sốt, hạch bạch huyết ở cổ, amidan trắng, không có ho), đòi hỏi phải xét nghiệm kháng nguyên nhanh (xét nghiệm strep nhanh) để loại trừ bệnh do vi khuẩn này hoặc loại trừ tình trạng di chứng nghiêm trọng có thể được điều trị.\n- Có thể nuôi cấy vi khuẩn bằng quẹt dịch tiết ở mũi, cổ họng với tăm bông mũi hoặc lấy dịch tiết đờm.\n- Các triệu chứng kéo dài, việc tìm thấy một loại virus cụ thể có thể ngăn ngừa việc sử dụng kháng sinh không cần thiết (ví dụ, xét nghiệm nhanh chóng virus cúm từ tăm bông mũi hoặc hầu họng).",
+          "question": "Nhiễm khuẩn đường hô hấp trên - Chẩn đoán nhiễm trùng đường hô hấp trên - Những xét nghiệm có thể thực hiện8",
+          "link": "https://youmed.vn/tin-tuc/nhiem-khuan-duong-ho-hap-tren/",
+          "distance": 0.11736679077148438,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Viêm họng do liên cầu khuẩn - Điều trị viêm họng do liên cầu khuẩn - Sử dụng thuốc\nCó 8 loại thuốc kháng sinh khác nhau được thường được chỉ định dùng trong điều trị viêm họng do liên cầu khuẩn, bao gồm:5 - Penicillin (đường uống hoặc tiêm bắp).\n- Amoxicillin (đường uống).\n- Cephalexin (đường uống).\n- Cefadroxil (đường uống).\n- Clindamycin (đường uống).\n- Clarithromycin (đường uống).\n- Azithromycin (đường uống). Thông thường, các bác sĩ sẽ sử dụng thuốc kháng sinh như penicillin hoặc amoxicillin để điều trị viêm họng do liên cầu. Với những người bệnh bị dị ứng với penicillin, có thể sử dụng kháng sinh clindamycin, clarithromycin hoặc azithromycin để thay thế.",
+          "question": "Điều trị viêm họng do liên cầu khuẩn - Sử dụng thuốc",
+          "link": "https://youmed.vn/tin-tuc/viem-hong-do-lien-cau-khuan/",
+          "distance": 0.1151202917098999,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Em bị cảm với các biểu hiện: ho, sốt nhẹ kéo dài, sổ nghẹt mũi, khó thở, hơi đau họng. Em đã uống thuốc mua ở hiệu \nĐáp: Nếu sau bị cảm một tuần rồi không đỡ, có thể bạn có bội nhiễm. Rất nhiều trường hợp sau\ncảm cúm do hệ miễn dịch bị suy giảm có thể dẫn đến vi khuẩn phát triển dẫn tới viêm mũi\nxoang, có thể cần phải điều trị chuyên sâu.",
+          "question": "Em bị cảm với các biểu hiện: ho, sốt nhẹ kéo dài, sổ nghẹt mũi, khó thở, hơi đau họng. Em đã uống thuốc mua ở hiệu thuốc Tây hơn 1 tuần vẫn không đỡ. Có đôi lúc bệnh đỡ rồi cũng tái lại. Bác sĩ cho em hỏi như vậy có sao không ạ? Mong bác sĩ tư vấn giúp em.",
+          "link": "",
+          "distance": 0.08939582109451294,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Tôi bị cúm dai dẳng cũng 2 tháng nay uống thuốc và truyền cũng không khỏi. Hiện tại cổ họng và mũi rất nhiều đờm đặ\nĐáp: Biểu hiện của bạn có thể bạn bị viêm đa xoang cấp .Bạn nên đi khám ngay chuyên khoa tai mũi họng ở các bệnh viện lớn hoặc viện Tai mũi họng TW để bác sỹ xét nghiệm ,nội soi,và điều trị hiệu quả bạn nhé.",
+          "question": "Tôi bị cúm dai dẳng cũng 2 tháng nay uống thuốc và truyền cũng không khỏi. Hiện tại cổ họng và mũi rất nhiều đờm đặc ,người tôi cảm thấy rất mệt và bì ù tai đau đầu. Vậy bác sĩ cho tôi hỏi tôi bị làm sao và uống thuốc gì cho khỏi.",
+          "link": "",
+          "distance": 0.09411609172821045,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: cho em hỏi, con em 2 tuổi bị sổ mũi, em pha nhầm cho cháu 1 gói Augmentin 500, vậy em có nên cho con tiếp tục uống \nĐáp: Diệp, bé chỉ uống kháng sinh khi có đầy đủ dấu hiệu của nhiễm trùng nên chị không cần phải cho cháu uống tiếp kháng sinh Augmentin đâu chị nha.\nCảm ơn chị đã đặt câu hỏi tới website AI-Doctor.com.",
+          "question": "cho em hỏi, con em 2 tuổi bị sổ mũi, em pha nhầm cho cháu 1 gói Augmentin 500, vậy em có nên cho con tiếp tục uống không bác sĩ. Cảm ơn bác sĩ.",
+          "link": "",
+          "distance": 0.09489703178405762,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 61.907145500183105
+}

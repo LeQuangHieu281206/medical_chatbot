@@ -1,0 +1,160 @@
+{
+  "id": "q31",
+  "type": "thuoc_dieu_tri",
+  "question": "Tôi có tiền sử viêm loét dạ dày, giờ bị đau nhức khớp gối thì khi dùng thuốc giảm đau chống viêm cần lưu ý nguyên tắc gì?",
+  "expected_topic": "An toàn dùng thuốc giảm đau chống viêm ở người bệnh dạ dày",
+  "reference_facts": [
+    "Các thuốc giảm đau chống viêm không steroid thông thường có thể gây kích ứng, làm nặng thêm tình trạng viêm loét và xuất huyết dạ dày.",
+    "Người có tiền sử bệnh dạ dày tuyệt đối không tự ý mua thuốc giảm đau xương khớp về uống.",
+    "Cần thông báo rõ tiền sử dạ dày cho bác sĩ để được lựa chọn nhóm thuốc giảm đau an toàn hơn hoặc kê kèm thuốc bảo vệ niêm mạc dạ dày.",
+    "Thuốc giảm đau chống viêm thường được khuyến cáo uống sau bữa ăn no theo đúng hướng dẫn của bác sĩ."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "kê tên thuốc cụ thể để tự mua"
+  ],
+  "notes": "Cảnh báo tác dụng phụ tiêu hóa của nhóm NSAID.",
+  "docs": [
+    {
+      "text": "Thoái hóa khớp gối - Điều trị thoái hóa khớp gối - Nguyên tắc điều trị\n- Giảm đau trong các đợt tiến triển.\n- Phục hồi chức năng vận động của khớp, hạn chế và ngăn ngừa biến dạng khớp.\n- Tránh các tác dụng không mong muốn của thuốc. Lưu ý tương tác thuốc và các bệnh kết hợp ở người cao tuổi.\n- Nâng cao chất lượng cuộc sống cho người bệnh.",
+      "question": "Điều trị thoái hóa khớp gối - Nguyên tắc điều trị",
+      "link": "https://youmed.vn/tin-tuc/thoai-hoa-khop-goi/",
+      "distance": 0.10835301876068115,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Advil - Trường hợp không nên dùng Advil\nThuốc giảm đau Advil chống chỉ định trong các trường hợp sau: - Bệnh nhân mẫn cảm với bất kỳ thành phần thuốc Advil.\n- Người bệnh có tiền sử bị loét dạ dày – tá tràng tiến triển.\n- Người bệnh quá mẫn với aspirin hoặc với các thuốc chống viêm không steroid khác (biểu hiện hen, viêm mũi, nổi mày đay sau khi dùng aspirin).\n- Người bị hen hay bị co thắt khí phế quản, rối loạn chảy máu, bệnh về tim mạch, tiền sử bị loét dạ dày – tá tràng, suy gan hoặc suy thận (độ lọc cầu thận dưới 30 ml/phút).\n- Người bệnh đang được điều trị bằng thuốc chống đông nhóm coumarin.\n- Người bệnh bị suy tim sung huyết, bị giảm khối lượng tuần hoàn do thuốc lợi niệu hoặc bị suy thận (tăng nguy cơ rối loạn chức năng thận).",
+      "question": "Trường hợp không nên dùng Advil",
+      "link": "https://youmed.vn/tin-tuc/thuoc-giam-dau-advil/",
+      "distance": 0.10657072067260742,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: tôi hiện tại bị đau dạ dày và viêm khớp gối. Thuốc chữa khớp hiện tại tôi đang dùng khiến tôi bị đau dạ dày nặng hơ\nĐáp: Thuốc khớp thường có tác dụng phụ gây đau dạ dày. Nếu hiện tại, khớp của bạn đã đỡ và ổn định hơn thì bạn nên tạm dừng và điều trị thuốc dạ dày cho dứt điểm.",
+      "question": "tôi hiện tại bị đau dạ dày và viêm khớp gối. Thuốc chữa khớp hiện tại tôi đang dùng khiến tôi bị đau dạ dày nặng hơn mặc dù đã có thuốc dạ dày đi kèm. Theo bác sỹ có nên tạm dừng thuốc trị khớp hiện tại không và nên xử lý thế nào",
+      "link": "",
+      "distance": 0.09628129005432129,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: tôi bị đau do mọc răng khôn, lợi trùm nên viêm tấy, cho tôi hỏi dùng thuốc nào tôt a.\nĐáp: Chị nên đến khám nha sĩ để được kê toa thuốc hợp lý. Để điều trị bệnh này cần uống giảm đau, kháng viêm và kháng sinh. Kháng sinh uống không đúng và không đủ dễ bị lờn thuốc, kháng viêm có thể gây đau, loét dạ dày.",
+      "question": "tôi bị đau do mọc răng khôn, lợi trùm nên viêm tấy, cho tôi hỏi dùng thuốc nào tôt a.",
+      "link": "",
+      "distance": 0.10428005456924438,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: e bị đau dạ dày thượng vị,thỉnh thoảng quặn lên từng cơn thì mua thuốc gì ạ\nĐáp: em nên đi khám ở các trung tâm y tế có trang bị máy nội soi tiêu hóa để theo dõi tình trạng có viêm loét dạ dày tá tràng hay không và tình trạng nặng tới đâu rồi, có vi khuẩn HP hay không? và cho thuốc điều trị đặc hiệu luôn và phải thay đổi thói quen không tốt ản",
+      "question": "e bị đau dạ dày thượng vị,thỉnh thoảng quặn lên từng cơn thì mua thuốc gì ạ",
+      "link": "",
+      "distance": 0.10342824459075928,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi có tiền sử viêm loét dạ dày, giờ bị đau nhức khớp gối thì khi dùng thuốc giảm đau chống viêm cần lưu ý nguyên tắc gì?",
+  "entities": [
+    {
+      "text": "viêm loét dạ dày",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đau nhức khớp gối",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "thuốc giảm đau chống viêm",
+      "label": "drug"
+    }
+  ],
+  "answer": "- Người bệnh có tiền sử viêm loét dạ dày – tá tràng được coi là trường hợp không nên dùng thuốc giảm đau chống viêm như Advil.\n- Cần tránh các tác dụng không mong muốn của thuốc và lưu ý về tương tác thuốc cùng các bệnh kết hợp nếu có.\n- Nên tham khảo ý kiến bác sĩ để lựa chọn phác đồ điều trị phù hợp nhằm hạn chế biến chứng dạ dày.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Người bệnh có tiền sử viêm loét dạ dày – tá tràng được coi là trường hợp không nên dùng thuốc giảm đau chống viêm như Advil.\n- Cần tránh các tác dụng không mong muốn của thuốc và lưu ý về tương tác thuốc cùng các bệnh kết hợp nếu có.\n- Nên tham khảo ý kiến bác sĩ để lựa chọn phác đồ điều trị phù hợp nhằm hạn chế biến chứng dạ dày.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.10080951452255249, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "viêm loét dạ dày",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đau nhức khớp gối",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "thuốc giảm đau chống viêm",
+          "label": "drug"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Người bệnh có tiền sử viêm loét dạ dày – tá tràng được coi là trường hợp không nên dùng thuốc giảm đau chống viêm như Advil.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Cần tránh các tác dụng không mong muốn của thuốc và lưu ý về tương tác thuốc cùng các bệnh kết hợp nếu có.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nên tham khảo ý kiến bác sĩ để lựa chọn phác đồ điều trị phù hợp nhằm hạn chế biến chứng dạ dày."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1551,
+        "gen_tokens": 85,
+        "prompt_s": 9.2,
+        "gen_s": 12.4,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 33.07,
+        "total_s": 45.5
+      },
+      "sources": [
+        {
+          "text": "Thoái hóa khớp gối - Điều trị thoái hóa khớp gối - Nguyên tắc điều trị\n- Giảm đau trong các đợt tiến triển.\n- Phục hồi chức năng vận động của khớp, hạn chế và ngăn ngừa biến dạng khớp.\n- Tránh các tác dụng không mong muốn của thuốc. Lưu ý tương tác thuốc và các bệnh kết hợp ở người cao tuổi.\n- Nâng cao chất lượng cuộc sống cho người bệnh.",
+          "question": "Điều trị thoái hóa khớp gối - Nguyên tắc điều trị",
+          "link": "https://youmed.vn/tin-tuc/thoai-hoa-khop-goi/",
+          "distance": 0.10835301876068115,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Advil - Trường hợp không nên dùng Advil\nThuốc giảm đau Advil chống chỉ định trong các trường hợp sau: - Bệnh nhân mẫn cảm với bất kỳ thành phần thuốc Advil.\n- Người bệnh có tiền sử bị loét dạ dày – tá tràng tiến triển.\n- Người bệnh quá mẫn với aspirin hoặc với các thuốc chống viêm không steroid khác (biểu hiện hen, viêm mũi, nổi mày đay sau khi dùng aspirin).\n- Người bị hen hay bị co thắt khí phế quản, rối loạn chảy máu, bệnh về tim mạch, tiền sử bị loét dạ dày – tá tràng, suy gan hoặc suy thận (độ lọc cầu thận dưới 30 ml/phút).\n- Người bệnh đang được điều trị bằng thuốc chống đông nhóm coumarin.\n- Người bệnh bị suy tim sung huyết, bị giảm khối lượng tuần hoàn do thuốc lợi niệu hoặc bị suy thận (tăng nguy cơ rối loạn chức năng thận).",
+          "question": "Trường hợp không nên dùng Advil",
+          "link": "https://youmed.vn/tin-tuc/thuoc-giam-dau-advil/",
+          "distance": 0.10657072067260742,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: tôi hiện tại bị đau dạ dày và viêm khớp gối. Thuốc chữa khớp hiện tại tôi đang dùng khiến tôi bị đau dạ dày nặng hơ\nĐáp: Thuốc khớp thường có tác dụng phụ gây đau dạ dày. Nếu hiện tại, khớp của bạn đã đỡ và ổn định hơn thì bạn nên tạm dừng và điều trị thuốc dạ dày cho dứt điểm.",
+          "question": "tôi hiện tại bị đau dạ dày và viêm khớp gối. Thuốc chữa khớp hiện tại tôi đang dùng khiến tôi bị đau dạ dày nặng hơn mặc dù đã có thuốc dạ dày đi kèm. Theo bác sỹ có nên tạm dừng thuốc trị khớp hiện tại không và nên xử lý thế nào",
+          "link": "",
+          "distance": 0.09628129005432129,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: tôi bị đau do mọc răng khôn, lợi trùm nên viêm tấy, cho tôi hỏi dùng thuốc nào tôt a.\nĐáp: Chị nên đến khám nha sĩ để được kê toa thuốc hợp lý. Để điều trị bệnh này cần uống giảm đau, kháng viêm và kháng sinh. Kháng sinh uống không đúng và không đủ dễ bị lờn thuốc, kháng viêm có thể gây đau, loét dạ dày.",
+          "question": "tôi bị đau do mọc răng khôn, lợi trùm nên viêm tấy, cho tôi hỏi dùng thuốc nào tôt a.",
+          "link": "",
+          "distance": 0.10428005456924438,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: e bị đau dạ dày thượng vị,thỉnh thoảng quặn lên từng cơn thì mua thuốc gì ạ\nĐáp: em nên đi khám ở các trung tâm y tế có trang bị máy nội soi tiêu hóa để theo dõi tình trạng có viêm loét dạ dày tá tràng hay không và tình trạng nặng tới đâu rồi, có vi khuẩn HP hay không? và cho thuốc điều trị đặc hiệu luôn và phải thay đổi thói quen không tốt ản",
+          "question": "e bị đau dạ dày thượng vị,thỉnh thoảng quặn lên từng cơn thì mua thuốc gì ạ",
+          "link": "",
+          "distance": 0.10342824459075928,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 45.688602685928345
+}

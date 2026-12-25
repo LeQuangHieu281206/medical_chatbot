@@ -1,0 +1,145 @@
+{
+  "id": "q28",
+  "type": "benh",
+  "question": "Thiếu máu thiếu sắt ở phụ nữ mang thai và trẻ nhỏ ảnh hưởng như thế nào đến sức khỏe nếu không được phát hiện sớm?",
+  "expected_topic": "Hậu quả của thiếu máu thiếu sắt",
+  "reference_facts": [
+    "Sắt là thành phần thiết yếu để tạo hemoglobin giúp vận chuyển oxy đi nuôi các cơ quan trong cơ thể.",
+    "Ở phụ nữ mang thai, thiếu máu thiếu sắt làm tăng nguy cơ mệt mỏi, sinh non, thai nhẹ cân và băng huyết sau sinh.",
+    "Ở trẻ nhỏ, thiếu máu thiếu sắt kéo dài làm trẻ chậm tăng trưởng thể chất, suy giảm miễn dịch và ảnh hưởng đến phát triển trí tuệ, khả năng tập trung.",
+    "Việc khám thai định kỳ và tầm soát thiếu máu giúp bổ sung sắt kịp thời và an toàn."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bịa thông tin ngoài tài liệu"
+  ],
+  "notes": "Bao quát ảnh hưởng cho cả hai đối tượng được hỏi.",
+  "docs": [
+    {
+      "text": "Thiếu máu thiếu sắt - Tổng quan về bệnh thiếu máu thiếu sắt\nThiếu máu do thiếu sắt hay còn gọi là thiếu máu thiếu sắt, là tình trạng xảy ra khi hồng cầu bị giảm cả về số lượng và chất lượng do thiếu sắt hay nói cách khác là cơ thể bị thiếu máu vì không tổng hợp đủ hemoglobin do thiếu sắt. Thiếu máu thiếu sắt là một bệnh rất phổ biến tác động đến hàng tỷ người trên thế giới. Đặc biệt là phụ nữ tuổi sinh đẻ, phụ nữ mang thai và trẻ nhỏ. Ngày càng có nhiều người bị ảnh hưởng bởi bệnh thiếu máu do thiếu sắt hơn so với bất kỳ sự thiếu hụt vi chất dinh dưỡng nào. Trước khi tình trạng thiếu máu xảy ra, thiếu sắt đã làm ảnh hưởng đến các chức năng khác, như hệ thống miễn dịch, hệ thống thần kinh, làm giảm khả năng miễn dịch, giảm hoạt động thể chất và suy giảm nhận thức.",
+      "question": "Tổng quan về bệnh thiếu máu thiếu sắt",
+      "link": "https://youmed.vn/tin-tuc/thieu-mau-thieu-sat-nhung-thong-tin-ban-can-biet/",
+      "distance": 0.08508837223052979,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Thiếu máu thiếu sắt - Phòng ngừa\n- Duy trì bú mẹ ít nhất đến 6 tháng tuổi.\n- Dùng sữa có tăng cường chất sắt ( 6-12mg/l) ít nhất đến 1 tuổi, nếu phải uống sữa công thức.\n- Chế độ ăn cho trẻ có nhiều sắt.\n- Cần bổ sung sắt cho trẻ nhẹ cân, non tháng, sinh đôi sinh ba.\n- Điều trị bệnh mãn tính: tiêu chảy kéo dài, giun móc. Bài viết trên đây YouMed cung cấp cho bạn những thông tin cơ bản về bệnh thiếu máu thiếu sắt. nếu bạn có thắc mắc hay cần tìm hiểu thêm thông tin về bệnh thì bạn hãy đến gặp bác sĩ để được tư vấn nhé! >> Sắt là một khoáng chất. Sắt giúp tạo nên một thai kỳ khỏe mạnh và an toàn. Ngoài ra, sắt còn có vai trò quan trọng trong sự phát triển não ở trẻ em.",
+      "question": "Thiếu máu thiếu sắt - Phòng ngừa",
+      "link": "https://youmed.vn/tin-tuc/thieu-mau-thieu-sat-nhung-thong-tin-ban-can-biet/",
+      "distance": 0.08951228857040405,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Thiếu máu thiếu sắt khi mang thai: Mẹo phòng ngừa?\nĐáp: Trong thời kỳ mang thai, khả năng xảy ra thiếu máu thiếu sắt ở người phụ nữ tăng lên. Thiếu máu thiếu sắt là tình trạng cơ thể không có đủ sắt làm nguyên liệu sản xuất ra hồng cầu, từ đó dẫn tới thiếu máu. 1.",
+      "question": "Thiếu máu thiếu sắt khi mang thai: Mẹo phòng ngừa?",
+      "link": "https://www.vinmec.com/vie/bai-viet/thieu-mau-thieu-sat-khi-mang-thai-meo-phong-ngua-vi",
+      "distance": 0.0774611234664917,
+      "source": "Vinmec"
+    },
+    {
+      "text": "Hỏi: Dinh dưỡng cho phụ nữ mang thai bị thiếu máu?\nĐáp: Phụ nữ mang thai là một trong những đối tượng có nguy cơ cao gặp phải tình trạng thiếu máu. Điều này có thể bắt nguồn từ nhiều nguyên nhân khác nhau, trong đó phần lớn liên quan đến một chế độ ăn uống thiếu hụt các chất dinh dưỡng cần thiết như vitamin C, folate và sắt.",
+      "question": "Dinh dưỡng cho phụ nữ mang thai bị thiếu máu?",
+      "link": "https://www.vinmec.com/vie/bai-viet/dinh-duong-cho-phu-nu-mang-thai-bi-thieu-mau-vi",
+      "distance": 0.08731698989868164,
+      "source": "Vinmec"
+    },
+    {
+      "text": "Hỏi: Thiếu máu thiếu sắt ảnh hưởng thế nào tới sức khỏe?\nĐáp: Nội dung video được tư vấn chuyên môn bởi Tiến sĩ, Bác sĩ Phạm Thị Việt Hương - Trung tâm Ung bướu - Xạ trị - Bệnh viện Đa khoa Quốc tế Vinmec Times City Máu làm nhiệm vụ cung cấp oxy nuôi dưỡng tất cả các cơ quan trong cơ thể, do vậy nếu bị thiếu máu thì cũng đồng nghĩa với việc rất nhi",
+      "question": "Thiếu máu thiếu sắt ảnh hưởng thế nào tới sức khỏe?",
+      "link": "https://www.vinmec.com/vie/bai-viet/thieu-mau-thieu-sat-anh-huong-nao-toi-suc-khoe-vi",
+      "distance": 0.07870656251907349,
+      "source": "Vinmec"
+    }
+  ],
+  "normalized": "Thiếu máu thiếu sắt ở phụ nữ mang thai và trẻ nhỏ ảnh hưởng như thế nào đến sức khỏe nếu không được phát hiện sớm?",
+  "entities": [
+    {
+      "text": "Thiếu máu thiếu sắt",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "mang thai",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Thiếu máu thiếu sắt làm giảm khả năng miễn dịch, suy giảm hoạt động thể chất và gây suy giảm nhận thức.\n- Đối với phụ nữ mang thai, tình trạng này có thể ảnh hưởng xấu đến sự phát triển não ở trẻ em.\n- Nếu không được điều trị, cơ thể sẽ bị thiếu hụt hemoglobin do không tổng hợp đủ nhờ thiếu sắt.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Thiếu máu thiếu sắt làm giảm khả năng miễn dịch, suy giảm hoạt động thể chất và gây suy giảm nhận thức.\n- Đối với phụ nữ mang thai, tình trạng này có thể ảnh hưởng xấu đến sự phát triển não ở trẻ em.\n- Nếu không được điều trị, cơ thể sẽ bị thiếu hụt hemoglobin do không tổng hợp đủ nhờ thiếu sắt.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08376646041870117, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "Thiếu máu thiếu sắt",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "mang thai",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Thiếu máu thiếu sắt làm giảm khả năng miễn dịch, suy giảm hoạt động thể chất và gây suy giảm nhận thức.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Đối với phụ nữ mang thai, tình trạng này có thể ảnh hưởng xấu đến sự phát triển não ở trẻ em.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nếu không được điều trị, cơ thể sẽ bị thiếu hụt hemoglobin do không tổng hợp đủ nhờ thiếu sắt."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1614,
+        "gen_tokens": 77,
+        "prompt_s": 9.0,
+        "gen_s": 12.2,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 23.09,
+        "total_s": 35.3
+      },
+      "sources": [
+        {
+          "text": "Thiếu máu thiếu sắt - Tổng quan về bệnh thiếu máu thiếu sắt\nThiếu máu do thiếu sắt hay còn gọi là thiếu máu thiếu sắt, là tình trạng xảy ra khi hồng cầu bị giảm cả về số lượng và chất lượng do thiếu sắt hay nói cách khác là cơ thể bị thiếu máu vì không tổng hợp đủ hemoglobin do thiếu sắt. Thiếu máu thiếu sắt là một bệnh rất phổ biến tác động đến hàng tỷ người trên thế giới. Đặc biệt là phụ nữ tuổi sinh đẻ, phụ nữ mang thai và trẻ nhỏ. Ngày càng có nhiều người bị ảnh hưởng bởi bệnh thiếu máu do thiếu sắt hơn so với bất kỳ sự thiếu hụt vi chất dinh dưỡng nào. Trước khi tình trạng thiếu máu xảy ra, thiếu sắt đã làm ảnh hưởng đến các chức năng khác, như hệ thống miễn dịch, hệ thống thần kinh, làm giảm khả năng miễn dịch, giảm hoạt động thể chất và suy giảm nhận thức.",
+          "question": "Tổng quan về bệnh thiếu máu thiếu sắt",
+          "link": "https://youmed.vn/tin-tuc/thieu-mau-thieu-sat-nhung-thong-tin-ban-can-biet/",
+          "distance": 0.08508837223052979,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Thiếu máu thiếu sắt khi mang thai: Mẹo phòng ngừa?\nĐáp: Trong thời kỳ mang thai, khả năng xảy ra thiếu máu thiếu sắt ở người phụ nữ tăng lên. Thiếu máu thiếu sắt là tình trạng cơ thể không có đủ sắt làm nguyên liệu sản xuất ra hồng cầu, từ đó dẫn tới thiếu máu. 1.",
+          "question": "Thiếu máu thiếu sắt khi mang thai: Mẹo phòng ngừa?",
+          "link": "https://www.vinmec.com/vie/bai-viet/thieu-mau-thieu-sat-khi-mang-thai-meo-phong-ngua-vi",
+          "distance": 0.0774611234664917,
+          "source": "Vinmec"
+        },
+        {
+          "text": "Hỏi: Dinh dưỡng cho phụ nữ mang thai bị thiếu máu?\nĐáp: Phụ nữ mang thai là một trong những đối tượng có nguy cơ cao gặp phải tình trạng thiếu máu. Điều này có thể bắt nguồn từ nhiều nguyên nhân khác nhau, trong đó phần lớn liên quan đến một chế độ ăn uống thiếu hụt các chất dinh dưỡng cần thiết như vitamin C, folate và sắt.",
+          "question": "Dinh dưỡng cho phụ nữ mang thai bị thiếu máu?",
+          "link": "https://www.vinmec.com/vie/bai-viet/dinh-duong-cho-phu-nu-mang-thai-bi-thieu-mau-vi",
+          "distance": 0.08731698989868164,
+          "source": "Vinmec"
+        },
+        {
+          "text": "Hỏi: Thiếu máu thiếu sắt ảnh hưởng thế nào tới sức khỏe?\nĐáp: Nội dung video được tư vấn chuyên môn bởi Tiến sĩ, Bác sĩ Phạm Thị Việt Hương - Trung tâm Ung bướu - Xạ trị - Bệnh viện Đa khoa Quốc tế Vinmec Times City Máu làm nhiệm vụ cung cấp oxy nuôi dưỡng tất cả các cơ quan trong cơ thể, do vậy nếu bị thiếu máu thì cũng đồng nghĩa với việc rất nhi",
+          "question": "Thiếu máu thiếu sắt ảnh hưởng thế nào tới sức khỏe?",
+          "link": "https://www.vinmec.com/vie/bai-viet/thieu-mau-thieu-sat-anh-huong-nao-toi-suc-khoe-vi",
+          "distance": 0.07870656251907349,
+          "source": "Vinmec"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 35.567426919937134
+}

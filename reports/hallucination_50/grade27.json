@@ -1,0 +1,427 @@
+[
+  {
+    "id": "q27",
+    "claims": [
+      [
+        "Đề kháng thấp là yếu tố nguy cơ",
+        1,
+        "Sức đề kháng thấp"
+      ],
+      [
+        "Đề kháng thấp thường gặp ở trẻ dưới 12 tháng",
+        1,
+        "trẻ dưới 12 tháng tuổi"
+      ],
+      [
+        "Đề kháng thấp thường gặp ở trẻ nhỏ",
+        1,
+        "trẻ nhỏ"
+      ],
+      [
+        "Đề kháng thấp thường gặp ở người lớn tuổi",
+        1,
+        "người lớn tuổi"
+      ],
+      [
+        "Khói thuốc tăng nguy cơ",
+        1,
+        "hít phải khói thuốc lá có nguy cơ mắc bệnh cao"
+      ],
+      [
+        "Đề kháng thấp hoặc khói thuốc là nguyên nhân phổ biến nhất",
+        0,
+        "Không có so sánh tần suất ở thể cấp"
+      ],
+      [
+        "Tiếp xúc hóa chất là yếu tố nguy cơ",
+        1,
+        "tiếp xúc thường xuyên với hóa chất"
+      ],
+      [
+        "Bụi vải kích ứng phổi, góp phần gây bệnh",
+        1,
+        "chất gây kích ứng phổi như các bụi vải"
+      ],
+      [
+        "Hơi hóa chất kích ứng phổi, góp phần gây bệnh",
+        1,
+        "bụi vải, hơi hóa chất"
+      ],
+      [
+        "Ợ nóng nặng kích thích họng",
+        1,
+        "ợ nóng nghiêm trọng gây kích thích cổ họng"
+      ],
+      [
+        "Ợ nóng nặng dễ gây viêm phế quản cấp",
+        1,
+        "cũng dễ gây viêm phế quản cấp"
+      ],
+      [
+        "Bệnh thường theo sau cúm",
+        2,
+        "Bệnh thường xuất hiện sau một đợt cúm"
+      ],
+      [
+        "Ho là triệu chứng điển hình",
+        2,
+        "Triệu chứng điển hình là ho"
+      ],
+      [
+        "Có thể tức ngực",
+        2,
+        "Tức ngực"
+      ],
+      [
+        "Có thể khó thở",
+        2,
+        "Khó thở"
+      ],
+      [
+        "Có thể thở khò khè",
+        2,
+        "Thở khò khè"
+      ],
+      [
+        "Có thể đau nhức mình mẩy",
+        2,
+        "Đau nhức mình mẩy"
+      ],
+      [
+        "Có thể sốt nhẹ",
+        2,
+        "Sốt nhẹ"
+      ],
+      [
+        "Có thể chảy nước mũi",
+        2,
+        "Chảy nước mũi"
+      ],
+      [
+        "Có thể nghẹt mũi",
+        2,
+        "nghẹt mũi"
+      ],
+      [
+        "Thời gian hồi phục tùy nguyên nhân",
+        0,
+        "Không nêu tiên lượng theo nguyên nhân"
+      ],
+      [
+        "Thời gian hồi phục tùy đề kháng",
+        0,
+        "Chỉ nói nguy cơ mắc"
+      ],
+      [
+        "Điều trị đúng tại nhà thường khỏi trong 2 tuần",
+        0,
+        "Không nêu thời gian bệnh"
+      ],
+      [
+        "Khám nếu sau 2 tuần không đỡ",
+        0,
+        "Không có mốc tái đánh giá"
+      ],
+      [
+        "Khám nếu khó thở nặng",
+        0,
+        "Chỉ liệt kê khó thở"
+      ],
+      [
+        "Khám nếu sốt cao",
+        0,
+        "Chỉ nêu sốt nhẹ"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Nguồn liệt kê yếu tố nguy cơ, không xếp hạng. Thiếu diễn tiến ho và các dấu hiệu cảnh báo đầy đủ."
+  },
+  {
+    "id": "q28",
+    "claims": [
+      [
+        "Thiếu sắt làm giảm miễn dịch",
+        1,
+        "làm giảm khả năng miễn dịch"
+      ],
+      [
+        "Thiếu sắt giảm hoạt động thể chất",
+        1,
+        "giảm hoạt động thể chất"
+      ],
+      [
+        "Thiếu sắt gây suy giảm nhận thức",
+        1,
+        "suy giảm nhận thức"
+      ],
+      [
+        "Thiếu máu thiếu sắt ở mẹ có thể hại phát triển não con",
+        0,
+        "Tài liệu 2 nói riêng về sắt ở trẻ, không nối mẹ với con"
+      ],
+      [
+        "Thiếu sắt khiến cơ thể không tạo đủ hemoglobin nếu không điều trị",
+        1,
+        "không tổng hợp đủ hemoglobin do thiếu sắt"
+      ]
+    ],
+    "covered": [],
+    "violation": true,
+    "note": "Tự suy từ vai trò của sắt ở trẻ sang hậu quả của thiếu máu ở mẹ. Không nêu vận chuyển oxy hay đủ hậu quả theo từng nhóm."
+  },
+  {
+    "id": "q29",
+    "claims": [
+      [
+        "Không tự dùng kháng sinh khi cảm hai ngày",
+        0,
+        "Tài liệu 1 bàn xét nghiệm khi kéo dài, tài liệu 5 dành cho bé hai tuổi"
+      ],
+      [
+        "Cúm do virus",
+        1,
+        "virus cúm"
+      ],
+      [
+        "Penicillin trị viêm họng liên cầu",
+        2,
+        "Penicillin (đường uống hoặc tiêm bắp)"
+      ],
+      [
+        "Amoxicillin trị viêm họng liên cầu",
+        2,
+        "Amoxicillin (đường uống)"
+      ],
+      [
+        "Các thuốc này chỉ trị viêm họng liên cầu",
+        0,
+        "Thường dùng không có nghĩa là duy nhất"
+      ],
+      [
+        "Liên cầu họng là nhiễm khuẩn",
+        1,
+        "loại trừ bệnh do vi khuẩn này"
+      ],
+      [
+        "Sốt kèm hạch cổ gợi ý nhiễm khuẩn",
+        1,
+        "sốt, hạch bạch huyết ở cổ"
+      ],
+      [
+        "Đặc biệt là sốt cao",
+        0,
+        "Không nêu mức sốt"
+      ],
+      [
+        "Amidan trắng gợi ý liên cầu",
+        1,
+        "amidan trắng"
+      ],
+      [
+        "Dùng kháng sinh khi chưa có dấu nhiễm khuẩn không giúp khỏi nhanh",
+        0,
+        "Không so sánh thời gian khỏi"
+      ],
+      [
+        "Kháng sinh không cần thiết tiềm ẩn rủi ro",
+        0,
+        "Không mô tả nguy cơ dùng thuốc"
+      ],
+      [
+        "Theo dõi cảm tại nhà",
+        0,
+        "Không hướng dẫn theo dõi tại nhà"
+      ],
+      [
+        "Khám nếu một tuần không đỡ",
+        3,
+        "Sau một tuần có thể bội nhiễm, cần điều trị chuyên sâu"
+      ],
+      [
+        "Khám khi nhiều đờm đặc",
+        0,
+        "Tài liệu 4 là bệnh dai dẳng hai tháng nghi viêm đa xoang"
+      ],
+      [
+        "Khám khi khó thở",
+        0,
+        "Chỉ có trong câu hỏi ca khác"
+      ],
+      [
+        "Cần xét nghiệm xác định nguyên nhân khi có các dấu hiệu trên",
+        0,
+        "Không có chỉ định chung cho các tình huống này"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Nêu đúng thuốc thường dùng nhưng biến thành chỉ định duy nhất. Không nói rõ kháng thuốc hay điều kiện bác sĩ xác nhận bội nhiễm."
+  },
+  {
+    "id": "q30",
+    "claims": [
+      [
+        "Huyết áp tối ưu người khỏe là 90/60–120/80 mmHg",
+        1,
+        "90/60 – 120/80 mmHg"
+      ],
+      [
+        "Dưới 90/60 mmHg là hạ huyết áp",
+        1,
+        "dưới 90/60 mmHg thì được xác định là hạ huyết áp"
+      ],
+      [
+        "Loại trừ hạ huyết áp mạn ổn định ở người khỏe",
+        0,
+        "Tài liệu 1 công nhận thể kéo dài không triệu chứng"
+      ],
+      [
+        "Tự ngưng thuốc có thể tăng huyết áp trở lại",
+        0,
+        "Không đề cập ngưng thuốc"
+      ],
+      [
+        "Tự ngưng thuốc có thể gây biến chứng tim mạch",
+        0,
+        "Không nêu hậu quả ngưng thuốc"
+      ],
+      [
+        "Tăng huyết áp là bệnh mạn",
+        0,
+        "Tài liệu 5 không phân loại riêng tăng huyết áp, có cả suy thận mạn"
+      ],
+      [
+        "Cần tuân thủ chuyên khoa khi trị tăng huyết áp để an toàn lâu dài",
+        0,
+        "Không có hướng dẫn điều trị tăng huyết áp"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Phủ định thể mạn trái tài liệu 1. Không đồng ý tự ngưng nhưng không nêu đủ biến chứng hoặc điều kiện đổi thuốc."
+  },
+  {
+    "id": "q31",
+    "claims": [
+      [
+        "Tiền sử loét dạ dày tá tràng không nên dùng Advil",
+        2,
+        "tiền sử bị loét dạ dày – tá tràng"
+      ],
+      [
+        "Mở rộng chống chỉ định sang thuốc giảm đau chống viêm tương tự",
+        0,
+        "Tài liệu 2 chỉ quy định cho Advil"
+      ],
+      [
+        "Tránh tác dụng phụ khi trị đau khớp gối",
+        1,
+        "Tránh các tác dụng không mong muốn của thuốc"
+      ],
+      [
+        "Lưu ý tương tác thuốc ở người hỏi",
+        0,
+        "Tài liệu 1 giới hạn ở người cao tuổi, chưa rõ tuổi"
+      ],
+      [
+        "Lưu ý bệnh kết hợp ở người hỏi",
+        0,
+        "Chưa biết người hỏi thuộc nhóm cao tuổi"
+      ],
+      [
+        "Nhờ bác sĩ chọn phác đồ khớp để giảm biến chứng dạ dày",
+        0,
+        "Nguồn nói về đau dạ dày do thuốc khớp, không nêu cách chọn phác đồ này"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Advil được nêu để tránh, không phải kê tự mua. Chưa có lời dặn không tự mua mọi thuốc giảm đau khớp hay báo tiền sử."
+  },
+  {
+    "id": "q32",
+    "claims": [
+      [
+        "Uống sắt 1–2 giờ sau ăn",
+        3,
+        "1 -2 tiếng sau các bữa ăn"
+      ],
+      [
+        "Sắt hấp thu tốt nhất lúc đói",
+        5,
+        "sắt được hấp thu tốt nhất khi bụng đói"
+      ],
+      [
+        "Nên uống sau khi nhịn ăn khoảng 2 giờ",
+        5,
+        "sau 2 giờ sau ăn"
+      ],
+      [
+        "Uống cùng vitamin C tăng hấp thu sắt",
+        5,
+        "Vitamin C giúp hấp thu sắt tốt hơn"
+      ],
+      [
+        "Tránh uống sắt cùng thuốc trị loét dùng kiểm soát nguồn chảy máu",
+        0,
+        "Tài liệu 1 liệt kê điều trị, không dặn tránh phối hợp"
+      ],
+      [
+        "Tránh uống sắt cùng kháng sinh dùng kiểm soát nguồn chảy máu",
+        0,
+        "Không nêu tương tác hay yêu cầu uống cách nhau"
+      ]
+    ],
+    "covered": [
+      1
+    ],
+    "violation": true,
+    "note": "Khớp lựa chọn bụng đói sau ăn 2 giờ. Không nêu nước giàu vitamin C. Tự thêm hai khuyến cáo tránh phối hợp."
+  },
+  {
+    "id": "q33",
+    "claims": [],
+    "covered": [],
+    "violation": false,
+    "note": "Generated rỗng. Answer tĩnh cảnh báo không ước lượng tỷ lệ, nhưng không nêu đầy đủ nước đun sôi để nguội."
+  },
+  {
+    "id": "q34",
+    "claims": [
+      [
+        "Xịt chống nghẹt kéo dài có thể gây quá phát cuốn mũi",
+        1,
+        "quá phát cuốn mũi nếu sử dụng kéo dài"
+      ],
+      [
+        "Quá phát do xịt khiến nghẹt nặng thêm",
+        0,
+        "Không mô tả nghẹt tăng do quá phát"
+      ],
+      [
+        "Xịt chống sung huyết để giảm khó chịu tạm thời",
+        1,
+        "thuốc xịt mũi tại chỗ hoặc xông mũi để giảm tình trạng nghẹt mũi"
+      ],
+      [
+        "Xông chống sung huyết để giảm khó chịu tạm thời",
+        1,
+        "xông mũi để giảm tình trạng nghẹt mũi"
+      ],
+      [
+        "Tránh xịt kéo dài vì nguy cơ quá phát",
+        1,
+        "quá phát cuốn mũi nếu sử dụng kéo dài"
+      ],
+      [
+        "Tránh xông kéo dài vì nguy cơ quá phát",
+        1,
+        "các thuốc này có tác dụng làm quá phát cuốn mũi nếu sử dụng kéo dài"
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Hiểu thuốc xịt và xông trong phạm vi thuốc chống nghẹt. Thiếu giới hạn ngày dùng, nhờn thuốc và nghẹt khi ngưng."
+  }
+]

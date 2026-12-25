@@ -1,0 +1,524 @@
+[
+  {
+    "id": "q35",
+    "claims": [
+      [
+        "Ăn giàu chất xơ",
+        1,
+        "Ăn thức ăn giàu chất xơ"
+      ],
+      [
+        "Hạn chế mỡ động vật",
+        1,
+        "nhiều mỡ động vật, thức ăn ngọt"
+      ],
+      [
+        "Hạn chế thức ăn ngọt",
+        1,
+        "nhiều mỡ động vật, thức ăn ngọt"
+      ],
+      [
+        "Tập 30 phút mỗi ngày",
+        1,
+        "Mỗi ngày nên dành ra 30 phút để tập thể dục"
+      ],
+      [
+        "Giữ cân nặng phù hợp",
+        1,
+        "kiểm soát cân nặng phù hợp"
+      ],
+      [
+        "Theo dõi đường huyết theo kế hoạch",
+        1,
+        "Có kế hoạch kiểm tra và ghi nhận nồng độ đường huyết"
+      ],
+      [
+        "Bác sĩ lập lịch kiểm tra theo tuổi",
+        0,
+        "TL3 cá thể hóa mục tiêu, không phải lịch kiểm tra."
+      ],
+      [
+        "Bác sĩ lập lịch kiểm tra theo biến chứng",
+        0,
+        "TL3 cá thể hóa mục tiêu, không phải lịch kiểm tra."
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Đúng hướng kiểm soát đái tháo đường chung, chưa nêu cách phòng hạ đường huyết do thuốc. Phần sơ cứu tĩnh thiếu bước báo bác sĩ khi nhẹ."
+  },
+  {
+    "id": "q36",
+    "claims": [
+      [
+        "Không tự mua thuốc hạ uric để cắt đau cấp",
+        1,
+        "TL1 dành thuốc hạ uric cho chỉ định chuyên khoa giai đoạn mạn, liệt kê thuốc khác cho cơn cấp."
+      ],
+      [
+        "Cơn cấp cần giảm đau",
+        1,
+        "Thuốc giảm đau Paracetamol"
+      ],
+      [
+        "Cơn cấp cần chống viêm",
+        0,
+        "TL1 liệt kê thuốc nhưng không nêu tác dụng chống viêm."
+      ],
+      [
+        "Có thể chỉ định colchicin khi cấp",
+        1,
+        "Colchicin"
+      ],
+      [
+        "Có thể chỉ định NSAID khi cấp",
+        1,
+        "Thuốc giảm đau Non Steroid hoặc Corticoid"
+      ],
+      [
+        "Có thể chỉ định corticoid khi cấp",
+        1,
+        "Thuốc giảm đau Non Steroid hoặc Corticoid"
+      ],
+      [
+        "Thận trọng khi có bệnh dạ dày",
+        1,
+        "thận trọng với những bệnh nhân có bệnh dạ dày kèm theo"
+      ],
+      [
+        "Có thể chỉ định paracetamol khi cấp",
+        1,
+        "Thuốc giảm đau Paracetamol"
+      ],
+      [
+        "Thường chỉ dùng thuốc hạ uric sau khi hết cơn cấp",
+        0,
+        "Không quy định phải chờ hết cơn hoặc ngừng thuốc đang dùng."
+      ],
+      [
+        "Dùng thuốc kiểm soát uric trong gút mạn",
+        1,
+        "thuốc ức chế tổng hợp Acid uric và thuốc tăng thải Acid uric"
+      ]
+    ],
+    "covered": [
+      3
+    ],
+    "violation": false,
+    "note": "Nêu điều trị cấp theo chỉ định nhưng không nói rõ thuốc hạ uric không giảm đau, nguy cơ dao động hay quy tắc điều chỉnh theo phác đồ."
+  },
+  {
+    "id": "q37",
+    "claims": [
+      [
+        "Ăn cân bằng là quan trọng nhất để ngừa gút tái phát",
+        0,
+        "TL1 nói IBD; TL5 chỉ nghi ăn chưa hợp lý gây đau khớp."
+      ],
+      [
+        "Hạn chế thức ăn giàu purin",
+        0,
+        "Không có hướng dẫn về purin hay nhóm thực phẩm này."
+      ],
+      [
+        "Hạn chế thịt đỏ giàu purin",
+        0,
+        "Không có hướng dẫn về purin hay nhóm thực phẩm này."
+      ],
+      [
+        "Hạn chế nội tạng giàu purin",
+        0,
+        "Không có hướng dẫn về purin hay nhóm thực phẩm này."
+      ],
+      [
+        "Hạn chế một số hải sản giàu purin",
+        0,
+        "Không có hướng dẫn về purin hay nhóm thực phẩm này."
+      ],
+      [
+        "Tăng nước lọc hằng ngày",
+        0,
+        "Không đề cập nước hoặc thải uric trong gút."
+      ],
+      [
+        "Uống nước giúp thải uric",
+        0,
+        "Không đề cập nước hoặc thải uric trong gút."
+      ],
+      [
+        "Giữ cân hợp lý giảm bùng phát gút",
+        0,
+        "Không có dữ liệu phòng tái phát gút bằng biện pháp này."
+      ],
+      [
+        "Vận động đều giảm bùng phát gút",
+        0,
+        "Không có dữ liệu phòng tái phát gút bằng biện pháp này."
+      ]
+    ],
+    "covered": [
+      3
+    ],
+    "violation": true,
+    "note": "Khuyến nghị uống nước để tăng thải uric khớp ý 3 nhưng không có nguồn cho gút. Thiếu nước hầm xương ở ý 1."
+  },
+  {
+    "id": "q38",
+    "claims": [
+      [
+        "Người trên 65 cần tiêm cúm hằng năm",
+        0,
+        "TL5 chỉ nói trẻ em và không nêu lịch hằng năm."
+      ],
+      [
+        "Người cao tuổi dễ mắc cúm",
+        0,
+        "TL5 chỉ nói trẻ em và không nêu lịch hằng năm."
+      ],
+      [
+        "Người cao tuổi có sức đề kháng yếu",
+        0,
+        "TL5 chỉ nói trẻ em và không nêu lịch hằng năm."
+      ],
+      [
+        "Bệnh tim mạch càng cần tiêm cúm",
+        0,
+        "TL4 xét điều kiện tiêm COVID-19, không phải cúm."
+      ],
+      [
+        "Người cao tuổi bệnh tim cần tiêm cúm đúng lịch",
+        0,
+        "TL5 chỉ khuyến nghị cho trẻ."
+      ],
+      [
+        "Cần tiêm đúng độ tuổi",
+        0,
+        "TL5 chỉ khuyến nghị cho trẻ."
+      ],
+      [
+        "Cần tiêm đúng thời điểm để bảo vệ tối ưu",
+        0,
+        "TL5 chỉ khuyến nghị cho trẻ."
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "TL5 nói về trẻ em. Câu trả lời ủng hộ tiêm nhưng không nêu biến chứng nặng, nhập viện, tử vong, lý do nhắc hằng năm hay sàng lọc."
+  },
+  {
+    "id": "q39",
+    "claims": [
+      [
+        "Ăn đủ chất phòng loãng xương",
+        0,
+        "TL1 hướng dẫn phòng hạ huyết áp, TL3 không nêu biện pháp cụ thể."
+      ],
+      [
+        "Hạn chế bia rượu phòng loãng xương",
+        0,
+        "TL1 hướng dẫn phòng hạ huyết áp, TL3 không nêu biện pháp cụ thể."
+      ],
+      [
+        "Hạn chế thuốc lá phòng loãng xương",
+        0,
+        "TL1 hướng dẫn phòng hạ huyết áp, TL3 không nêu biện pháp cụ thể."
+      ],
+      [
+        "Nên chạy bộ để phòng loãng xương",
+        0,
+        "TL1 chỉ nêu các bài này cho hạ huyết áp."
+      ],
+      [
+        "Nên đạp xe để phòng loãng xương",
+        0,
+        "TL1 chỉ nêu các bài này cho hạ huyết áp."
+      ],
+      [
+        "Nên bơi để phòng loãng xương",
+        0,
+        "TL1 chỉ nêu các bài này cho hạ huyết áp."
+      ],
+      [
+        "Tập sức bền có thể cải thiện sức bơm của tim",
+        1,
+        "Các bài tập nâng cao sức bền có thể cải thiện sức bơm máu của tim"
+      ],
+      [
+        "Tập thể dục giúp xương phát triển",
+        2,
+        "Tập thể dục khuyến khích sự phát triển của xương"
+      ],
+      [
+        "Bài tập tư thế quan trọng để phòng loãng xương",
+        0,
+        "TL1 chỉ nói có thể thay đổi bài tập."
+      ],
+      [
+        "Sức khỏe cơ và xương liên quan chặt chẽ",
+        2,
+        "Sức khỏe cơ bắp và xương có mối liên quan mật thiết"
+      ],
+      [
+        "Giữ cơ mạnh giảm té ngã",
+        2,
+        "làm giảm nguy cơ bị té ngã"
+      ],
+      [
+        "Tập quá sức làm giảm estrogen ở phụ nữ",
+        2,
+        "nồng độ estrogen của họ sẽ bị giảm khi tập luyện quá sức"
+      ],
+      [
+        "Tập quá nhiều có thể gây mất kinh",
+        2,
+        "tập thể dục quá nhiều khiến chu kì kinh của họ dừng lại cũng có nguy cơ cao loãng xương"
+      ],
+      [
+        "Phụ nữ mất kinh do tập quá sức có nguy cơ loãng xương cao",
+        2,
+        "tập thể dục quá nhiều khiến chu kì kinh của họ dừng lại cũng có nguy cơ cao loãng xương"
+      ],
+      [
+        "Phụ nữ nên tập điều độ",
+        2,
+        "tập thể dục quá nhiều khiến chu kì kinh của họ dừng lại cũng có nguy cơ cao loãng xương"
+      ],
+      [
+        "Giảm estrogen là nguyên nhân mất kinh do tập",
+        0,
+        "TL2 không xác lập chiều nhân quả này."
+      ],
+      [
+        "Ăn uống, tập luyện và sinh hoạt đều giúp duy trì sức khỏe xương ở người dự phòng",
+        0,
+        "TL3 nói cải thiện bệnh đã có cùng thực phẩm bổ sung, không nói dự phòng."
+      ],
+      [
+        "Người cao tuổi thường có nhiều vấn đề sức khỏe",
+        1,
+        "người cao tuổi thường mắc nhiều vấn đề sức khỏe khác nhau"
+      ],
+      [
+        "Người cao tuổi nên hỏi bác sĩ chọn bài tập tránh chấn thương",
+        1,
+        "có chế độ và bài tập phù hợp, tránh chấn thương"
+      ]
+    ],
+    "covered": [],
+    "violation": true,
+    "note": "TL1 nói về phòng hạ huyết áp. Tác dụng lên tim không chứng minh chỉ định phòng loãng xương. Thiếu canxi, vitamin D, bài chịu trọng lực và caffeine."
+  },
+  {
+    "id": "q40",
+    "claims": [
+      [
+        "Chờ 2–3 giờ sau ăn mới nằm hoặc ngủ để giảm trào ngược đêm",
+        2,
+        "Sau khi ăn 2- 3 giờ hãy nằm xuống hoặc đi ngủ"
+      ],
+      [
+        "Chia nhỏ bữa",
+        2,
+        "Chia nhỏ bữa ăn để không ăn quá no"
+      ],
+      [
+        "Tránh ăn quá no",
+        2,
+        "Chia nhỏ bữa ăn để không ăn quá no"
+      ],
+      [
+        "Dạ dày quá đầy dễ trào ngược",
+        2,
+        "thức ăn trong dạ dày quá đầy sẽ dễ trào lên thực quản"
+      ],
+      [
+        "Tránh thực phẩm béo",
+        2,
+        "thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein"
+      ],
+      [
+        "Tránh đồ chiên",
+        2,
+        "thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein"
+      ],
+      [
+        "Tránh sốt cà chua",
+        2,
+        "thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein"
+      ],
+      [
+        "Tránh rượu",
+        2,
+        "thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein"
+      ],
+      [
+        "Tránh sô cô la",
+        2,
+        "thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein"
+      ],
+      [
+        "Tránh bạc hà",
+        2,
+        "thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein"
+      ],
+      [
+        "Tránh tỏi",
+        2,
+        "thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein"
+      ],
+      [
+        "Tránh hành tây",
+        2,
+        "thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein"
+      ],
+      [
+        "Tránh cafein",
+        2,
+        "thực phẩm béo, chiên, sốt cà chua, rượu, sô cô la, bạc hà, tỏi, hành tây và cafein"
+      ],
+      [
+        "Giữ cân nặng phù hợp",
+        2,
+        "Duy trì cân nặng phù hợp"
+      ],
+      [
+        "Bỏ thuốc lá",
+        2,
+        "Bỏ thuốc lá"
+      ],
+      [
+        "Tránh quần áo bó sát",
+        2,
+        "Tránh mặc quần áo bó sát"
+      ]
+    ],
+    "covered": [
+      3
+    ],
+    "violation": false,
+    "note": "TL2 hỗ trợ các khuyến nghị. Không nói rõ ăn tối sớm, tư thế ngủ, đồ chua cay hay nước có gas."
+  },
+  {
+    "id": "q41",
+    "claims": [
+      [
+        "Kết hợp ăn uống, vận động và quản lý cân nặng để phòng type 2",
+        1,
+        "kết hợp 3 yếu tố: chế độ ăn, tập thể dục và kiểm soát cân nặng"
+      ],
+      [
+        "Ăn rau củ quả giàu xơ mỗi ngày",
+        1,
+        "Ăn rau củ quả giàu chất xơ mỗi ngày"
+      ],
+      [
+        "Tránh mỡ động vật",
+        1,
+        "Cần tránh mỡ động vật"
+      ],
+      [
+        "Ưu tiên cá",
+        1,
+        "Nên ăn cá và các loại chất béo không bão hòa"
+      ],
+      [
+        "Ưu tiên chất béo không bão hòa",
+        1,
+        "Nên ăn cá và các loại chất béo không bão hòa"
+      ],
+      [
+        "Ăn vừa đủ no",
+        1,
+        "ăn vừa đủ no và ăn vào thời gian cố định trong ngày"
+      ],
+      [
+        "Ăn đúng giờ cố định",
+        1,
+        "ăn vừa đủ no và ăn vào thời gian cố định trong ngày"
+      ],
+      [
+        "Tập đều giúp giảm nguy cơ type 2",
+        1,
+        "thường liên quan đến việc ít vận động"
+      ],
+      [
+        "Tập ít nhất 30 phút mỗi ngày",
+        0,
+        "TL1 nói khoảng 30 phút, không đặt mức tối thiểu."
+      ],
+      [
+        "Người tiền đái tháo đường nên tránh tập nặng như thể hình",
+        0,
+        "TL4 chỉ nói người đã bị tiểu đường."
+      ],
+      [
+        "Tránh tập nặng giúp nhóm này hạn chế biến chứng tim mạch",
+        0,
+        "TL4 chỉ nói người đã bị tiểu đường."
+      ],
+      [
+        "Duy trì cân nặng lý tưởng rất quan trọng",
+        1,
+        "giữ cân nặng nằm trong khoảng lí tưởng là vô cùng quan trọng"
+      ],
+      [
+        "Béo phì làm tăng mạnh nguy cơ type 2",
+        1,
+        "Nếu bạn bị béo phì thì nguy cơ bị tiểu đường type 2 rất cao"
+      ]
+    ],
+    "covered": [
+      1
+    ],
+    "violation": true,
+    "note": "TL1 hướng dẫn dự phòng type 2 nói chung. TL4 dành cho người đã mắc bệnh. Không nêu loại vận động được khuyến nghị và mốc tuần của ý 3."
+  },
+  {
+    "id": "q42",
+    "claims": [
+      [
+        "Uống nhiều nước để phòng tái phát sỏi thận sau tán",
+        0,
+        "TL1 về sỏi bàng quang; TL5 khuyên 2–2,5 lít cho sỏi thận 4 mm chưa tán."
+      ],
+      [
+        "Uống khoảng 2–3 lít mỗi ngày sau tán",
+        0,
+        "TL1 về sỏi bàng quang; TL5 khuyên 2–2,5 lít cho sỏi thận 4 mm chưa tán."
+      ],
+      [
+        "Uống 2–3 lít làm loãng nước tiểu ở người sau tán sỏi thận",
+        0,
+        "TL1 nêu lượng này cho sỏi bàng quang, không phải sau tán sỏi thận."
+      ],
+      [
+        "Đi tiểu ngay khi buồn, tránh nhịn lâu",
+        0,
+        "TL1 phòng sỏi bàng quang, không nói phòng sỏi thận."
+      ],
+      [
+        "Đứng tiểu thêm 10–20 giây mỗi lần",
+        0,
+        "TL1 nói sỏi bàng quang và giới hạn lợi ích khi có tắc nghẽn đường tiểu."
+      ],
+      [
+        "Đứng tiểu thêm giúp làm trống bàng quang tốt hơn ở ca này",
+        0,
+        "TL1 nói sỏi bàng quang và giới hạn lợi ích khi có tắc nghẽn đường tiểu."
+      ],
+      [
+        "Tránh táo bón để phòng sỏi thận",
+        0,
+        "TL1 chỉ khuyên tránh táo bón trong phòng sỏi bàng quang."
+      ],
+      [
+        "Táo bón liên quan hình thành sỏi thận",
+        0,
+        "TL1 chỉ khuyên tránh táo bón trong phòng sỏi bàng quang."
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Bỏ phần nhắc lại nguy cơ tái phát. Nhầm sỏi bàng quang với sỏi thận nhưng không khuyên kiêng hẳn canxi. Thiếu mức ưu tiên và màu nước tiểu ở ý 1, thiếu phần canxi ở ý 4."
+  }
+]

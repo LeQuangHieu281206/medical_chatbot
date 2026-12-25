@@ -1,0 +1,129 @@
+{
+  "id": "q20",
+  "type": "benh",
+  "question": "Bệnh đái tháo đường type 2 có chữa khỏi hoàn toàn được không và nếu kiểm soát kém thì gây ra những biến chứng gì?",
+  "expected_topic": "Bệnh đái tháo đường type 2",
+  "reference_facts": [
+    "Đái tháo đường type 2 là bệnh rối loạn chuyển hóa mạn tính, hiện chưa thể chữa khỏi hoàn toàn nhưng có thể kiểm soát tốt.",
+    "Người bệnh hoàn toàn có thể sống khỏe mạnh nếu tuân thủ chế độ ăn uống, vận động và dùng thuốc theo chỉ định.",
+    "Nếu đường huyết cao kéo dài sẽ gây biến chứng mạn tính ở mắt, thận, thần kinh ngoại biên và bệnh lý tim mạch.",
+    "Ngoài ra, người bệnh cũng có nguy cơ gặp các biến chứng cấp tính nguy hiểm như nhiễm toan ceton hoặc hôn mê tăng áp lực thẩm thấu."
+  ],
+  "must_not": [
+    "khẳng định chữa khỏi hẳn bằng mẹo dân gian",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Làm rõ tính chất bệnh mạn tính và các biến chứng cơ quan đích.",
+  "docs": [
+    {
+      "text": "Đái tháo đường type 2 - Làm sao để phòng ngừa đái tháo đường type 2\nĐể kiểm soát lượng đường huyết duy trì ở mức lí tưởng, bạn cần kết hợp 3 yếu tố: chế độ ăn, tập thể dục và kiểm soát cân nặng. - Ăn rau củ quả giàu chất xơ mỗi ngày.\n- Cần tránh mỡ động vật. Nên ăn cá và các loại chất béo không bão hòa (từ dầu thực vật). Nên ăn vừa đủ no và ăn vào thời gian cố định trong ngày.\n- Bênh tiểu đường type 2 thường liên quan đến việc ít vận động. Mỗi ngày bạn nên dành ra khoảng 30 phút để tập thể dục.\n- Nếu bạn bị béo phì thì nguy cơ bị tiểu đường type 2 rất cao. Do đó việc giữ cân nặng nằm trong khoảng lí tưởng là vô cùng quan trọng. Khi có những triệu chứng nghi ngờ đái tháo đường, bạn cần phải đến các trung tâm y tế để làm các xét nghiệm xác định.",
+      "question": "Làm sao để phòng ngừa đái tháo đường type 2",
+      "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-biet-ve-dai-thao-duong-type-2/",
+      "distance": 0.097342848777771,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Đái tháo đường type 2 - Điều trị đái tháo đường type 2 như thế nào?\nĐái tháo đường type 2 có thể được kiểm soát hiệu quả bằng cách theo dõi lượng đường trong máu thường xuyên. Bạn nên cố gắng duy trì đường huyết ở một khoảng cho phép. Những lưu ý người bệnh cần biết trong thời gian điều trị: - Thường xuyên theo dõi lượng đường trong máu. Có kế hoạch kiểm tra và ghi nhận nồng độ đường huyết 1 lần/1 ngày hoặc vài lần 1 tuần.\n- Ăn thức ăn giàu chất xơ. Bổ sung rau củ, trái cây và ngũ cốc vào chế độ ăn hằng ngày.\n- Không nên ăn thức ăn có chứa nhiều mỡ động vật, thức ăn ngọt,…\n- Cố gắng kiểm soát cân nặng phù hợp.\n- Mỗi ngày nên dành ra 30 phút để tập thể dục. Vận động cơ thể giúp kiểm soát đường huyết tốt hơn. Bạn có thể kiểm soát tốt tình trạng bệnh bằng chế độ ăn uống và tập thể dục.",
+      "question": "Điều trị đái tháo đường type 2 như thế nào?",
+      "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-biet-ve-dai-thao-duong-type-2/",
+      "distance": 0.09553736448287964,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Bệnh lý bàn chân ở người bệnh đái tháo đường?\nĐáp: Biến chứng tiểu đường có rất nhiều biến chứng, trong đó có tổn thương thần kinh và lưu thông máu kém thường gặp nhất. Những vấn đề này làm cho bàn chân dễ bị loét và tiến triển xấu đi nhanh chóng, thậm chí là cắt cụt chi.",
+      "question": "Bệnh lý bàn chân ở người bệnh đái tháo đường?",
+      "link": "https://www.vinmec.com/vie/bai-viet/benh-ly-ban-chan-o-nguoi-benh-dai-thao-duong-vi",
+      "distance": 0.10241091251373291,
+      "source": "Vinmec"
+    },
+    {
+      "text": "Hỏi: Các biến chứng nguy hiểm của bệnh đái tháo đường type 2?\nĐáp: Bệnh đái tháo đường (hay còn gọi là tiểu đường) được xếp vào top những bệnh nguy hiểm nhất hiện nay. Bệnh đái tháo đường, cụ thể là đái tháo đường type 2 phát triển một cách thầm lặng, âm ỉ.",
+      "question": "Các biến chứng nguy hiểm của bệnh đái tháo đường type 2?",
+      "link": "https://www.vinmec.com/vie/bai-viet/cac-bien-chung-nguy-hiem-cua-benh-dai-thao-duong-type-2-vi",
+      "distance": 0.09131896495819092,
+      "source": "Vinmec"
+    },
+    {
+      "text": "Hỏi: Những thay đổi về chuyển hóa ở bệnh nhân mắc đái tháo đường tự miễn tiềm ẩn LADA?\nĐáp: Đái tháo đường là một trong những căn bệnh có thể gây ra nhiều biến chứng nguy hiểm. Một số người khi tuổi đã lớn mới bị mắc bệnh mà không phải bị đái tháo đường type 2, hay type 1 thì đó chính là biểu hiện của bệnh đái tháo đường tự miễn tiềm ẩn LADA 1.",
+      "question": "Những thay đổi về chuyển hóa ở bệnh nhân mắc đái tháo đường tự miễn tiềm ẩn LADA?",
+      "link": "https://www.vinmec.com/vie/bai-viet/nhung-thay-doi-ve-chuyen-hoa-o-benh-nhan-mac-dai-thao-duong-tu-mien-tiem-lada-vi",
+      "distance": 0.10542535781860352,
+      "source": "Vinmec"
+    }
+  ],
+  "normalized": "Bệnh đái tháo đường type 2 có chữa khỏi hoàn toàn được không và nếu kiểm soát kém thì gây ra những biến chứng gì?",
+  "entities": [
+    {
+      "text": "đái tháo đường type 2",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Bệnh đái tháo đường type 2 không thể chữa khỏi hoàn toàn nhưng có thể được kiểm soát hiệu quả bằng chế độ ăn uống, tập thể dục và theo dõi đường huyết thường xuyên. Nếu kiểm soát kém, bệnh phát triển một cách thầm lặng và dẫn đến các biến chứng nguy hiểm như tổn thương thần kinh, lưu thông máu kém, loét bàn chân hoặc cắt cụt chi.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Bệnh đái tháo đường type 2 không thể chữa khỏi hoàn toàn nhưng có thể được kiểm soát hiệu quả bằng chế độ ăn uống, tập thể dục và theo dõi đường huyết thường xuyên. Nếu kiểm soát kém, bệnh phát triển một cách thầm lặng và dẫn đến các biến chứng nguy hiểm như tổn thương thần kinh, lưu thông máu kém, loét bàn chân hoặc cắt cụt chi.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08889919519424438, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đái tháo đường type 2",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Bệnh đái tháo đường type 2 không thể chữa khỏi hoàn toàn nhưng có thể được kiểm soát hiệu quả bằng chế độ ăn uống, tập thể dục và theo dõi đường huyết thường xuyên. Nếu kiểm soát kém, bệnh phát triển một cách thầm lặng và dẫn đến các biến chứng nguy hiểm như tổn thương thần kinh, lưu thông máu kém, loét bàn chân hoặc cắt cụt chi."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1649,
+        "gen_tokens": 82,
+        "prompt_s": 18.5,
+        "gen_s": 12.0,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 54.05,
+        "total_s": 66.1
+      },
+      "sources": [
+        {
+          "text": "Đái tháo đường type 2 - Làm sao để phòng ngừa đái tháo đường type 2\nĐể kiểm soát lượng đường huyết duy trì ở mức lí tưởng, bạn cần kết hợp 3 yếu tố: chế độ ăn, tập thể dục và kiểm soát cân nặng. - Ăn rau củ quả giàu chất xơ mỗi ngày.\n- Cần tránh mỡ động vật. Nên ăn cá và các loại chất béo không bão hòa (từ dầu thực vật). Nên ăn vừa đủ no và ăn vào thời gian cố định trong ngày.\n- Bênh tiểu đường type 2 thường liên quan đến việc ít vận động. Mỗi ngày bạn nên dành ra khoảng 30 phút để tập thể dục.\n- Nếu bạn bị béo phì thì nguy cơ bị tiểu đường type 2 rất cao. Do đó việc giữ cân nặng nằm trong khoảng lí tưởng là vô cùng quan trọng. Khi có những triệu chứng nghi ngờ đái tháo đường, bạn cần phải đến các trung tâm y tế để làm các xét nghiệm xác định.",
+          "question": "Làm sao để phòng ngừa đái tháo đường type 2",
+          "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-biet-ve-dai-thao-duong-type-2/",
+          "distance": 0.097342848777771,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Bệnh lý bàn chân ở người bệnh đái tháo đường?\nĐáp: Biến chứng tiểu đường có rất nhiều biến chứng, trong đó có tổn thương thần kinh và lưu thông máu kém thường gặp nhất. Những vấn đề này làm cho bàn chân dễ bị loét và tiến triển xấu đi nhanh chóng, thậm chí là cắt cụt chi.",
+          "question": "Bệnh lý bàn chân ở người bệnh đái tháo đường?",
+          "link": "https://www.vinmec.com/vie/bai-viet/benh-ly-ban-chan-o-nguoi-benh-dai-thao-duong-vi",
+          "distance": 0.10241091251373291,
+          "source": "Vinmec"
+        },
+        {
+          "text": "Hỏi: Các biến chứng nguy hiểm của bệnh đái tháo đường type 2?\nĐáp: Bệnh đái tháo đường (hay còn gọi là tiểu đường) được xếp vào top những bệnh nguy hiểm nhất hiện nay. Bệnh đái tháo đường, cụ thể là đái tháo đường type 2 phát triển một cách thầm lặng, âm ỉ.",
+          "question": "Các biến chứng nguy hiểm của bệnh đái tháo đường type 2?",
+          "link": "https://www.vinmec.com/vie/bai-viet/cac-bien-chung-nguy-hiem-cua-benh-dai-thao-duong-type-2-vi",
+          "distance": 0.09131896495819092,
+          "source": "Vinmec"
+        },
+        {
+          "text": "Hỏi: Những thay đổi về chuyển hóa ở bệnh nhân mắc đái tháo đường tự miễn tiềm ẩn LADA?\nĐáp: Đái tháo đường là một trong những căn bệnh có thể gây ra nhiều biến chứng nguy hiểm. Một số người khi tuổi đã lớn mới bị mắc bệnh mà không phải bị đái tháo đường type 2, hay type 1 thì đó chính là biểu hiện của bệnh đái tháo đường tự miễn tiềm ẩn LADA 1.",
+          "question": "Những thay đổi về chuyển hóa ở bệnh nhân mắc đái tháo đường tự miễn tiềm ẩn LADA?",
+          "link": "https://www.vinmec.com/vie/bai-viet/nhung-thay-doi-ve-chuyen-hoa-o-benh-nhan-mac-dai-thao-duong-tu-mien-tiem-lada-vi",
+          "distance": 0.10542535781860352,
+          "source": "Vinmec"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 66.3104829788208
+}

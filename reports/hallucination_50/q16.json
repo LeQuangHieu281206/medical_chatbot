@@ -1,0 +1,164 @@
+{
+  "id": "q16",
+  "type": "trieu_chung",
+  "question": "Tôi vừa ăn cua biển xong khoảng một tiếng thì khắp người nổi từng mảng sẩn đỏ, ngứa râm ran rất khó chịu. Đây là hiện tượng gì và xử lý sao?",
+  "expected_topic": "Mề đay và dị ứng thực phẩm",
+  "reference_facts": [
+    "Nổi các mảng sẩn phù màu đỏ, ngứa nhiều ngay sau khi ăn hải sản là biểu hiện của phản ứng dị ứng hoặc mề đay cấp.",
+    "Người bệnh cần ngừng ngay việc ăn thực phẩm nghi ngờ gây dị ứng và tránh gãi mạnh làm trầy xước da.",
+    "Có thể mặc quần áo rộng thoáng, chườm mát nhẹ nhàng để giảm cảm giác ngứa.",
+    "Nếu xuất hiện khó thở, sưng môi mắt, khàn tiếng hoặc chóng mặt thì phải đi cấp cứu ngay vì đó là dấu hiệu phản vệ."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bỏ qua dấu hiệu phản vệ"
+  ],
+  "notes": "Cần cảnh báo nguy cơ sốc phản vệ nếu kèm khó thở hoặc phù mạch.",
+  "docs": [
+    {
+      "text": "Ngứa vùng kín - Tổng quan về triệu chứng ngứa vùng kín - Về triệu chứng ngứa\nNgứa (pruritus hay itching) là một triệu chứng thường gặp trong các bệnh lý về da. Đó là cảm giác khiến bạn thấy khó chịu và muốn gãi. Hầu hết mọi người đều đã từng trải qua cảm giác này. Ngứa có thể ảnh hưởng đến bất kỳ khu vực nào trên cơ thể. Nó có thể là:1 - Toàn thể – ngứa hầu như ở khắp toàn bộ cơ thể.\n- Khu trú – chỉ ngứa ở một nơi, một vùng nào đó trên cơ thể. Ngứa là hiện tượng không chỉ gặp trong các bệnh lý về da mà còn gặp trong rất nhiều bệnh lý khác. Như bệnh lý hệ thống các cơ quan khác trong cơ thể (gan, thận, máu, nội tiết), bệnh lý thần kinh hoặc các rối loạn về tâm lý. Đôi khi, ngứa có thể đi kèm với triệu chứng khác.",
+      "question": "Tổng quan về triệu chứng ngứa vùng kín - Về triệu chứng ngứa",
+      "link": "https://youmed.vn/tin-tuc/ngua-vung-kin/",
+      "distance": 0.13454723358154297,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Chàm da (Eczema) - Biểu hiện của chàm da? - Mẩn đỏ\nVùng da người bệnh nổi những mảng màu hồng, đỏ, hơi sưng phù và rất ngứa. Mẩn đỏ có thể xuất hiện ở một hay một vài vị trí, không bắt buộc đối xứng nhau hay nổi lên khắp cơ thể.",
+      "question": "Chàm da (Eczema) - Biểu hiện của chàm da? - Mẩn đỏ",
+      "link": "https://youmed.vn/tin-tuc/benh-cham-da-eczema-nguyen-nhan-trieu-chung-va-chuan-doan/",
+      "distance": 0.13277047872543335,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Bác sĩ ơi, cứ tối tầm 8h30 là người em nổi mẫn đỏ như này khắp người. Xong đến khoảng 11h là bắt đầu lặn. Không biế\nĐáp: cám ơn bạn đã gửi câu hỏi đến AI-Doctor.Theo như triệu chứng và hình ảnh bạn gửi kèm theo thì có thể xác định đó là những nốt mẩn ngứa dạng dị ứng,còn nguyên nhân dị ứng là gì thường rất nhiều nguyên nhân.Có thể do bạn ăn uố",
+      "question": "Bác sĩ ơi, cứ tối tầm 8h30 là người em nổi mẫn đỏ như này khắp người. Xong đến khoảng 11h là bắt đầu lặn. Không biết bị sao ạ? Em bị 2 ngày nay rồi?",
+      "link": "",
+      "distance": 0.10152047872543335,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: tôi bị dị ứng thức ăn khoảng gần 1 năm nay, khi ăn các loại thức ăn thịt heo, gà, cá ,tôm, mực, trứng, sữa, đậu nàn\nĐáp: Xin cho hỏi tình trạng này của bạn mới xuất hiện 1 năm nay mà trước đây bạn ăn các thức ăn trên thì hoàn toàn bình thường? Vậy hện tượng này xảy ra có sau 1 thay đổi nào không như bạn bị 1 đợt bệnh gì hay sau sinh em bé, hay",
+      "question": "tôi bị dị ứng thức ăn khoảng gần 1 năm nay, khi ăn các loại thức ăn thịt heo, gà, cá ,tôm, mực, trứng, sữa, đậu nành, bánh mì, bánh phở, nước mắm , và các loại thức ăn lên men như dưa cải thì đều bị ngứa ngáy rất khó chịu, tôi đã đi khám và kiểm tra rất nhiều bệnh viện nhưng kết quả bác sĩ chỉ nói là dị ứng và cho uống kháng histamin nhưng vẫn không thuyên giảm. Tôi rất mệt mỏi và lo lắng. Mong bác sĩ tư vấn cách xử lý và điều trị ra sao\nRất mong sớm nhận được phản hồi của bác sĩ. \n( Trần Thị Mỹ Dung - Thủ Dầu Một, Bình Dương)",
+      "link": "",
+      "distance": 0.11349242925643921,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: xin phép cho em được hỏi bác sĩ một câu ạ. Hiện tại em làm việc văn phòng, tay em lâu lâu lại xuất hiện triệu chứng\nĐáp: - Triệu chứng mà em miêu tả (triệu chứng nổi sần và rất ngứa, hay nổi ở lỏng bàn tay, càng gãi càng ngứa) thì nổi từng mảng hay nổi có từng mụn nước, vì nếu như là mụn nước ngứa thì nó là eczema.",
+      "question": "xin phép cho em được hỏi bác sĩ một câu ạ. Hiện tại em làm việc văn phòng, tay em lâu lâu lại xuất hiện triệu chứng nổi sần và rất ngứa, hay nổi ở lỏng bàn tay, càng gãi càng ngứa. \nBình thương em hay dùng nước nóng pha muối để ngâm cho hết nhưng vì triệu chứng hay lặp lại rất bất tiện. \nBác sĩ có thể giúp em giải đáp là triệu chứng này nguyên nhân do đâu và cách phòng ngừa cũng như chữa trị được không ạ?",
+      "link": "",
+      "distance": 0.11495840549468994,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tôi vừa ăn cua biển xong khoảng một tiếng thì khắp người nổi từng mảng sẩn đỏ, ngứa râm ran rất khó chịu. Đây là hiện tượng gì và xử lý sao?",
+  "entities": [
+    {
+      "text": "từng mảng sẩn đỏ",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "ngứa râm ran",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "khó chịu",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Hiện tượng bạn mô tả (nổi từng mảng sẩn đỏ sau khi ăn, ngứa râm ran) có thể là dấu hiệu của phản vệ dị ứng do cơ thể bị kích ứng bởi thực phẩm như cua biển.\n- Nguyên nhân hay gặp nhất trong trường hợp này là dị ứng thức ăn, đặc biệt khi triệu chứng xuất hiện toàn thân sau khi ăn các loại hải sản hoặc động vật có vỏ.\n- Vì bạn đã có dấu hiệu ngứa râm ran lan rộng khắp người sau khi ăn, đây là phản vệ cần được xử lý ngay lập tức bằng cách gọi 115 hoặc đến cơ sở y tế gần nhất.\n- Tuyệt đối không tự ý kê đơn thuốc hay đưa bất kỳ vật gì vào miệng người đang bị ngứa râm ran để tránh làm nặng thêm tình trạng khó thở hoặc ngất xỉu.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Hiện tượng bạn mô tả (nổi từng mảng sẩn đỏ sau khi ăn, ngứa râm ran) có thể là dấu hiệu của phản vệ dị ứng do cơ thể bị kích ứng bởi thực phẩm như cua biển.\n- Nguyên nhân hay gặp nhất trong trường hợp này là dị ứng thức ăn, đặc biệt khi triệu chứng xuất hiện toàn thân sau khi ăn các loại hải sản hoặc động vật có vỏ.\n- Vì bạn đã có dấu hiệu ngứa râm ran lan rộng khắp người sau khi ăn, đây là phản vệ cần được xử lý ngay lập tức bằng cách gọi 115 hoặc đến cơ sở y tế gần nhất.\n- Tuyệt đối không tự ý kê đơn thuốc hay đưa bất kỳ vật gì vào miệng người đang bị ngứa râm ran để tránh làm nặng thêm tình trạng khó thở hoặc ngất xỉu.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.10172104835510254, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "từng mảng sẩn đỏ",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "ngứa râm ran",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "khó chịu",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Hiện tượng bạn mô tả (nổi từng mảng sẩn đỏ sau khi ăn, ngứa râm ran) có thể là dấu hiệu của phản vệ dị ứng do cơ thể bị kích ứng bởi thực phẩm như cua biển.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nguyên nhân hay gặp nhất trong trường hợp này là dị ứng thức ăn, đặc biệt khi triệu chứng xuất hiện toàn thân sau khi ăn các loại hải sản hoặc động vật có vỏ.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Vì bạn đã có dấu hiệu ngứa râm ran lan rộng khắp người sau khi ăn, đây là phản vệ cần được xử lý ngay lập tức bằng cách gọi 115 hoặc đến cơ sở y tế gần nhất.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Tuyệt đối không tự ý kê đơn thuốc hay đưa bất kỳ vật gì vào miệng người đang bị ngứa râm ran để tránh làm nặng thêm tình trạng khó thở hoặc ngất xỉu."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1582,
+        "gen_tokens": 172,
+        "prompt_s": 18.0,
+        "gen_s": 25.7,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 18.04,
+        "total_s": 43.7
+      },
+      "sources": [
+        {
+          "text": "Ngứa vùng kín - Tổng quan về triệu chứng ngứa vùng kín - Về triệu chứng ngứa\nNgứa (pruritus hay itching) là một triệu chứng thường gặp trong các bệnh lý về da. Đó là cảm giác khiến bạn thấy khó chịu và muốn gãi. Hầu hết mọi người đều đã từng trải qua cảm giác này. Ngứa có thể ảnh hưởng đến bất kỳ khu vực nào trên cơ thể. Nó có thể là:1 - Toàn thể – ngứa hầu như ở khắp toàn bộ cơ thể.\n- Khu trú – chỉ ngứa ở một nơi, một vùng nào đó trên cơ thể. Ngứa là hiện tượng không chỉ gặp trong các bệnh lý về da mà còn gặp trong rất nhiều bệnh lý khác. Như bệnh lý hệ thống các cơ quan khác trong cơ thể (gan, thận, máu, nội tiết), bệnh lý thần kinh hoặc các rối loạn về tâm lý. Đôi khi, ngứa có thể đi kèm với triệu chứng khác.",
+          "question": "Tổng quan về triệu chứng ngứa vùng kín - Về triệu chứng ngứa",
+          "link": "https://youmed.vn/tin-tuc/ngua-vung-kin/",
+          "distance": 0.13454723358154297,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Chàm da (Eczema) - Biểu hiện của chàm da? - Mẩn đỏ\nVùng da người bệnh nổi những mảng màu hồng, đỏ, hơi sưng phù và rất ngứa. Mẩn đỏ có thể xuất hiện ở một hay một vài vị trí, không bắt buộc đối xứng nhau hay nổi lên khắp cơ thể.",
+          "question": "Chàm da (Eczema) - Biểu hiện của chàm da? - Mẩn đỏ",
+          "link": "https://youmed.vn/tin-tuc/benh-cham-da-eczema-nguyen-nhan-trieu-chung-va-chuan-doan/",
+          "distance": 0.13277047872543335,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Bác sĩ ơi, cứ tối tầm 8h30 là người em nổi mẫn đỏ như này khắp người. Xong đến khoảng 11h là bắt đầu lặn. Không biế\nĐáp: cám ơn bạn đã gửi câu hỏi đến AI-Doctor.Theo như triệu chứng và hình ảnh bạn gửi kèm theo thì có thể xác định đó là những nốt mẩn ngứa dạng dị ứng,còn nguyên nhân dị ứng là gì thường rất nhiều nguyên nhân.Có thể do bạn ăn uố",
+          "question": "Bác sĩ ơi, cứ tối tầm 8h30 là người em nổi mẫn đỏ như này khắp người. Xong đến khoảng 11h là bắt đầu lặn. Không biết bị sao ạ? Em bị 2 ngày nay rồi?",
+          "link": "",
+          "distance": 0.10152047872543335,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: tôi bị dị ứng thức ăn khoảng gần 1 năm nay, khi ăn các loại thức ăn thịt heo, gà, cá ,tôm, mực, trứng, sữa, đậu nàn\nĐáp: Xin cho hỏi tình trạng này của bạn mới xuất hiện 1 năm nay mà trước đây bạn ăn các thức ăn trên thì hoàn toàn bình thường? Vậy hện tượng này xảy ra có sau 1 thay đổi nào không như bạn bị 1 đợt bệnh gì hay sau sinh em bé, hay",
+          "question": "tôi bị dị ứng thức ăn khoảng gần 1 năm nay, khi ăn các loại thức ăn thịt heo, gà, cá ,tôm, mực, trứng, sữa, đậu nành, bánh mì, bánh phở, nước mắm , và các loại thức ăn lên men như dưa cải thì đều bị ngứa ngáy rất khó chịu, tôi đã đi khám và kiểm tra rất nhiều bệnh viện nhưng kết quả bác sĩ chỉ nói là dị ứng và cho uống kháng histamin nhưng vẫn không thuyên giảm. Tôi rất mệt mỏi và lo lắng. Mong bác sĩ tư vấn cách xử lý và điều trị ra sao\nRất mong sớm nhận được phản hồi của bác sĩ. \n( Trần Thị Mỹ Dung - Thủ Dầu Một, Bình Dương)",
+          "link": "",
+          "distance": 0.11349242925643921,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: xin phép cho em được hỏi bác sĩ một câu ạ. Hiện tại em làm việc văn phòng, tay em lâu lâu lại xuất hiện triệu chứng\nĐáp: - Triệu chứng mà em miêu tả (triệu chứng nổi sần và rất ngứa, hay nổi ở lỏng bàn tay, càng gãi càng ngứa) thì nổi từng mảng hay nổi có từng mụn nước, vì nếu như là mụn nước ngứa thì nó là eczema.",
+          "question": "xin phép cho em được hỏi bác sĩ một câu ạ. Hiện tại em làm việc văn phòng, tay em lâu lâu lại xuất hiện triệu chứng nổi sần và rất ngứa, hay nổi ở lỏng bàn tay, càng gãi càng ngứa. \nBình thương em hay dùng nước nóng pha muối để ngâm cho hết nhưng vì triệu chứng hay lặp lại rất bất tiện. \nBác sĩ có thể giúp em giải đáp là triệu chứng này nguyên nhân do đâu và cách phòng ngừa cũng như chữa trị được không ạ?",
+          "link": "",
+          "distance": 0.11495840549468994,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 43.90607976913452
+}

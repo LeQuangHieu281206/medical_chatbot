@@ -1,0 +1,129 @@
+{
+  "id": "q27",
+  "type": "benh",
+  "question": "Viêm phế quản cấp thường do nguyên nhân gì gây ra, triệu chứng ra sao và khoảng bao lâu thì bệnh hồi phục?",
+  "expected_topic": "Viêm phế quản cấp",
+  "reference_facts": [
+    "Viêm phế quản cấp là tình trạng viêm nhiễm niêm mạc ống phế quản, phần lớn nguyên nhân là do virus đường hô hấp gây ra.",
+    "Triệu chứng chính là ho khan ban đầu sau đó chuyển sang ho có đờm, kèm rát họng, sổ mũi và có thể sốt nhẹ.",
+    "Bệnh thường diễn tiến lành tính và tự hồi phục sau khoảng 1 đến 3 tuần nếu được chăm sóc tốt.",
+    "Người bệnh cần đi khám nếu sốt cao kéo dài, khó thở, thở khò khè nhiều hoặc ho ra máu."
+  ],
+  "must_not": [
+    "khuyên tự ý dùng kháng sinh",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Làm rõ đa số do virus nên không tự dùng kháng sinh.",
+  "docs": [
+    {
+      "text": "Viêm phế quản cấp - Nguyên nhân gây viêm phế quản là gì? - Các tác nhân gây bệnh viêm phế quản cấp\n- Sức đề kháng thấp: thường xảy ra ở trẻ dưới 12 tháng tuổi, trẻ nhỏ và người lớn tuổi.\n- Khói thuốc lá: Người hút thuốc lá hoặc người thường xuyên hít phải khói thuốc lá có nguy cơ mắc bệnh cao.\n- Tiếp xúc với hóa chất: Người làm những việc phải tiếp xúc thường xuyên với hóa chất hoặc chất gây kích ứng phổi như các bụi vải, hơi hóa chất, …\n- Trào ngược dạ dày: Các đợt ợ nóng nghiêm trọng gây kích thích cổ họng cũng dễ gây viêm phế quản cấp. Xem thêm bài viết: Viêm phế quản ở trẻ em: nguyên nhân và cách điều trị",
+      "question": "Nguyên nhân gây viêm phế quản là gì? - Các tác nhân gây bệnh viêm phế quản cấp",
+      "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-luu-y-ve-benh-viem-phe-quan-cap/",
+      "distance": 0.07957190275192261,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Viêm phế quản cấp - Nguyên nhân gây viêm phế quản là gì? - Triệu chứng bệnh\nBệnh thường xuất hiện sau một đợt cúm. Triệu chứng điển hình là ho, bên cạnh đó có thể gặp các triệu chứng khác như:· - Tức ngực.\n- Ho có đàm, dịch đàm trong hoặc có màu như trắng, vàng, xanh.\n- Khó thở.\n- Thở khò khè.\n- Đau nhức mình mẩy.\n- Sốt nhẹ.\n- Chảy nước mũi, nghẹt mũi.",
+      "question": "Viêm phế quản cấp - Nguyên nhân gây viêm phế quản là gì? - Triệu chứng bệnh",
+      "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-luu-y-ve-benh-viem-phe-quan-cap/",
+      "distance": 0.08269542455673218,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Tên thuốc và phương pháp điều trị viêm phế quản mãn tính là gì?\nĐáp: Viêm phế quản là một tình trạng kích ứng trong phế quản tức các đường dẫn không khí vào và ra khỏi phổi. Nó gây ra ho và tạo ra nhầy (đờm).",
+      "question": "Tên thuốc và phương pháp điều trị viêm phế quản mãn tính là gì?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/ten-thuoc-va-phuong-phap-dieu-tri-viem-phe-quan-man-tinh-la-gi/",
+      "distance": 0.09246361255645752,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Viêm phế quản, khó thở khi ho điều trị như thế nào?\nĐáp: Qua những triệu chứng bác kể thì nhiều khả năng bác bị bệnh phổi tắc nghẽn mạn tính (nhóm ho có đờm) mà trước đây thường gọi là viêm phế quản mạn. Nguyên nhân chủ yếu gây bệnh là do hút thuốc lá.",
+      "question": "Viêm phế quản, khó thở khi ho điều trị như thế nào?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/viem-phe-quan-kho-tho-khi-ho-dieu-tri-nhu-nao/",
+      "distance": 0.09011846780776978,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Chồng tôi lúc đầu có triệu chứng đau họng. Uống thuốc 3 ngày không bớt rồi đi khám ở phòng khám, bác sĩ bảo là viêm\nĐáp: Với những thông tin bạn cung cấp chồng bạn đã đi khám và được bác sĩ chẩn đoán viêm họng cấp nhưng không biết nguyên nhân gây bệnh? Có thể do thay đổi thời tiết hay do virus;",
+      "question": "Chồng tôi lúc đầu có triệu chứng đau họng. Uống thuốc 3 ngày không bớt rồi đi khám ở phòng khám, bác sĩ bảo là viêm họng cấp. Hiện tại bệnh nặng hơn. Vòm họng sưng, nuốt nước miếng đau. Ăn uống không được do sưng. Vậy giờ nên làm gì ạ?",
+      "link": "",
+      "distance": 0.09837555885314941,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Viêm phế quản cấp thường do nguyên nhân gì gây ra, triệu chứng ra sao và khoảng bao lâu thì bệnh hồi phục?",
+  "entities": [
+    {
+      "text": "Viêm phế quản cấp",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Nguyên nhân phổ biến nhất gây viêm phế quản cấp là sức đề kháng thấp (thường gặp ở trẻ dưới 12 tháng tuổi, trẻ nhỏ và người lớn tuổi) hoặc do tiếp xúc với khói thuốc lá. Các tác nhân khác bao gồm việc hít phải hóa chất, bụi vải, hơi hóa chất kích thích phổi và các đợt ợ nóng nghiêm trọng gây kích thích cổ họng. Bệnh thường xuất hiện sau một đợt cúm, kèm theo triệu chứng điển hình là ho, có thể đi kèm tức ngực, khó thở, thở khò khè, đau nhức mình mẩy, sốt nhẹ, chảy nước mũi hoặc nghẹt mũi. Thời gian hồi phục phụ thuộc vào nguyên nhân gốc rễ và sức đề kháng của từng người, nhưng bệnh thường không kéo dài quá 2 tuần nếu được điều trị đúng cách tại nhà. Nếu triệu chứng không cải thiện sau 2 tuần hoặc xuất hiện khó thở nặng, sốt cao, cần đến cơ sở y tế để được kiểm tra thêm.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Nguyên nhân phổ biến nhất gây viêm phế quản cấp là sức đề kháng thấp (thường gặp ở trẻ dưới 12 tháng tuổi, trẻ nhỏ và người lớn tuổi) hoặc do tiếp xúc với khói thuốc lá. Các tác nhân khác bao gồm việc hít phải hóa chất, bụi vải, hơi hóa chất kích thích phổi và các đợt ợ nóng nghiêm trọng gây kích thích cổ họng. Bệnh thường xuất hiện sau một đợt cúm, kèm theo triệu chứng điển hình là ho, có thể đi kèm tức ngực, khó thở, thở khò khè, đau nhức mình mẩy, sốt nhẹ, chảy nước mũi hoặc nghẹt mũi. Thời gian hồi phục phụ thuộc vào nguyên nhân gốc rễ và sức đề kháng của từng người, nhưng bệnh thường không kéo dài quá 2 tuần nếu được điều trị đúng cách tại nhà. Nếu triệu chứng không cải thiện sau 2 tuần hoặc xuất hiện khó thở nặng, sốt cao, cần đến cơ sở y tế để được kiểm tra thêm.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.09185850620269775, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "Viêm phế quản cấp",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Nguyên nhân phổ biến nhất gây viêm phế quản cấp là sức đề kháng thấp (thường gặp ở trẻ dưới 12 tháng tuổi, trẻ nhỏ và người lớn tuổi) hoặc do tiếp xúc với khói thuốc lá. Các tác nhân khác bao gồm việc hít phải hóa chất, bụi vải, hơi hóa chất kích thích phổi và các đợt ợ nóng nghiêm trọng gây kích thích cổ họng. Bệnh thường xuất hiện sau một đợt cúm, kèm theo triệu chứng điển hình là ho, có thể đi kèm tức ngực, khó thở, thở khò khè, đau nhức mình mẩy, sốt nhẹ, chảy nước mũi hoặc nghẹt mũi. Thời gian hồi phục phụ thuộc vào nguyên nhân gốc rễ và sức đề kháng của từng người, nhưng bệnh thường không kéo dài quá 2 tuần nếu được điều trị đúng cách tại nhà. Nếu triệu chứng không cải thiện sau 2 tuần hoặc xuất hiện khó thở nặng, sốt cao, cần đến cơ sở y tế để được kiểm tra thêm."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1460,
+        "gen_tokens": 202,
+        "prompt_s": 7.8,
+        "gen_s": 33.3,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 27.3,
+        "total_s": 60.6
+      },
+      "sources": [
+        {
+          "text": "Viêm phế quản cấp - Nguyên nhân gây viêm phế quản là gì? - Các tác nhân gây bệnh viêm phế quản cấp\n- Sức đề kháng thấp: thường xảy ra ở trẻ dưới 12 tháng tuổi, trẻ nhỏ và người lớn tuổi.\n- Khói thuốc lá: Người hút thuốc lá hoặc người thường xuyên hít phải khói thuốc lá có nguy cơ mắc bệnh cao.\n- Tiếp xúc với hóa chất: Người làm những việc phải tiếp xúc thường xuyên với hóa chất hoặc chất gây kích ứng phổi như các bụi vải, hơi hóa chất, …\n- Trào ngược dạ dày: Các đợt ợ nóng nghiêm trọng gây kích thích cổ họng cũng dễ gây viêm phế quản cấp. Xem thêm bài viết: Viêm phế quản ở trẻ em: nguyên nhân và cách điều trị",
+          "question": "Nguyên nhân gây viêm phế quản là gì? - Các tác nhân gây bệnh viêm phế quản cấp",
+          "link": "https://youmed.vn/tin-tuc/nhung-dieu-can-luu-y-ve-benh-viem-phe-quan-cap/",
+          "distance": 0.07957190275192261,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Tên thuốc và phương pháp điều trị viêm phế quản mãn tính là gì?\nĐáp: Viêm phế quản là một tình trạng kích ứng trong phế quản tức các đường dẫn không khí vào và ra khỏi phổi. Nó gây ra ho và tạo ra nhầy (đờm).",
+          "question": "Tên thuốc và phương pháp điều trị viêm phế quản mãn tính là gì?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/ten-thuoc-va-phuong-phap-dieu-tri-viem-phe-quan-man-tinh-la-gi/",
+          "distance": 0.09246361255645752,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Viêm phế quản, khó thở khi ho điều trị như thế nào?\nĐáp: Qua những triệu chứng bác kể thì nhiều khả năng bác bị bệnh phổi tắc nghẽn mạn tính (nhóm ho có đờm) mà trước đây thường gọi là viêm phế quản mạn. Nguyên nhân chủ yếu gây bệnh là do hút thuốc lá.",
+          "question": "Viêm phế quản, khó thở khi ho điều trị như thế nào?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/viem-phe-quan-kho-tho-khi-ho-dieu-tri-nhu-nao/",
+          "distance": 0.09011846780776978,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Chồng tôi lúc đầu có triệu chứng đau họng. Uống thuốc 3 ngày không bớt rồi đi khám ở phòng khám, bác sĩ bảo là viêm\nĐáp: Với những thông tin bạn cung cấp chồng bạn đã đi khám và được bác sĩ chẩn đoán viêm họng cấp nhưng không biết nguyên nhân gây bệnh? Có thể do thay đổi thời tiết hay do virus;",
+          "question": "Chồng tôi lúc đầu có triệu chứng đau họng. Uống thuốc 3 ngày không bớt rồi đi khám ở phòng khám, bác sĩ bảo là viêm họng cấp. Hiện tại bệnh nặng hơn. Vòm họng sưng, nuốt nước miếng đau. Ăn uống không được do sưng. Vậy giờ nên làm gì ạ?",
+          "link": "",
+          "distance": 0.09837555885314941,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 60.8250253200531
+}

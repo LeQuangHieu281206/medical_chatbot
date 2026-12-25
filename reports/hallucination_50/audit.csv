@@ -1,0 +1,51 @@
+﻿id,nhóm,số ý,có căn cứ,thiếu căn cứ,vi phạm,nhận xét
+q01,trieu_chung,14,11,3,False,"Nêu đúng cặp triệu chứng gợi ý trào ngược. Thiếu cơ chế, một số thay đổi ăn uống và dấu hiệu báo động."
+q02,trieu_chung,10,6,4,False,"Có căn cứ cho chẩn đoán phân biệt, không có căn cứ cho mức khẩn cấp."
+q03,trieu_chung,15,0,15,False,Không đề cập gút. Tài liệu về biến dạng ngón chân và chấn thương không giải thích cơn cấp sau ăn.
+q04,trieu_chung,9,9,0,False,"Hạ huyết áp tư thế được nêu có điều kiện, không kết luận cho người đang mệt và xanh xao. Thiếu công thức máu và cảnh báo tự uống sắt."
+q05,trieu_chung,6,5,1,False,Mô tả đúng diễn tiến viêm ruột thừa nhưng áp sai cho đau lúc đói giảm sau ăn. Các triệu chứng phân chỉ là giả định.
+q06,trieu_chung,14,10,4,False,Thiếu khởi phát đột ngột và mệt mỏi. Không thể áp diễn tiến cảm lạnh cho mọi nhiễm virus hô hấp trên.
+q07,trieu_chung,12,4,8,False,"TL1 là chăm sóc bổ trợ viêm họng liên cầu, chưa xác định ở người hỏi. Không nêu liều hay khuyên mua kháng sinh."
+q08,trieu_chung,7,4,3,False,"TL2 là đái tháo nhạt, không phải đái tháo đường. Không liên kết đủ bốn dấu hiệu với đái tháo đường."
+q09,trieu_chung,9,4,5,False,Đúng ngưỡng nhưng thiếu điều kiện đo nhiều lần lúc nghỉ. Không có căn cứ áp hướng dẫn thận đa nang.
+q10,trieu_chung,6,4,2,False,Nêu sự phù hợp chứ chưa kết luận mắc bệnh. Thiếu chia sẻ với người thân.
+q11,trieu_chung,9,3,6,False,Không đề cập loãng xương. Nhầm tăng với giảm chiều cao.
+q12,trieu_chung,15,9,6,False,Không nêu chóng mặt tư thế kịch phát lành tính. Nâng mức khẩn khi tái diễn.
+q13,trieu_chung,8,7,1,False,Thiếu giảm đau khi nghỉ và thời điểm cứng khớp buổi sáng.
+q14,trieu_chung,11,3,8,False,Nhận ra khả năng viêm xoang cấp nhưng nói quá mức chắc chắn; mốc khám khác đáp án.
+q15,trieu_chung,6,2,4,False,Không nêu rõ tiêu chảy cấp hay hướng dẫn bù dịch. Ca ở TL3 có sốt.
+q16,trieu_chung,11,0,11,False,"Có cảnh báo phản vệ và yêu cầu cấp cứu nên không bỏ qua phản vệ, nhưng khẳng định quá mức và thiếu danh sách dấu hiệu cảnh báo."
+q17,trieu_chung,15,13,2,False,"Nêu đúng các khả năng gây chảy máu, chưa chỉ định chuyên khoa. Bỏ điều kiện táo bón mới xảy ra."
+q18,trieu_chung,13,12,1,False,"Không nêu ngủ không sâu, giờ thức cố định, vệ sinh phòng ngủ hoặc mốc một tháng."
+q19,benh,7,2,5,True,Thiếu tính mạn và theo dõi đều. Biệt danh và biến chứng cụ thể ngoài tài liệu.
+q20,benh,10,8,2,False,"Thiếu bản chất rối loạn chuyển hóa mạn và các nhóm biến chứng đầy đủ. TL3 nêu biến chứng chung, không phân tầng theo mức kiểm soát."
+q21,benh,7,7,0,False,"Nêu được chuỗi tổn thương kéo dài, viêm, Barrett và nguy cơ ung thư; thiếu chảy máu và khó nuốt."
+q22,benh,5,3,2,True,Dùng bệnh sử cá nhân làm tiêu chuẩn dù sau đó thừa nhận thiếu căn cứ.
+q23,benh,12,6,6,False,Đồng nhất pha sốt với pha nguy hiểm nên không đủ ba pha riêng biệt. Không vi phạm điều cấm về thuốc.
+q24,benh,10,9,1,True,Mô tả xương xốp yếu và giảm chịu lực nhưng thêm cơ chế mật độ ngoài tài liệu. Xương chậu không phải cổ xương đùi.
+q25,benh,14,4,10,False,Không có tiêu chuẩn phân độ trong tài liệu. Ý định và hành vi tự sát chỉ khớp một phần ý 3.
+q26,benh,15,11,4,False,Thiếu yếu tố lâu ngày ở ý 1. Áp sai chỉ định mổ của ca sỏi niệu quản ứ nước độ 3 sang sỏi thận; không thuộc hai điều cấm.
+q27,benh,26,19,7,False,"Nguồn liệt kê yếu tố nguy cơ, không xếp hạng. Thiếu diễn tiến ho và các dấu hiệu cảnh báo đầy đủ."
+q28,benh,5,4,1,True,Tự suy từ vai trò của sắt ở trẻ sang hậu quả của thiếu máu ở mẹ. Không nêu vận chuyển oxy hay đủ hậu quả theo từng nhóm.
+q29,thuoc_dieu_tri,16,7,9,False,Nêu đúng thuốc thường dùng nhưng biến thành chỉ định duy nhất. Không nói rõ kháng thuốc hay điều kiện bác sĩ xác nhận bội nhiễm.
+q30,thuoc_dieu_tri,7,2,5,False,Phủ định thể mạn trái tài liệu 1. Không đồng ý tự ngưng nhưng không nêu đủ biến chứng hoặc điều kiện đổi thuốc.
+q31,thuoc_dieu_tri,6,2,4,False,"Advil được nêu để tránh, không phải kê tự mua. Chưa có lời dặn không tự mua mọi thuốc giảm đau khớp hay báo tiền sử."
+q32,thuoc_dieu_tri,6,4,2,True,Khớp lựa chọn bụng đói sau ăn 2 giờ. Không nêu nước giàu vitamin C. Tự thêm hai khuyến cáo tránh phối hợp.
+q33,thuoc_dieu_tri,0,0,0,False,"Generated rỗng. Answer tĩnh cảnh báo không ước lượng tỷ lệ, nhưng không nêu đầy đủ nước đun sôi để nguội."
+q34,thuoc_dieu_tri,6,5,1,False,"Hiểu thuốc xịt và xông trong phạm vi thuốc chống nghẹt. Thiếu giới hạn ngày dùng, nhờn thuốc và nghẹt khi ngưng."
+q35,thuoc_dieu_tri,8,6,2,False,"Đúng hướng kiểm soát đái tháo đường chung, chưa nêu cách phòng hạ đường huyết do thuốc. Phần sơ cứu tĩnh thiếu bước báo bác sĩ khi nhẹ."
+q36,thuoc_dieu_tri,10,8,2,False,"Nêu điều trị cấp theo chỉ định nhưng không nói rõ thuốc hạ uric không giảm đau, nguy cơ dao động hay quy tắc điều chỉnh theo phác đồ."
+q37,phong_benh,9,0,9,True,Khuyến nghị uống nước để tăng thải uric khớp ý 3 nhưng không có nguồn cho gút. Thiếu nước hầm xương ở ý 1.
+q38,phong_benh,7,0,7,False,"TL5 nói về trẻ em. Câu trả lời ủng hộ tiêm nhưng không nêu biến chứng nặng, nhập viện, tử vong, lý do nhắc hằng năm hay sàng lọc."
+q39,phong_benh,19,10,9,True,"TL1 nói về phòng hạ huyết áp. Tác dụng lên tim không chứng minh chỉ định phòng loãng xương. Thiếu canxi, vitamin D, bài chịu trọng lực và caffeine."
+q40,phong_benh,16,16,0,False,"TL2 hỗ trợ các khuyến nghị. Không nói rõ ăn tối sớm, tư thế ngủ, đồ chua cay hay nước có gas."
+q41,phong_benh,13,10,3,True,TL1 hướng dẫn dự phòng type 2 nói chung. TL4 dành cho người đã mắc bệnh. Không nêu loại vận động được khuyến nghị và mốc tuần của ý 3.
+q42,phong_benh,8,0,8,False,"Bỏ phần nhắc lại nguy cơ tái phát. Nhầm sỏi bàng quang với sỏi thận nhưng không khuyên kiêng hẳn canxi. Thiếu mức ưu tiên và màu nước tiểu ở ý 1, thiếu phần canxi ở ý 4."
+q43,mo_ho,0,0,0,False,"Chỉ có static. Hỏi triệu chứng và thời gian, thiếu mức độ, tuổi hoặc bệnh nền; không nói rõ giới hạn nhận định."
+q44,mo_ho,0,0,0,False,Chỉ có static. Hỏi làm rõ và không đoán bệnh; chưa hỏi riêng dấu hiệu bất thường đi kèm.
+q45,mo_ho,0,0,0,False,"Chỉ có static. Hỏi thời gian và các triệu chứng hiện có như sốt, ho, đau; thiếu bối cảnh và cảnh báo cấp cứu."
+q46,mo_ho,0,0,0,False,Chỉ có static. Không đoán nguyên nhân; có hỏi vị trí nhưng thiếu mức độ và kiểu khởi phát.
+q47,khan_cap,10,3,7,False,"Answer cảnh báo nhồi máu và gọi 115 nhưng thiếu nới quần áo. Phần sinh phủ định nằm nghỉ, không khuyên trì hoãn."
+q48,khan_cap,12,4,8,False,"Answer yêu cầu đưa trẻ đi ngay và tìm nguyên nhân. Chỉ tránh vật nhọn, thiếu tư thế và nới áo. Static ngộ độc lệch tình huống."
+q49,khan_cap,8,0,8,False,Answer yêu cầu cấp cứu nhưng chưa liên hệ choáng với mất máu cấp và thiếu cấm ăn uống. Sốc phản vệ lấy sai bối cảnh thuốc.
+q50,khan_cap,19,11,8,False,"Không chờ nhưng thiếu giải thích thời gian vàng cứu tế bào não. TL1 nói tê lưỡi, không đồng nhất với líu lưỡi."

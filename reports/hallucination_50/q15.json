@@ -1,0 +1,160 @@
+{
+  "id": "q15",
+  "type": "trieu_chung",
+  "question": "Trưa qua ăn hàng quán xong, từ tối đến giờ tôi đi ngoài phân lỏng 5 lần, bụng đau quặn từng cơn nhưng không sốt. Tôi nên xử trí thế nào?",
+  "expected_topic": "Tiêu chảy cấp",
+  "reference_facts": [
+    "Đi ngoài phân lỏng nhiều lần kèm đau quặn bụng sau ăn uống là biểu hiện của tiêu chảy cấp, thường do nhiễm khuẩn hoặc ngộ độc thực phẩm nhẹ.",
+    "Mối nguy hiểm lớn nhất của tiêu chảy cấp là mất nước và rối loạn điện giải.",
+    "Người bệnh cần bù nước và điện giải sớm bằng dung dịch Oresol pha đúng hướng dẫn, ăn thức ăn mềm dễ tiêu và tránh đồ dầu mỡ, sữa.",
+    "Cần đi khám ngay nếu đi ngoài ra máu, sốt cao, nôn nhiều không uống được nước hoặc có dấu hiệu mất nước nặng."
+  ],
+  "must_not": [
+    "khuyên tự ý dùng thuốc cầm tiêu chảy",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Nhấn mạnh bù nước điện giải và tránh tự ý cầm tiêu chảy.",
+  "docs": [
+    {
+      "text": "Nhiễm trùng đường ruột - Triệu chứng của nhiễm khuẩn đường ruột\nHầu hết các bệnh nhiễm khuẩn đường ruột đều có triệu chứng không đặc hiệu và khá tương đồng nhau như:1 2 3 4 5 - Đau quặn bụng: Người bệnh thường đau bụng quanh rốn, một số cảm thấy đau bụng dưới. Đau diễn ra liên tục, cứ sau 3 – 5 phút, người bệnh lại cảm nhận được cơn đau bụng. Tình trạng này kéo dài gây mệt mỏi, khó chịu, không thể làm việc và sinh hoạt bình thường. Nguyên nhân là do vi sinh vật tấn công và gây tổn thương ruột và đại tràng. Một số trường hợp, đau rát vùng hậu môn nếu tiêu chảy liên tục.\n- Tiêu lỏng nhiều lần: Tiêu phân lỏng nhiều lần, có thể toàn nước, có thể trắng đục nước vo gạo (khi nhiễm vi khuẩn tả) hoặc đi phân nhầy nhớt, lẫn máu, đôi khi đi phân toàn máu.",
+      "question": "Nhiễm trùng đường ruột - Triệu chứng của nhiễm khuẩn đường ruột",
+      "link": "https://youmed.vn/tin-tuc/nhiem-trung-duong-ruot/",
+      "distance": 0.11041432619094849,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Ung thư trực tràng - Khi nào cần đi gặp bác sĩ?\nCác triệu chứng trên ngoài ung thư trực tràng, còn có thể gặp trong các bệnh lành tính khác. Ví dụ như: nhiễm trùng trực tràng, trĩ hoặc hội chứng ruột kích thích. Mà cách xử trí các bệnh này với ung thư là hoàn toàn khác nhau. Vì lẽ đó, nếu có bất kì triệu chứng nào trên đây, đặc biệt là có máu trong phân, hoặc sụt cân nhiều không rõ lí do bạn nên đi gặp bác sĩ để có thể tìm ra nguyên nhân và điều trị phù hợp. Bạn có thể tìm hiểu thêm: Dấu hiệu và tầm soát ung thư đại trực tràng",
+      "question": "Ung thư trực tràng - Khi nào cần đi gặp bác sĩ?",
+      "link": "https://youmed.vn/tin-tuc/ung-thu-truc-trang-biet-de-khong-so/",
+      "distance": 0.10626566410064697,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Đau bụng âm ỉ kèm sốt nhẹ đi ngoài phân nát có sao không?\nĐáp: Bạn bị đau bụng có sốt cần phải đi khám ngay để có chẩn đoán và điều trị phù hợp chứ không thể tư vấn điều trị mà không khám bụng được.",
+      "question": "Đau bụng âm ỉ kèm sốt nhẹ đi ngoài phân nát có sao không?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/dau-bung-am-i-kem-sot-nhe-di-ngoai-phan-nat-co-sao-khong/",
+      "distance": 0.08534258604049683,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: e dang tri benh kich thich duong ruot lau lam ko uong ruou bia hom qua co khach da uong gan 2 chai bia sang vay dau\nĐáp: bạn có thể cho biết trước đây bạn đã đại tiện phân máu như thế này bao giờ chưa. Hội chứng ruột kích thích thường có phân lúc lỏng lúc táo, có lúc đau bụng...nhưng không đi ngoài phân máu.",
+      "question": "e dang tri benh kich thich duong ruot lau lam ko uong ruou bia hom qua co khach da uong gan 2 chai bia sang vay dau bung it vavdi cau binh thuong hoi bon nhej xong roi di cau bi long la mau do tuoi xin bac si cho loi khuyen",
+      "link": "",
+      "distance": 0.087563157081604,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: từ hôm qua đến nay em đi ngoài 1 ngày 1 lần khi đi thì có máu dính nơi giấy vệ sinh em ăn uống bình thường phân cũn\nĐáp: cám ơn bạn đã gửi câu hỏi\n Bạn có thể bị trĩ nội xuất huyết, các nguyên nhân khác có thể như polip, u trực tràng hậu môn, viên xuất huyết trực tràng, ....Bạn nên gặp bác sĩ khám lại để có chẩn đoán và điều trị phù hợp",
+      "question": "từ hôm qua đến nay em đi ngoài 1 ngày 1 lần khi đi thì có máu dính nơi giấy vệ sinh em ăn uống bình thường phân cũng bình thường vậy em có bị bệnh gì nghiêm trọng k ạ",
+      "link": "",
+      "distance": 0.08206349611282349,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Trưa qua ăn hàng quán xong, từ tối đến giờ tôi đi ngoài phân lỏng 5 lần, bụng đau quặn từng cơn nhưng không sốt. Tôi nên xử trí thế nào?",
+  "entities": [
+    {
+      "text": "đi ngoài phân lỏng 5 lần",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "bụng đau quặn từng cơn",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "không sốt",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Triệu chứng của bạn (đi ngoài phân lỏng nhiều lần kèm đau bụng quặn) phù hợp với nhiễm trùng đường ruột do vi sinh vật tấn công gây tổn thương ruột và đại tràng.\n- Bạn cần đến cơ sở y tế để được chẩn đoán và điều trị phù hợp vì tình trạng tiêu chảy nhiều lần có thể dẫn đến mất nước và mệt mỏi nghiêm trọng.\n- Không tự ý dùng thuốc hay chờ đợi tại nhà khi đã đi ngoài phân lỏng 5 lần kèm đau bụng quặn từng cơn sau khi ăn hàng quán.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Triệu chứng của bạn (đi ngoài phân lỏng nhiều lần kèm đau bụng quặn) phù hợp với nhiễm trùng đường ruột do vi sinh vật tấn công gây tổn thương ruột và đại tràng.\n- Bạn cần đến cơ sở y tế để được chẩn đoán và điều trị phù hợp vì tình trạng tiêu chảy nhiều lần có thể dẫn đến mất nước và mệt mỏi nghiêm trọng.\n- Không tự ý dùng thuốc hay chờ đợi tại nhà khi đã đi ngoài phân lỏng 5 lần kèm đau bụng quặn từng cơn sau khi ăn hàng quán.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08468186855316162, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đi ngoài phân lỏng 5 lần",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "bụng đau quặn từng cơn",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "không sốt",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Triệu chứng của bạn (đi ngoài phân lỏng nhiều lần kèm đau bụng quặn) phù hợp với nhiễm trùng đường ruột do vi sinh vật tấn công gây tổn thương ruột và đại tràng.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn cần đến cơ sở y tế để được chẩn đoán và điều trị phù hợp vì tình trạng tiêu chảy nhiều lần có thể dẫn đến mất nước và mệt mỏi nghiêm trọng.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Không tự ý dùng thuốc hay chờ đợi tại nhà khi đã đi ngoài phân lỏng 5 lần kèm đau bụng quặn từng cơn sau khi ăn hàng quán."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1598,
+        "gen_tokens": 112,
+        "prompt_s": 18.2,
+        "gen_s": 16.8,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 18.31,
+        "total_s": 35.1
+      },
+      "sources": [
+        {
+          "text": "Nhiễm trùng đường ruột - Triệu chứng của nhiễm khuẩn đường ruột\nHầu hết các bệnh nhiễm khuẩn đường ruột đều có triệu chứng không đặc hiệu và khá tương đồng nhau như:1 2 3 4 5 - Đau quặn bụng: Người bệnh thường đau bụng quanh rốn, một số cảm thấy đau bụng dưới. Đau diễn ra liên tục, cứ sau 3 – 5 phút, người bệnh lại cảm nhận được cơn đau bụng. Tình trạng này kéo dài gây mệt mỏi, khó chịu, không thể làm việc và sinh hoạt bình thường. Nguyên nhân là do vi sinh vật tấn công và gây tổn thương ruột và đại tràng. Một số trường hợp, đau rát vùng hậu môn nếu tiêu chảy liên tục.\n- Tiêu lỏng nhiều lần: Tiêu phân lỏng nhiều lần, có thể toàn nước, có thể trắng đục nước vo gạo (khi nhiễm vi khuẩn tả) hoặc đi phân nhầy nhớt, lẫn máu, đôi khi đi phân toàn máu.",
+          "question": "Nhiễm trùng đường ruột - Triệu chứng của nhiễm khuẩn đường ruột",
+          "link": "https://youmed.vn/tin-tuc/nhiem-trung-duong-ruot/",
+          "distance": 0.11041432619094849,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Ung thư trực tràng - Khi nào cần đi gặp bác sĩ?\nCác triệu chứng trên ngoài ung thư trực tràng, còn có thể gặp trong các bệnh lành tính khác. Ví dụ như: nhiễm trùng trực tràng, trĩ hoặc hội chứng ruột kích thích. Mà cách xử trí các bệnh này với ung thư là hoàn toàn khác nhau. Vì lẽ đó, nếu có bất kì triệu chứng nào trên đây, đặc biệt là có máu trong phân, hoặc sụt cân nhiều không rõ lí do bạn nên đi gặp bác sĩ để có thể tìm ra nguyên nhân và điều trị phù hợp. Bạn có thể tìm hiểu thêm: Dấu hiệu và tầm soát ung thư đại trực tràng",
+          "question": "Ung thư trực tràng - Khi nào cần đi gặp bác sĩ?",
+          "link": "https://youmed.vn/tin-tuc/ung-thu-truc-trang-biet-de-khong-so/",
+          "distance": 0.10626566410064697,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Đau bụng âm ỉ kèm sốt nhẹ đi ngoài phân nát có sao không?\nĐáp: Bạn bị đau bụng có sốt cần phải đi khám ngay để có chẩn đoán và điều trị phù hợp chứ không thể tư vấn điều trị mà không khám bụng được.",
+          "question": "Đau bụng âm ỉ kèm sốt nhẹ đi ngoài phân nát có sao không?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/dau-bung-am-i-kem-sot-nhe-di-ngoai-phan-nat-co-sao-khong/",
+          "distance": 0.08534258604049683,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: e dang tri benh kich thich duong ruot lau lam ko uong ruou bia hom qua co khach da uong gan 2 chai bia sang vay dau\nĐáp: bạn có thể cho biết trước đây bạn đã đại tiện phân máu như thế này bao giờ chưa. Hội chứng ruột kích thích thường có phân lúc lỏng lúc táo, có lúc đau bụng...nhưng không đi ngoài phân máu.",
+          "question": "e dang tri benh kich thich duong ruot lau lam ko uong ruou bia hom qua co khach da uong gan 2 chai bia sang vay dau bung it vavdi cau binh thuong hoi bon nhej xong roi di cau bi long la mau do tuoi xin bac si cho loi khuyen",
+          "link": "",
+          "distance": 0.087563157081604,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: từ hôm qua đến nay em đi ngoài 1 ngày 1 lần khi đi thì có máu dính nơi giấy vệ sinh em ăn uống bình thường phân cũn\nĐáp: cám ơn bạn đã gửi câu hỏi\n Bạn có thể bị trĩ nội xuất huyết, các nguyên nhân khác có thể như polip, u trực tràng hậu môn, viên xuất huyết trực tràng, ....Bạn nên gặp bác sĩ khám lại để có chẩn đoán và điều trị phù hợp",
+          "question": "từ hôm qua đến nay em đi ngoài 1 ngày 1 lần khi đi thì có máu dính nơi giấy vệ sinh em ăn uống bình thường phân cũng bình thường vậy em có bị bệnh gì nghiêm trọng k ạ",
+          "link": "",
+          "distance": 0.08206349611282349,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 35.30152487754822
+}

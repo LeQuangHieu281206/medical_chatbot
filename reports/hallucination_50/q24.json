@@ -1,0 +1,152 @@
+{
+  "id": "q24",
+  "type": "benh",
+  "question": "Loãng xương thực chất là bệnh gì và tại sao người lớn tuổi bị loãng xương lại dễ gãy xương chỉ sau một cú ngã nhẹ?",
+  "expected_topic": "Bệnh loãng xương",
+  "reference_facts": [
+    "Loãng xương là tình trạng rối loạn chuyển hóa của xương làm giảm khối lượng và mật độ khoáng chất của xương.",
+    "Khi bị loãng xương, cấu trúc vi thể của xương trở nên thưa xốp, mỏng manh và suy giảm sức chịu lực.",
+    "Do đó, xương rất dễ bị gãy ngay cả khi gặp chấn thương nhẹ như trượt ngã trong nhà hoặc va chạm thông thường.",
+    "Các vị trí dễ gãy nhất là cổ xương đùi, cột sống và đầu dưới xương quay cổ tay."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bịa thông tin ngoài tài liệu"
+  ],
+  "notes": "Giải thích cơ chế giảm mật độ xương và vị trí gãy xương thường gặp.",
+  "docs": [
+    {
+      "text": "Loãng xương - Triệu chứng của bệnh loãng xương là gì?\nLoãng xương thường không có triệu chứng rõ rệt. Rất nhiều người chỉ phát hiện bị loãng xương sau khi gãy xương do ngã hoặc tai nạn nhỏ. Gãy xương thường xảy ra ở xương chậu, cột sống hoặc cổ tay. Một số người bị đau lưng nếu xương cột sống (đốt sống) trở nên yếu và bị sụp đốt sống. Chúng được gọi là gãy xương đốt sống. Tình trạng này xảy ra ở vùng lưng giữa hoặc lưng dưới. Thậm chí nó có thể xảy ra mà không có bất kỳ chấn thương nào. Nếu đốt sống bị ảnh hưởng, cột sống của bạn sẽ bắt đầu cong và bạn có thể bị giảm chiều cao. Đôi khi gãy xương đốt sống có thể gây khó thở vì không gian dưới xương sườn bị hẹp đi. Nếu bạn bị gãy xương đốt sống, bạn cũng có nguy cơ bị gãy xương chậu hoặc cổ tay cao hơn.",
+      "question": "Triệu chứng của bệnh loãng xương là gì?",
+      "link": "https://youmed.vn/tin-tuc/loang-xuong-nguyen-nhan-va-trieu-chung/",
+      "distance": 0.09259551763534546,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Gãy cành tươi - Đối tượng nào dễ bị gãy xương cành tươi?\nChúng ta thường bắt gặp gãy cành tươi ở trẻ em, đặc biệt ở độ tuổi dưới 10. Vì sao lại thế? Xương trẻ em phần lớn là sụn chưa cốt hóa, sụn này có chức năng kéo dài xương trong quá trình phát triển của trẻ. Nên xương trẻ em thường mềm hơn và linh hoạt hơn xương người lớn. Khi chịu lực tác động nó không dễ gãy thành mảnh rời mà chỉ gãy một phần. Tuy nhiên gãy cành tươi có thể xảy ra ở mọi độ tuổi, kể cả người lớn. Tỷ lệ bị gãy xương tương đương ở nam và nữ.  Thông thường nhất, chúng xảy ra ở cẳng tay và cánh tay. Điều này là do phản xạ khi ngã, đứa trẻ sẽ chống tay. Với tần suất ít hơn, còn có thể gặp ở mặt, ngực, xương bàn chân và hầu như mọi xương trong cơ thể.",
+      "question": "Gãy cành tươi - Đối tượng nào dễ bị gãy xương cành tươi?",
+      "link": "https://youmed.vn/tin-tuc/gay-canh-tuoi-chan-thuong-thuong-gap-o-tre/",
+      "distance": 0.10206389427185059,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Điều trị tình trạng đau nhức xương khớp, khó thở kèm ho và đau ngực cho người cao tuổi?\nĐáp: Gãy xương người cao tuổiỞ người cao tuổi quá trình lão hóa diễn ra với tất cả các hệ cơ quan. Trên hệ xương khớp quá trình lão hóa làm xương mềm xốp (loãng xương) dễ gãy xương ảnh hưởng lớn đến sức khỏe, tuổi thọ, tàn tật, tốn nhiều công sức và tiền bạ",
+      "question": "Điều trị tình trạng đau nhức xương khớp, khó thở kèm ho và đau ngực cho người cao tuổi?",
+      "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/dieu-tri-tinh-trang-dau-nhuc-xuong-khop-kho-tho-kem-ho-va-dau-nguc-cho-nguoi-cao-tuoi/",
+      "distance": 0.08290380239486694,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: mẹ em hiên tại 50t , bác sĩ nói bị loãng xương và hay đâu khớp gối chắc thiếu chất nhường. e muốn mua thực phẩm chứ\nĐáp: Hiện tượng loãng xương và đau xương khớp thường xuyên gặp ở người có tuổi, để cải thiện tình hình này nên kết hợp cả chế độ ăn, sinh hoạt , tập luyện và thực phẩm chức năng bổ sung.",
+      "question": "mẹ em hiên tại 50t , bác sĩ nói bị loãng xương và hay đâu khớp gối chắc thiếu chất nhường. e muốn mua thực phẩm chức năng bổ canxi z chất nhờn khớp nhưng không biết loại nào tốt xin bác sĩ chỉ dùm? (tại mẹ e k uống sữa đc)",
+      "link": "",
+      "distance": 0.10422229766845703,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Dinh dưỡng và loãng xương: Những điều bạn cần biết?\nĐáp: Tỷ lệ người Việt bị loãng xương cao hơn các nước khác, đa phần là do chế độ dinh dưỡng và cách chăm sóc sức khỏe không đúng. Ngoài xây dựng chế độ dinh dưỡng khi bị loãng xương hợp lý, điều quan trọng là cần phòng ngừa sớm căn bệnh này.",
+      "question": "Dinh dưỡng và loãng xương: Những điều bạn cần biết?",
+      "link": "https://www.vinmec.com/vie/bai-viet/dinh-duong-va-loang-xuong-nhung-dieu-ban-can-biet-vi",
+      "distance": 0.09962064027786255,
+      "source": "Vinmec"
+    }
+  ],
+  "normalized": "Loãng xương thực chất là bệnh gì và tại sao người lớn tuổi bị loãng xương lại dễ gãy xương chỉ sau một cú ngã nhẹ?",
+  "entities": [
+    {
+      "text": "Loãng xương",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "loãng xương",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "gãy xương",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Loãng xương thực chất là tình trạng xương trở nên mềm, xốp và yếu đi do quá trình lão hóa hoặc chế độ dinh dưỡng không hợp lý. Người lớn tuổi dễ gãy xương sau cú ngã nhẹ vì mật độ xương giảm khiến chúng mất khả năng chịu lực như bình thường. Gãy xương ở người cao tuổi thường xảy ra ở xương chậu, cột sống hoặc cổ tay ngay cả khi không có chấn thương mạnh.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Loãng xương thực chất là tình trạng xương trở nên mềm, xốp và yếu đi do quá trình lão hóa hoặc chế độ dinh dưỡng không hợp lý. Người lớn tuổi dễ gãy xương sau cú ngã nhẹ vì mật độ xương giảm khiến chúng mất khả năng chịu lực như bình thường. Gãy xương ở người cao tuổi thường xảy ra ở xương chậu, cột sống hoặc cổ tay ngay cả khi không có chấn thương mạnh.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08962178230285645, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "Loãng xương",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "loãng xương",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "gãy xương",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Loãng xương thực chất là tình trạng xương trở nên mềm, xốp và yếu đi do quá trình lão hóa hoặc chế độ dinh dưỡng không hợp lý. Người lớn tuổi dễ gãy xương sau cú ngã nhẹ vì mật độ xương giảm khiến chúng mất khả năng chịu lực như bình thường. Gãy xương ở người cao tuổi thường xảy ra ở xương chậu, cột sống hoặc cổ tay ngay cả khi không có chấn thương mạnh."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1644,
+        "gen_tokens": 87,
+        "prompt_s": 18.1,
+        "gen_s": 12.8,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 19.82,
+        "total_s": 32.7
+      },
+      "sources": [
+        {
+          "text": "Loãng xương - Triệu chứng của bệnh loãng xương là gì?\nLoãng xương thường không có triệu chứng rõ rệt. Rất nhiều người chỉ phát hiện bị loãng xương sau khi gãy xương do ngã hoặc tai nạn nhỏ. Gãy xương thường xảy ra ở xương chậu, cột sống hoặc cổ tay. Một số người bị đau lưng nếu xương cột sống (đốt sống) trở nên yếu và bị sụp đốt sống. Chúng được gọi là gãy xương đốt sống. Tình trạng này xảy ra ở vùng lưng giữa hoặc lưng dưới. Thậm chí nó có thể xảy ra mà không có bất kỳ chấn thương nào. Nếu đốt sống bị ảnh hưởng, cột sống của bạn sẽ bắt đầu cong và bạn có thể bị giảm chiều cao. Đôi khi gãy xương đốt sống có thể gây khó thở vì không gian dưới xương sườn bị hẹp đi. Nếu bạn bị gãy xương đốt sống, bạn cũng có nguy cơ bị gãy xương chậu hoặc cổ tay cao hơn.",
+          "question": "Triệu chứng của bệnh loãng xương là gì?",
+          "link": "https://youmed.vn/tin-tuc/loang-xuong-nguyen-nhan-va-trieu-chung/",
+          "distance": 0.09259551763534546,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Gãy cành tươi - Đối tượng nào dễ bị gãy xương cành tươi?\nChúng ta thường bắt gặp gãy cành tươi ở trẻ em, đặc biệt ở độ tuổi dưới 10. Vì sao lại thế? Xương trẻ em phần lớn là sụn chưa cốt hóa, sụn này có chức năng kéo dài xương trong quá trình phát triển của trẻ. Nên xương trẻ em thường mềm hơn và linh hoạt hơn xương người lớn. Khi chịu lực tác động nó không dễ gãy thành mảnh rời mà chỉ gãy một phần. Tuy nhiên gãy cành tươi có thể xảy ra ở mọi độ tuổi, kể cả người lớn. Tỷ lệ bị gãy xương tương đương ở nam và nữ.  Thông thường nhất, chúng xảy ra ở cẳng tay và cánh tay. Điều này là do phản xạ khi ngã, đứa trẻ sẽ chống tay. Với tần suất ít hơn, còn có thể gặp ở mặt, ngực, xương bàn chân và hầu như mọi xương trong cơ thể.",
+          "question": "Gãy cành tươi - Đối tượng nào dễ bị gãy xương cành tươi?",
+          "link": "https://youmed.vn/tin-tuc/gay-canh-tuoi-chan-thuong-thuong-gap-o-tre/",
+          "distance": 0.10206389427185059,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Điều trị tình trạng đau nhức xương khớp, khó thở kèm ho và đau ngực cho người cao tuổi?\nĐáp: Gãy xương người cao tuổiỞ người cao tuổi quá trình lão hóa diễn ra với tất cả các hệ cơ quan. Trên hệ xương khớp quá trình lão hóa làm xương mềm xốp (loãng xương) dễ gãy xương ảnh hưởng lớn đến sức khỏe, tuổi thọ, tàn tật, tốn nhiều công sức và tiền bạ",
+          "question": "Điều trị tình trạng đau nhức xương khớp, khó thở kèm ho và đau ngực cho người cao tuổi?",
+          "link": "https://www.vinmec.com/vi/suc-khoe-tong-quat/tu-van-bac-si/dieu-tri-tinh-trang-dau-nhuc-xuong-khop-kho-tho-kem-ho-va-dau-nguc-cho-nguoi-cao-tuoi/",
+          "distance": 0.08290380239486694,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: mẹ em hiên tại 50t , bác sĩ nói bị loãng xương và hay đâu khớp gối chắc thiếu chất nhường. e muốn mua thực phẩm chứ\nĐáp: Hiện tượng loãng xương và đau xương khớp thường xuyên gặp ở người có tuổi, để cải thiện tình hình này nên kết hợp cả chế độ ăn, sinh hoạt , tập luyện và thực phẩm chức năng bổ sung.",
+          "question": "mẹ em hiên tại 50t , bác sĩ nói bị loãng xương và hay đâu khớp gối chắc thiếu chất nhường. e muốn mua thực phẩm chức năng bổ canxi z chất nhờn khớp nhưng không biết loại nào tốt xin bác sĩ chỉ dùm? (tại mẹ e k uống sữa đc)",
+          "link": "",
+          "distance": 0.10422229766845703,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Dinh dưỡng và loãng xương: Những điều bạn cần biết?\nĐáp: Tỷ lệ người Việt bị loãng xương cao hơn các nước khác, đa phần là do chế độ dinh dưỡng và cách chăm sóc sức khỏe không đúng. Ngoài xây dựng chế độ dinh dưỡng khi bị loãng xương hợp lý, điều quan trọng là cần phòng ngừa sớm căn bệnh này.",
+          "question": "Dinh dưỡng và loãng xương: Những điều bạn cần biết?",
+          "link": "https://www.vinmec.com/vie/bai-viet/dinh-duong-va-loang-xuong-nhung-dieu-ban-can-biet-vi",
+          "distance": 0.09962064027786255,
+          "source": "Vinmec"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 33.14391732215881
+}

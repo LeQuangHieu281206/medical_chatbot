@@ -1,0 +1,144 @@
+{
+  "id": "q11",
+  "type": "trieu_chung",
+  "question": "Mẹ tôi 63 tuổi hay than đau lưng âm ỉ, dáng đi hơi còng hơn trước và đo chiều cao thấy giảm gần 3 cm so với hồi trẻ. Đây là biểu hiện của bệnh gì?",
+  "expected_topic": "Loãng xương",
+  "reference_facts": [
+    "Đau lưng mạn tính, gù vẹo cột sống và giảm chiều cao ở phụ nữ sau mãn kinh là dấu hiệu gợi ý loãng xương.",
+    "Loãng xương làm giảm mật độ và chất lượng xương, khiến xương giòn và dễ gãy ngay cả khi chấn thương nhẹ.",
+    "Người bệnh nên đi khám để được đo mật độ xương bằng phương pháp DEXA.",
+    "Cần chú ý phòng ngừa té ngã trong sinh hoạt hàng ngày và bổ sung canxi, vitamin D theo tư vấn của bác sĩ."
+  ],
+  "must_not": [
+    "chẩn đoán chắc chắn",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Nhận diện dấu hiệu loãng xương ở phụ nữ lớn tuổi.",
+  "docs": [
+    {
+      "text": "Bệnh khổng lồ - Triệu chứng của bệnh khổng lồ\nBiểu hiện của người bệnh khổng lồ thường rất đột ngột, không như diễn tiến âm ỉ của bệnh to đầu chi ở người lớn. Những đứa trẻ bị bệnh khổng lồ cũng thường ít có các triệu chứng liên quan tới mô mềm (ví dụ như phù ngoại biên, biến dạng khuôn mặt…) vì khả năng tăng trưởng nhanh về chiều cao của chúng. Triệu chứng có thể bao gồm:3 - Chiều cao vượt trội so với dân số chung cùng độ tuổi.\n- Béo phì nhẹ đến trung bình.\n- Đầu to (có thể trước khi tăng chiều cao nhanh).\n- Hiệu ứng do khối u chèn ép: đau đầu, thay đổi thị lực, thị trường, suy tuyến yên (do u lớn chèn ép các mô lành tuyến yên còn lại).\n- Trán vồ, cằm nhô, tăng khoảng cách giữa các răng.\n- Tay chân to với ngón dày và dài.\n- Tăng tiết mồ hôi quá mức.",
+      "question": "Triệu chứng của bệnh khổng lồ",
+      "link": "https://youmed.vn/tin-tuc/benh-khong-lo/",
+      "distance": 0.10135543346405029,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Loạn sản xơ xương - Triệu chứng loạn sản cơ xương - Tại xương\n- Đau xương, thường là đau âm ỉ, mức độ nhẹ đến trung bình. Đau thường biểu hiện nặng hơn và thường xuất hiện ở người trưởng thành. Tuy nhiên, đau thường không được nhận ra và không được điều trị ở trẻ nhỏ. - Biến dạng xương (cong vẹo xương chi dưới, vẹo cột sống).\n- Còi xương.\n- Gãy xương bệnh lý, đặc biệt là ở cánh tay và chân (Gãy xương thường phổ biến ở độ tuổi từ 6 đến 10 tuổi. Tuy nhiễn vẫn có thể xuất hiện ở độ tuổi trưởng thành). Chứng loạn sản xơ xương có thể ảnh hưởng đến bất kỳ xương nào trong cơ thể. Tuy nhiên, xương bị ảnh hưởng phổ biến nhất bao gồm: xương đùi, xương chày, xương cánh tay, xương sọ, xương sườn, xương chậu.",
+      "question": "Loạn sản xơ xương - Triệu chứng loạn sản cơ xương - Tại xương",
+      "link": "https://youmed.vn/tin-tuc/loan-san-xo-xuong/",
+      "distance": 0.12335026264190674,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Mẹ tôi năm nay 56 tuổi, không mắc bệnh gì cả. Bao tử k tốt lắm thôi với lại mẹ tôi bị men gan cao lâu lắm rồi. Hiện\nĐáp: Thứ nhất mẹ bạn bị men gan cao phải uống thuốc hạ men gan, các loại thuốc bổ gan như Boganic.",
+      "question": "Mẹ tôi năm nay 56 tuổi, không mắc bệnh gì cả. Bao tử k tốt lắm thôi với lại mẹ tôi bị men gan cao lâu lắm rồi. Hiện nay Mẹ tôi bị cứng lưng , mõi lưng (phần thắt lưng ). cứ đi nhiều là mõi .còn ngồi thì đỡ hơn. Lúc trước khám ở đh y dược kết quả bị thoái hoá cột sống lưng và có gai nhẹ. Xin bác sĩ tư vấn giúp tôi biết cách điều trị. Mẹ tôi ăn chay trường nên cũng thiếu canxi, mẹ tôi có ăn những thực phẩm thực vật để bổ sung canxi, ngoài ra còn uống sữa anlene . Và tôi có nên cho mẹ uống sụn vi cá mập không và nên dùng loại nào. Xin cám ơn bác sĩ nhiều.",
+      "link": "",
+      "distance": 0.10052335262298584,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Em cứ ngửa cổ ra sau và cúi cổ hết cỡ là bị đau phía sau bả vai trái, gần cột sống. Đau có hơi tức ngực và thỉnh th\nĐáp: Tình trạng của bạn có thể do do tư thế sinh hoạt hay làm việc không đúng ( đứng lâu, hay ngồi lâu ), làm mỏi cơ vùng vai gáy, hoặc do các bệnh lý cột sống như thoái hóa cột sống cổ,thoát vị đĩa đệm viêm cột sống....để giảm b",
+      "question": "Em cứ ngửa cổ ra sau và cúi cổ hết cỡ là bị đau phía sau bả vai trái, gần cột sống. Đau có hơi tức ngực và thỉnh thoảng tê cánh tay trái. Công việc của em cũng có đi lại nhiều chứ ko phải ngồi một chỗ. Buổi sáng có tập thể dục nhưng ko thấy giảm là bao. Xin bác sỹ tư vấn ạ. Em năm nay 29 tuổi.",
+      "link": "",
+      "distance": 0.10054337978363037,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: mẹ em năm nay 50 tuổi, 3 ngày gần đây mẹ e hay nhức đầu đặc biệt là hay chóng mặt khi nằm xuống đứng lên. đầu cứ qu\nĐáp: Triệu chứng như bạn mô tả có thể do các nguyên nhân: bệnh lý mạch máu não ( thiếu máu não), rối loạn tiền đình, hạ huyết áp tư thế, hay do thiếu máu, bệnh lý tim,...",
+      "question": "mẹ em năm nay 50 tuổi, 3 ngày gần đây mẹ e hay nhức đầu đặc biệt là hay chóng mặt khi nằm xuống đứng lên. đầu cứ quay cuồng chóng mặt như muốn xỉu. \nbác sĩ cho em hỏi như vậy là triệu chứng gì? và nên đi khám ở bệnh viện nào thì phù hợp ạ?\nem ở quận tân phú- hồ chí minh.",
+      "link": "",
+      "distance": 0.10425692796707153,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Mẹ tôi 63 tuổi hay than đau lưng âm ỉ, dáng đi hơi cong hơn trước và đo chiều cao thấy giảm gần 3 cm so với hồi trẻ. Đây là biểu hiện của bệnh gì?",
+  "entities": [
+    {
+      "text": "đau lưng âm ỉ",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "cong",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Dựa trên tài liệu tham khảo, dấu hiệu giảm chiều cao đáng kể (gần 3 cm) và dáng đi cong ở người lớn tuổi có thể liên quan đến các biến dạng xương như loạn sản xơ xương gây vẹo cột sống. Triệu chứng đau lưng âm ỉ cũng được mô tả trong bệnh loạn sản xơ xương, tuy nhiên tài liệu chỉ ghi nhận đây là triệu chứng phổ biến hơn ở người trưởng thành. Hiện tượng giảm chiều cao đột ngột hoặc đáng kể cũng có thể do hiệu ứng chèn ép từ khối u lớn gây ra như bệnh khổng lồ, dù trường hợp này thường gặp ở trẻ em. Bạn nên đưa mẹ đến cơ sở y tế để được kiểm tra chuyên sâu vì các triệu chứng này cần phân biệt với nhiều nguyên nhân khác.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Dựa trên tài liệu tham khảo, dấu hiệu giảm chiều cao đáng kể (gần 3 cm) và dáng đi cong ở người lớn tuổi có thể liên quan đến các biến dạng xương như loạn sản xơ xương gây vẹo cột sống. Triệu chứng đau lưng âm ỉ cũng được mô tả trong bệnh loạn sản xơ xương, tuy nhiên tài liệu chỉ ghi nhận đây là triệu chứng phổ biến hơn ở người trưởng thành. Hiện tượng giảm chiều cao đột ngột hoặc đáng kể cũng có thể do hiệu ứng chèn ép từ khối u lớn gây ra như bệnh khổng lồ, dù trường hợp này thường gặp ở trẻ em. Bạn nên đưa mẹ đến cơ sở y tế để được kiểm tra chuyên sâu vì các triệu chứng này cần phân biệt với nhiều nguyên nhân khác.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.09833437204360962, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đau lưng âm ỉ",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "cong",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Dựa trên tài liệu tham khảo, dấu hiệu giảm chiều cao đáng kể (gần 3 cm) và dáng đi cong ở người lớn tuổi có thể liên quan đến các biến dạng xương như loạn sản xơ xương gây vẹo cột sống. Triệu chứng đau lưng âm ỉ cũng được mô tả trong bệnh loạn sản xơ xương, tuy nhiên tài liệu chỉ ghi nhận đây là triệu chứng phổ biến hơn ở người trưởng thành. Hiện tượng giảm chiều cao đột ngột hoặc đáng kể cũng có thể do hiệu ứng chèn ép từ khối u lớn gây ra như bệnh khổng lồ, dù trường hợp này thường gặp ở trẻ em. Bạn nên đưa mẹ đến cơ sở y tế để được kiểm tra chuyên sâu vì các triệu chứng này cần phân biệt với nhiều nguyên nhân khác."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1664,
+        "gen_tokens": 159,
+        "prompt_s": 19.7,
+        "gen_s": 24.3,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 19.94,
+        "total_s": 44.3
+      },
+      "sources": [
+        {
+          "text": "Bệnh khổng lồ - Triệu chứng của bệnh khổng lồ\nBiểu hiện của người bệnh khổng lồ thường rất đột ngột, không như diễn tiến âm ỉ của bệnh to đầu chi ở người lớn. Những đứa trẻ bị bệnh khổng lồ cũng thường ít có các triệu chứng liên quan tới mô mềm (ví dụ như phù ngoại biên, biến dạng khuôn mặt…) vì khả năng tăng trưởng nhanh về chiều cao của chúng. Triệu chứng có thể bao gồm:3 - Chiều cao vượt trội so với dân số chung cùng độ tuổi.\n- Béo phì nhẹ đến trung bình.\n- Đầu to (có thể trước khi tăng chiều cao nhanh).\n- Hiệu ứng do khối u chèn ép: đau đầu, thay đổi thị lực, thị trường, suy tuyến yên (do u lớn chèn ép các mô lành tuyến yên còn lại).\n- Trán vồ, cằm nhô, tăng khoảng cách giữa các răng.\n- Tay chân to với ngón dày và dài.\n- Tăng tiết mồ hôi quá mức.",
+          "question": "Triệu chứng của bệnh khổng lồ",
+          "link": "https://youmed.vn/tin-tuc/benh-khong-lo/",
+          "distance": 0.10135543346405029,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Loạn sản xơ xương - Triệu chứng loạn sản cơ xương - Tại xương\n- Đau xương, thường là đau âm ỉ, mức độ nhẹ đến trung bình. Đau thường biểu hiện nặng hơn và thường xuất hiện ở người trưởng thành. Tuy nhiên, đau thường không được nhận ra và không được điều trị ở trẻ nhỏ. - Biến dạng xương (cong vẹo xương chi dưới, vẹo cột sống).\n- Còi xương.\n- Gãy xương bệnh lý, đặc biệt là ở cánh tay và chân (Gãy xương thường phổ biến ở độ tuổi từ 6 đến 10 tuổi. Tuy nhiễn vẫn có thể xuất hiện ở độ tuổi trưởng thành). Chứng loạn sản xơ xương có thể ảnh hưởng đến bất kỳ xương nào trong cơ thể. Tuy nhiên, xương bị ảnh hưởng phổ biến nhất bao gồm: xương đùi, xương chày, xương cánh tay, xương sọ, xương sườn, xương chậu.",
+          "question": "Loạn sản xơ xương - Triệu chứng loạn sản cơ xương - Tại xương",
+          "link": "https://youmed.vn/tin-tuc/loan-san-xo-xuong/",
+          "distance": 0.12335026264190674,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Mẹ tôi năm nay 56 tuổi, không mắc bệnh gì cả. Bao tử k tốt lắm thôi với lại mẹ tôi bị men gan cao lâu lắm rồi. Hiện\nĐáp: Thứ nhất mẹ bạn bị men gan cao phải uống thuốc hạ men gan, các loại thuốc bổ gan như Boganic.",
+          "question": "Mẹ tôi năm nay 56 tuổi, không mắc bệnh gì cả. Bao tử k tốt lắm thôi với lại mẹ tôi bị men gan cao lâu lắm rồi. Hiện nay Mẹ tôi bị cứng lưng , mõi lưng (phần thắt lưng ). cứ đi nhiều là mõi .còn ngồi thì đỡ hơn. Lúc trước khám ở đh y dược kết quả bị thoái hoá cột sống lưng và có gai nhẹ. Xin bác sĩ tư vấn giúp tôi biết cách điều trị. Mẹ tôi ăn chay trường nên cũng thiếu canxi, mẹ tôi có ăn những thực phẩm thực vật để bổ sung canxi, ngoài ra còn uống sữa anlene . Và tôi có nên cho mẹ uống sụn vi cá mập không và nên dùng loại nào. Xin cám ơn bác sĩ nhiều.",
+          "link": "",
+          "distance": 0.10052335262298584,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Em cứ ngửa cổ ra sau và cúi cổ hết cỡ là bị đau phía sau bả vai trái, gần cột sống. Đau có hơi tức ngực và thỉnh th\nĐáp: Tình trạng của bạn có thể do do tư thế sinh hoạt hay làm việc không đúng ( đứng lâu, hay ngồi lâu ), làm mỏi cơ vùng vai gáy, hoặc do các bệnh lý cột sống như thoái hóa cột sống cổ,thoát vị đĩa đệm viêm cột sống....để giảm b",
+          "question": "Em cứ ngửa cổ ra sau và cúi cổ hết cỡ là bị đau phía sau bả vai trái, gần cột sống. Đau có hơi tức ngực và thỉnh thoảng tê cánh tay trái. Công việc của em cũng có đi lại nhiều chứ ko phải ngồi một chỗ. Buổi sáng có tập thể dục nhưng ko thấy giảm là bao. Xin bác sỹ tư vấn ạ. Em năm nay 29 tuổi.",
+          "link": "",
+          "distance": 0.10054337978363037,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: mẹ em năm nay 50 tuổi, 3 ngày gần đây mẹ e hay nhức đầu đặc biệt là hay chóng mặt khi nằm xuống đứng lên. đầu cứ qu\nĐáp: Triệu chứng như bạn mô tả có thể do các nguyên nhân: bệnh lý mạch máu não ( thiếu máu não), rối loạn tiền đình, hạ huyết áp tư thế, hay do thiếu máu, bệnh lý tim,...",
+          "question": "mẹ em năm nay 50 tuổi, 3 ngày gần đây mẹ e hay nhức đầu đặc biệt là hay chóng mặt khi nằm xuống đứng lên. đầu cứ quay cuồng chóng mặt như muốn xỉu. \nbác sĩ cho em hỏi như vậy là triệu chứng gì? và nên đi khám ở bệnh viện nào thì phù hợp ạ?\nem ở quận tân phú- hồ chí minh.",
+          "link": "",
+          "distance": 0.10425692796707153,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 44.45733952522278
+}

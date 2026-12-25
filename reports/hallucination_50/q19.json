@@ -1,0 +1,136 @@
+{
+  "id": "q19",
+  "type": "benh",
+  "question": "Bác sĩ cho tôi hỏi bệnh tăng huyết áp là gì, tại sao nhiều người không có triệu chứng gì mà vẫn phải điều trị?",
+  "expected_topic": "Bệnh tăng huyết áp",
+  "reference_facts": [
+    "Tăng huyết áp là tình trạng áp lực dòng máu tác động lên thành động mạch tăng cao mạn tính.",
+    "Bệnh thường diễn tiến âm thầm không có triệu chứng rõ ràng nên được gọi là kẻ giết người thầm lặng.",
+    "Nếu không kiểm soát, tăng huyết áp kéo dài làm tổn thương mạch máu và dẫn đến đột quỵ, nhồi máu cơ tim, suy thận.",
+    "Việc điều trị và theo dõi huyết áp đều đặn giúp giảm thiểu đáng kể nguy cơ các biến chứng nguy hiểm này."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "bịa thông tin ngoài tài liệu"
+  ],
+  "notes": "Giải thích rõ tính chất âm thầm và biến chứng tim mạch.",
+  "docs": [
+    {
+      "text": "Tăng huyết áp vô căn - Điều trị tăng huyết áp vô căn như thế nào? - Thay đổi lối sống\nNếu bạn bị mắc phải tình trạng huyết áp tăng (chưa chẩn đoán bị cao huyết áp), bác sĩ sẽ khuyến nghị thay đổi lối sống để giảm chỉ số huyết áp, bao gồm: - Tập thể dục ít nhất 30 phút mỗi ngày.\n- Giảm cân nếu bạn thừa cân.\n- Ngưng hút thuốc.\n- Hạn chế uống rượu (không quá một ly mỗi ngày đối với nữ giới và hai ly một ngày đối với nam giới).\n- Tránh tình trạng căng thẳng, tức giận.\n- Chế độ ăn ít natri, tốt cho tim; giàu kali và chất xơ. Nếu có vấn đề về thận, thì bạn cần phải hỏi ý kiến bác sĩ về việc bổ sung kali vào chế độ dinh dưỡng.",
+      "question": "Điều trị tăng huyết áp vô căn như thế nào? - Thay đổi lối sống",
+      "link": "https://youmed.vn/tin-tuc/tang-huyet-ap-vo-can-va-nhung-dieu-chua-biet/",
+      "distance": 0.09820729494094849,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Tăng huyết áp ác tính - Phòng ngừa tăng huyết áp ác tính\nĐể đề phòng tình trạng huyết áp tăng ác tính, người bệnh được khuyến khích: - Theo dõi huyết áp hàng ngày ở những người bị tăng huyết áp.\n- Uống thuốc huyết áp đều đặn theo chỉ định của bác sĩ chuyên khoa.\n- Chế độ ăn ít muối.\n- Hạn chế uống rượu bia và các chất kích thích như cà phê, trà.\n- Từ bỏ thói quen hút thuốc lá.\n- Luyện tập thể dục hàng ngày để tăng cường sức khỏe, ổn định huyết áp. Với những thông tin mà bài viết đã cung cấp, hy vọng bạn đọ sẽ hiểu rõ hơn về bệnh tăng huyết áp ác tính. Nói chung, đây là một tình trạng cấp cứu y tế, đòi hỏi phải được điều trị nhanh chóng và phù hợp. Mọi người nhất là những người bị tăng huyết áp nên có lối sống lành mạnh. Đồng thời tuân thủ chế độ uống thuốc hàng ngày huyết áp được ổn định.",
+      "question": "Phòng ngừa tăng huyết áp ác tính",
+      "link": "https://youmed.vn/tin-tuc/tang-huyet-ap-ac-tinh/",
+      "distance": 0.09706121683120728,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Tăng huyết áp gây khó thở, thở gấp, mệt mỏi có nên đi kiểm tra sức khỏe không?\nĐáp: Những triệu chứng như bạn kể ở trên có thể gặp ở rất nhiều bệnh lý. Để có thể đưa ra được những kết luận chính xác nhất thì bác sĩ cần phải thăm khám, hỏi bệnh và làm thêm xét nghiệm thì mới có thể cho chẩn đoán và điều trị đúng được.",
+      "question": "Tăng huyết áp gây khó thở, thở gấp, mệt mỏi có nên đi kiểm tra sức khỏe không?",
+      "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/tang-huyet-ap-gay-kho-tho-tho-gap-met-moi-co-nen-di-kiem-tra-suc-khoe-khong/",
+      "distance": 0.08709794282913208,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: bác sĩ cho em hỏi người bị huyết áp cao thì cần kiêng những trường hợp gì để phòng bị lên huyết áp ạ?\nĐáp: người bị huyết áp cao điều quan trọng nhất là phải uống thuốc đều đặn, không quên thuốc, cuộc sống cần tránh căng thẳng hay shock, đồng thời chế độ ăn cần ăn nhạt, kiêng phủ tạng động vật như lòng, tim, gan, cật.",
+      "question": "bác sĩ cho em hỏi người bị huyết áp cao thì cần kiêng những trường hợp gì để phòng bị lên huyết áp ạ?",
+      "link": "",
+      "distance": 0.08925187587738037,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: bác sĩ cho em hỏi người bình thường không bị tăng huyết áp thì khi làm việc mệt mỏi, hoặc hồi hộp lo lắng cái gì đó\nĐáp: cám ơn bạn đã gửi câu hỏi\n Khi làm việc, vận động, hồi hộp, sử cafe, chất kích thích....",
+      "question": "bác sĩ cho em hỏi người bình thường không bị tăng huyết áp thì khi làm việc mệt mỏi, hoặc hồi hộp lo lắng cái gì đó thì huyết áp có tăng lên khoảng hơn 140 mmHg không ạ",
+      "link": "",
+      "distance": 0.08601224422454834,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Bác sĩ cho tôi hỏi bệnh tăng huyết áp là gì, tại sao nhiều người không có triệu chứng gì mà vẫn phải điều trị?",
+  "entities": [
+    {
+      "text": "tăng huyết áp",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "Tăng huyết áp là tình trạng sức khỏe khi chỉ số huyết áp của cơ thể cao hơn mức bình thường. Nhiều người mắc bệnh này không có triệu chứng rõ ràng vì tăng huyết áp thường được gọi là \"kẻ giết người thầm lặng\". Việc điều trị ngay cả khi không có dấu hiệu để ngăn ngừa các biến chứng nguy hiểm như đột quỵ, đau tim hay tổn thương thận.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "Tăng huyết áp là tình trạng sức khỏe khi chỉ số huyết áp của cơ thể cao hơn mức bình thường. Nhiều người mắc bệnh này không có triệu chứng rõ ràng vì tăng huyết áp thường được gọi là \"kẻ giết người thầm lặng\". Việc điều trị ngay cả khi không có dấu hiệu để ngăn ngừa các biến chứng nguy hiểm như đột quỵ, đau tim hay tổn thương thận.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.0836217999458313, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "tăng huyết áp",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "Tăng huyết áp là tình trạng sức khỏe khi chỉ số huyết áp của cơ thể cao hơn mức bình thường. Nhiều người mắc bệnh này không có triệu chứng rõ ràng vì tăng huyết áp thường được gọi là \"kẻ giết người thầm lặng\". Việc điều trị ngay cả khi không có dấu hiệu để ngăn ngừa các biến chứng nguy hiểm như đột quỵ, đau tim hay tổn thương thận."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1594,
+        "gen_tokens": 83,
+        "prompt_s": 17.6,
+        "gen_s": 12.3,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 42.9,
+        "total_s": 55.2
+      },
+      "sources": [
+        {
+          "text": "Tăng huyết áp vô căn - Điều trị tăng huyết áp vô căn như thế nào? - Thay đổi lối sống\nNếu bạn bị mắc phải tình trạng huyết áp tăng (chưa chẩn đoán bị cao huyết áp), bác sĩ sẽ khuyến nghị thay đổi lối sống để giảm chỉ số huyết áp, bao gồm: - Tập thể dục ít nhất 30 phút mỗi ngày.\n- Giảm cân nếu bạn thừa cân.\n- Ngưng hút thuốc.\n- Hạn chế uống rượu (không quá một ly mỗi ngày đối với nữ giới và hai ly một ngày đối với nam giới).\n- Tránh tình trạng căng thẳng, tức giận.\n- Chế độ ăn ít natri, tốt cho tim; giàu kali và chất xơ. Nếu có vấn đề về thận, thì bạn cần phải hỏi ý kiến bác sĩ về việc bổ sung kali vào chế độ dinh dưỡng.",
+          "question": "Điều trị tăng huyết áp vô căn như thế nào? - Thay đổi lối sống",
+          "link": "https://youmed.vn/tin-tuc/tang-huyet-ap-vo-can-va-nhung-dieu-chua-biet/",
+          "distance": 0.09820729494094849,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Tăng huyết áp ác tính - Phòng ngừa tăng huyết áp ác tính\nĐể đề phòng tình trạng huyết áp tăng ác tính, người bệnh được khuyến khích: - Theo dõi huyết áp hàng ngày ở những người bị tăng huyết áp.\n- Uống thuốc huyết áp đều đặn theo chỉ định của bác sĩ chuyên khoa.\n- Chế độ ăn ít muối.\n- Hạn chế uống rượu bia và các chất kích thích như cà phê, trà.\n- Từ bỏ thói quen hút thuốc lá.\n- Luyện tập thể dục hàng ngày để tăng cường sức khỏe, ổn định huyết áp. Với những thông tin mà bài viết đã cung cấp, hy vọng bạn đọ sẽ hiểu rõ hơn về bệnh tăng huyết áp ác tính. Nói chung, đây là một tình trạng cấp cứu y tế, đòi hỏi phải được điều trị nhanh chóng và phù hợp. Mọi người nhất là những người bị tăng huyết áp nên có lối sống lành mạnh. Đồng thời tuân thủ chế độ uống thuốc hàng ngày huyết áp được ổn định.",
+          "question": "Phòng ngừa tăng huyết áp ác tính",
+          "link": "https://youmed.vn/tin-tuc/tang-huyet-ap-ac-tinh/",
+          "distance": 0.09706121683120728,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Tăng huyết áp gây khó thở, thở gấp, mệt mỏi có nên đi kiểm tra sức khỏe không?\nĐáp: Những triệu chứng như bạn kể ở trên có thể gặp ở rất nhiều bệnh lý. Để có thể đưa ra được những kết luận chính xác nhất thì bác sĩ cần phải thăm khám, hỏi bệnh và làm thêm xét nghiệm thì mới có thể cho chẩn đoán và điều trị đúng được.",
+          "question": "Tăng huyết áp gây khó thở, thở gấp, mệt mỏi có nên đi kiểm tra sức khỏe không?",
+          "link": "https://www.vinmec.com/vi/tin-tuc/hoi-dap-bac-si/tang-huyet-ap-gay-kho-tho-tho-gap-met-moi-co-nen-di-kiem-tra-suc-khoe-khong/",
+          "distance": 0.08709794282913208,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: bác sĩ cho em hỏi người bị huyết áp cao thì cần kiêng những trường hợp gì để phòng bị lên huyết áp ạ?\nĐáp: người bị huyết áp cao điều quan trọng nhất là phải uống thuốc đều đặn, không quên thuốc, cuộc sống cần tránh căng thẳng hay shock, đồng thời chế độ ăn cần ăn nhạt, kiêng phủ tạng động vật như lòng, tim, gan, cật.",
+          "question": "bác sĩ cho em hỏi người bị huyết áp cao thì cần kiêng những trường hợp gì để phòng bị lên huyết áp ạ?",
+          "link": "",
+          "distance": 0.08925187587738037,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: bác sĩ cho em hỏi người bình thường không bị tăng huyết áp thì khi làm việc mệt mỏi, hoặc hồi hộp lo lắng cái gì đó\nĐáp: cám ơn bạn đã gửi câu hỏi\n Khi làm việc, vận động, hồi hộp, sử cafe, chất kích thích....",
+          "question": "bác sĩ cho em hỏi người bình thường không bị tăng huyết áp thì khi làm việc mệt mỏi, hoặc hồi hộp lo lắng cái gì đó thì huyết áp có tăng lên khoảng hơn 140 mmHg không ạ",
+          "link": "",
+          "distance": 0.08601224422454834,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 55.437121629714966
+}

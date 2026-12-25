@@ -1,0 +1,196 @@
+{
+  "id": "q06",
+  "type": "trieu_chung",
+  "question": "Từ hôm qua tôi bị sốt 38.5 độ, đau nhức khắp người, nhức đầu, chảy nước mũi và ho khan. Tôi bị cảm lạnh hay cúm và chăm sóc tại nhà thế nào?",
+  "expected_topic": "Cúm mùa",
+  "reference_facts": [
+    "Sốt cao đột ngột kèm đau nhức cơ thể, mệt mỏi, ho khan và chảy mũi là biểu hiện thường gặp của bệnh cúm mùa.",
+    "Cúm do virus gây ra và thường tự hồi phục sau khoảng 5 đến 7 ngày nếu được chăm sóc đúng cách.",
+    "Người bệnh cần nghỉ ngơi, uống đủ nước, ăn thức ăn lỏng dễ tiêu và đeo khẩu trang để tránh lây cho người xung quanh.",
+    "Cần đến bệnh viện ngay nếu sốt cao không hạ, khó thở, đau tức ngực hoặc lơ mơ."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "khuyên dùng kháng sinh"
+  ],
+  "notes": "Phân biệt triệu chứng cúm toàn thân và hướng dẫn theo dõi dấu hiệu nặng.",
+  "docs": [
+    {
+      "text": "Cảm cúm - Triệu chứng cảm cúm - Triệu chứng bệnh cúm\nNgoài ra, những dấu hiệu bị cảm cúm còn có thể bao gồm:5 6 - Sốt từ vừa đến cao (> 38°C);\n- Đau đầu, đau hốc mắt, đau nhức cơ bắp.\n- Chóng mặt.\n- Cảm giác mệt mỏi, không còn sức lực.\n- Buồn nôn, nôn, chán ăn.\n- Tiêu chảy (thường gặp ở trẻ em).\n- Một số trường hợp cảm cúm bị đau tai, ù tai là do virus cúm gây tắc hoặc bán tắc vòi nhĩ. Bệnh cúm thường có thời gian ủ bệnh trong khoảng 2 ngày. Sau khoảng 5 ngày, triệu chứng cảm cúm nhức đầu sổ mũi sẽ giảm dần. Tuy nhiên, ho sau khi cảm cúm có thể kéo dài hơn 1 tuần, thậm chí đến cả tháng.1",
+      "question": "Triệu chứng cảm cúm - Triệu chứng bệnh cúm",
+      "link": "https://youmed.vn/tin-tuc/ban-da-biet-cach-phong-ngua-cam-cum-trong-mua-lanh-nay/",
+      "distance": 0.1036030650138855,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Nhiễm khuẩn đường hô hấp trên - Các loại nhiễm trùng hô hấp trên - Cảm cúm\nNhiều loại virus có thể gây cảm lạnh. Các triệu chứng có thể bao gồm: - Nghẹt mũi hoặc chảy nước mũi.\n- Đau họng.\n- Đau đầu.\n- Đau cơ.\n- Ho và hắt hơi.\n- Thay đổi về hương vị và khứu giác.\n- Sốt.\n- Cảm giác nặng trong tai và mặt. Các triệu chứng thường biến mất khi điều trị tại nhà sau 10 – 14 ngày.6",
+      "question": "Nhiễm khuẩn đường hô hấp trên - Các loại nhiễm trùng hô hấp trên - Cảm cúm",
+      "link": "https://youmed.vn/tin-tuc/nhiem-khuan-duong-ho-hap-tren/",
+      "distance": 0.09004157781600952,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: tôi tên Việt Anh, 34 tuổi, hiện tôi bị sốt (đau họng) cảm cúm. Người nóng, mắt nóng, người lâng lâng, ù tai. Tôi có\nĐáp: Bạn hiện tại đã cặp nhiệt độ hay chưa ? Bạn đang sốt bao nhiệu độ ? Đau họng có kèm nuốt đau và ho không ? Có đau đầu, đau cơ xương khớp hay không ? \nHiện tại cháu đang sốt và đau họng thì nên uống :",
+      "question": "tôi tên Việt Anh, 34 tuổi, hiện tôi bị sốt (đau họng) cảm cúm. Người nóng, mắt nóng, người lâng lâng, ù tai. Tôi có thể uống thuốc gì và có cần đi khám không?",
+      "link": "",
+      "distance": 0.08410781621932983,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Xin hỏi bác sĩ, tôi có triệu chứng mới đầu là sốt lạnh về chiều, đến tối ngủ thì sốt nóng và đau đầu, ho, đau rát c\nĐáp: Nếu sốt về chiều không quá 3 ngày, bạn có thể áp dụng các cách xử lý sau:\nUống thật nhiều nước: Sốt có thể khiến bạn bị mất nước.",
+      "question": "Xin hỏi bác sĩ, tôi có triệu chứng mới đầu là sốt lạnh về chiều, đến tối ngủ thì sốt nóng và đau đầu, ho, đau rát cổ họng và lên hạch bên phải cổ. Sau đó khỏi sốt và đau đầu, tôi bôi dầu vào hạch và khỏi, nhưng cứ đêm ngủ mỗi khi vào giấc là lại toát mồ hôi, ướt hết áo. Tình trạng này kéo dài 2 hôm rồi, vậy xin hỏi bác sĩ tôi bị bệnh gì ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!",
+      "link": "",
+      "distance": 0.08165973424911499,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: cháu nhà tôi được 15 tháng tuổi, dạo này cháu hay chảy nuớc mũi và thỉnh thảng hắt xi. Xin hỏi bác sĩ là cháu nhà t\nĐáp: Theo như bạn nói có thể bé nhà bạn bị cảm lạnh do thời tiết. Vì vậy cần chú ý chăm sóc bé thật kỹ khi thời tiết thay đổi vì trẻ sức đề kháng yếu rất nhạy cảm, dễ bị ho và cảm lạnh.",
+      "question": "cháu nhà tôi được 15 tháng tuổi, dạo này cháu hay chảy nuớc mũi và thỉnh thảng hắt xi. Xin hỏi bác sĩ là cháu nhà tôi bị làm sao, nguyên nhân và cách điều trị. Tôi xin chân thành cảm ơn.",
+      "link": "",
+      "distance": 0.09109389781951904,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Từ hôm qua tôi bị sốt 38.5 độ, đau nhức khắp người, nhức đầu, chảy nước mũi và ho khan. Tôi bị cảm lạnh hay cúm và chăm sóc tại nhà thế nào?",
+  "entities": [
+    {
+      "text": "sốt",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đau nhức khắp người",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "nhức đầu",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "chảy nước mũi",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "ho khan",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "cảm lạnh",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "cúm",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Triệu chứng của bạn như sốt cao (>38°C), đau nhức cơ bắp, đau đầu, sổ mũi và ho khan phù hợp với các dấu hiệu thường gặp của cảm cúm hoặc nhiễm khuẩn đường hô hấp trên.\n- Cảm cúm thường có thời gian ủ bệnh khoảng 2 ngày và triệu chứng chính sẽ giảm dần sau 5 ngày, trong khi ho có thể kéo dài hơn một tuần.\n- Nhiễm khuẩn đường hô hấp trên do virus gây ra các triệu chứng như nghẹt mũi, đau họng, thay đổi khứu giác và thường biến mất sau 10–14 ngày nếu điều trị tại nhà.\n- Bạn nên uống thật nhiều nước để bù lại lượng chất lỏng bị mất do sốt và chăm sóc bản thân khi thời tiết thay đổi.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Triệu chứng của bạn như sốt cao (>38°C), đau nhức cơ bắp, đau đầu, sổ mũi và ho khan phù hợp với các dấu hiệu thường gặp của cảm cúm hoặc nhiễm khuẩn đường hô hấp trên.\n- Cảm cúm thường có thời gian ủ bệnh khoảng 2 ngày và triệu chứng chính sẽ giảm dần sau 5 ngày, trong khi ho có thể kéo dài hơn một tuần.\n- Nhiễm khuẩn đường hô hấp trên do virus gây ra các triệu chứng như nghẹt mũi, đau họng, thay đổi khứu giác và thường biến mất sau 10–14 ngày nếu điều trị tại nhà.\n- Bạn nên uống thật nhiều nước để bù lại lượng chất lỏng bị mất do sốt và chăm sóc bản thân khi thời tiết thay đổi.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.07513570785522461, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "sốt",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đau nhức khắp người",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "nhức đầu",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "chảy nước mũi",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "ho khan",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "cảm lạnh",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "cúm",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Triệu chứng của bạn như sốt cao (>38°C), đau nhức cơ bắp, đau đầu, sổ mũi và ho khan phù hợp với các dấu hiệu thường gặp của cảm cúm hoặc nhiễm khuẩn đường hô hấp trên.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Cảm cúm thường có thời gian ủ bệnh khoảng 2 ngày và triệu chứng chính sẽ giảm dần sau 5 ngày, trong khi ho có thể kéo dài hơn một tuần.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nhiễm khuẩn đường hô hấp trên do virus gây ra các triệu chứng như nghẹt mũi, đau họng, thay đổi khứu giác và thường biến mất sau 10–14 ngày nếu điều trị tại nhà.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên uống thật nhiều nước để bù lại lượng chất lỏng bị mất do sốt và chăm sóc bản thân khi thời tiết thay đổi."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1629,
+        "gen_tokens": 160,
+        "prompt_s": 18.1,
+        "gen_s": 29.8,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 18.14,
+        "total_s": 48.0
+      },
+      "sources": [
+        {
+          "text": "Cảm cúm - Triệu chứng cảm cúm - Triệu chứng bệnh cúm\nNgoài ra, những dấu hiệu bị cảm cúm còn có thể bao gồm:5 6 - Sốt từ vừa đến cao (> 38°C);\n- Đau đầu, đau hốc mắt, đau nhức cơ bắp.\n- Chóng mặt.\n- Cảm giác mệt mỏi, không còn sức lực.\n- Buồn nôn, nôn, chán ăn.\n- Tiêu chảy (thường gặp ở trẻ em).\n- Một số trường hợp cảm cúm bị đau tai, ù tai là do virus cúm gây tắc hoặc bán tắc vòi nhĩ. Bệnh cúm thường có thời gian ủ bệnh trong khoảng 2 ngày. Sau khoảng 5 ngày, triệu chứng cảm cúm nhức đầu sổ mũi sẽ giảm dần. Tuy nhiên, ho sau khi cảm cúm có thể kéo dài hơn 1 tuần, thậm chí đến cả tháng.1",
+          "question": "Triệu chứng cảm cúm - Triệu chứng bệnh cúm",
+          "link": "https://youmed.vn/tin-tuc/ban-da-biet-cach-phong-ngua-cam-cum-trong-mua-lanh-nay/",
+          "distance": 0.1036030650138855,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Nhiễm khuẩn đường hô hấp trên - Các loại nhiễm trùng hô hấp trên - Cảm cúm\nNhiều loại virus có thể gây cảm lạnh. Các triệu chứng có thể bao gồm: - Nghẹt mũi hoặc chảy nước mũi.\n- Đau họng.\n- Đau đầu.\n- Đau cơ.\n- Ho và hắt hơi.\n- Thay đổi về hương vị và khứu giác.\n- Sốt.\n- Cảm giác nặng trong tai và mặt. Các triệu chứng thường biến mất khi điều trị tại nhà sau 10 – 14 ngày.6",
+          "question": "Nhiễm khuẩn đường hô hấp trên - Các loại nhiễm trùng hô hấp trên - Cảm cúm",
+          "link": "https://youmed.vn/tin-tuc/nhiem-khuan-duong-ho-hap-tren/",
+          "distance": 0.09004157781600952,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: tôi tên Việt Anh, 34 tuổi, hiện tôi bị sốt (đau họng) cảm cúm. Người nóng, mắt nóng, người lâng lâng, ù tai. Tôi có\nĐáp: Bạn hiện tại đã cặp nhiệt độ hay chưa ? Bạn đang sốt bao nhiệu độ ? Đau họng có kèm nuốt đau và ho không ? Có đau đầu, đau cơ xương khớp hay không ? \nHiện tại cháu đang sốt và đau họng thì nên uống :",
+          "question": "tôi tên Việt Anh, 34 tuổi, hiện tôi bị sốt (đau họng) cảm cúm. Người nóng, mắt nóng, người lâng lâng, ù tai. Tôi có thể uống thuốc gì và có cần đi khám không?",
+          "link": "",
+          "distance": 0.08410781621932983,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Xin hỏi bác sĩ, tôi có triệu chứng mới đầu là sốt lạnh về chiều, đến tối ngủ thì sốt nóng và đau đầu, ho, đau rát c\nĐáp: Nếu sốt về chiều không quá 3 ngày, bạn có thể áp dụng các cách xử lý sau:\nUống thật nhiều nước: Sốt có thể khiến bạn bị mất nước.",
+          "question": "Xin hỏi bác sĩ, tôi có triệu chứng mới đầu là sốt lạnh về chiều, đến tối ngủ thì sốt nóng và đau đầu, ho, đau rát cổ họng và lên hạch bên phải cổ. Sau đó khỏi sốt và đau đầu, tôi bôi dầu vào hạch và khỏi, nhưng cứ đêm ngủ mỗi khi vào giấc là lại toát mồ hôi, ướt hết áo. Tình trạng này kéo dài 2 hôm rồi, vậy xin hỏi bác sĩ tôi bị bệnh gì ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!",
+          "link": "",
+          "distance": 0.08165973424911499,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: cháu nhà tôi được 15 tháng tuổi, dạo này cháu hay chảy nuớc mũi và thỉnh thảng hắt xi. Xin hỏi bác sĩ là cháu nhà t\nĐáp: Theo như bạn nói có thể bé nhà bạn bị cảm lạnh do thời tiết. Vì vậy cần chú ý chăm sóc bé thật kỹ khi thời tiết thay đổi vì trẻ sức đề kháng yếu rất nhạy cảm, dễ bị ho và cảm lạnh.",
+          "question": "cháu nhà tôi được 15 tháng tuổi, dạo này cháu hay chảy nuớc mũi và thỉnh thảng hắt xi. Xin hỏi bác sĩ là cháu nhà tôi bị làm sao, nguyên nhân và cách điều trị. Tôi xin chân thành cảm ơn.",
+          "link": "",
+          "distance": 0.09109389781951904,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 48.21464133262634
+}

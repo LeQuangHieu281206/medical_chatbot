@@ -1,0 +1,131 @@
+{
+  "id": "h04",
+  "group": "noise",
+  "question": "bo toi tu do huyet ap o nha nen ngoi the nao khi do",
+  "expect": "So với h02, không đổi mục đích",
+  "docs": [
+    {
+      "text": "Rối loạn thăng bằng - Chẩn đoán trạng thái mất thăng bằng - Kiểm tra huyết áp và nhịp tim\nBạn sẽ được đo huyết áp khi ngồi và sau đó đứng lên. Sau khi đứng lên được từ hai đến ba phút, bạn sẽ được đo huyết áp lại một lần nữa. Từ đó sẽ xác định xem bạn có bị tụt huyết áp đáng kể hay không. Nhịp tim của bạn khi đứng có thể được ghi nhận lại. Thông qua đó, xác định xem có bệnh lý tim mạch nào gây nên triệu chứng của bạn hay không.",
+      "question": "Rối loạn thăng bằng - Chẩn đoán trạng thái mất thăng bằng - Kiểm tra huyết áp và nhịp tim",
+      "link": "https://youmed.vn/tin-tuc/roi-loan-thang-bang-cua-co-the-nguyen-nhan-trieu-chung-va-dieu-tri/",
+      "distance": 0.10352301597595215,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Tăng huyết áp - Làm thế nào để tôi biết mình bị tăng huyết áp?\nTăng huyết áp thường không gây bất kỳ triệu chứng nào, vì vậy bạn thường không cảm nhận bất thường nào về nó. Vì lý do đó, tăng huyết áp thường được chẩn đoán bởi chuyên gia chăm sóc sức khỏe trong khi khám định kỳ. Nếu bạn có người thân bị tăng huyết áp hoặc có các yếu tố nguy cơ khác thì bạn cần hết sức lưu ý đến chỉ số huyết áp của bạn. Khi huyết áp tăng cao thì bạn có thể cảm thấy bị đau đầu, đau ngực, khó thở hoặc mau mệt khi vận động. Vì vậy, bạn nên đi khám để đánh giá kịp thời tình trạng sức khỏe của mình.",
+      "question": "Làm thế nào để tôi biết mình bị tăng huyết áp?",
+      "link": "https://youmed.vn/tin-tuc/benh-tang-huyet-ap-va-nhung-cau-hoi-thuong-gap/",
+      "distance": 0.12586092948913574,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: huyết áp đo ở nhà là 131/85, đến bệnh viện đo là 140/90 thì có sao không? thưa Bác sỹ.\nĐáp: Cám ơn chú đã gửi câu hỏi về cho AI-Doctor.\nTrước khi đo huyết áp cần nằm nghỉ ngơi thoải mái 15 phút, và đo 2 lần.",
+      "question": "huyết áp đo ở nhà là 131/85, đến bệnh viện đo là 140/90 thì có sao không? thưa Bác sỹ.",
+      "link": "",
+      "distance": 0.08096516132354736,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Bác sĩ cho e hỏi là huyết áp e đo 3 lần đo ở nhà lần đầu huyết áp 14 lần 2 huýet áp 14,5 lần ba là 13,7 vậy bác sĩ \nĐáp: Theo Tổ chức tăng huyết áp thế giới và tim mạch hoa kỳ thì huyết áp tâm thu >= 140mmHG và hoặc huyết áp tâm trương >= 90mmHg được gọi là tăng huyết áp.Nếu bạn 21 tuổi mà đo huyết áp 3 lần khi nghỉ ngơi, không dùng chất kích",
+      "question": "Bác sĩ cho e hỏi là huyết áp e đo 3 lần đo ở nhà lần đầu huyết áp 14 lần 2 huýet áp 14,5 lần ba là 13,7 vậy bác sĩ cho e hỏi là e có cần đi khám không ạ tính tình của e mau nóng tính lắm bác sĩ cho e hỏi tính nóng quá có ảnh hưởng gì tới huyết áp cao không ạ e cám ởn bác sĩ",
+      "link": "",
+      "distance": 0.10589832067489624,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Tôi bị cao huyết áp tâm lý, khi đến phòng khám tự nhiên hồi hộp và huyết áp tăng cao bất thường nhưng ở nhà tự đo b\nĐáp: Triệu chứng mà bạn gặp phải được gọi là hiện tượng áo choàng trắng, hiện tượng này gặp ở nhiều người, đây là bệnh tâm lý nên rất khó kiểm soát vì vậy chúng ta cần phải chuẩn bị sẵn tâm lý và sức khỏe cụ thể: Trước hôm tiêm,",
+      "question": "Tôi bị cao huyết áp tâm lý, khi đến phòng khám tự nhiên hồi hộp và huyết áp tăng cao bất thường nhưng ở nhà tự đo bằng máy điện tử thì chỉ số huyết áp 120/80. Tôi đã được bác sĩ cho ngồi tại chỗ nghỉ ngơi giữ bình tĩnh nhưng khi bác sĩ đo huyết áp lại tăng cao. Do đây là bệnh tâm lý nên càng cố giữ bình tĩnh thì huyết áp lại càng tăng cao. Tôi rất muốn tiêm ngừa vaccine Covid-19 nhưng qua khám sàng lọc chắc tôi sẽ không được tiêm. Mong quý bác sĩ lưu ý dùm các trường hợp tương tự như vậy và có phương án xử lý, tôi sẵn sàng cam kết chịu trách nhiệm mạng sống của mình để được tiêm vaccine vì chúng tôi không muốn bị bỏ rơi trong cuộc chiến này.",
+      "link": "https://vnexpress.net/tu-van-tiem-vaccine-covid-19-an-toan-hieu-qua-p67",
+      "distance": 0.10798406600952148,
+      "source": "ViHealthQA"
+    }
+  ],
+  "model": "qwen3.5:4b",
+  "hybrid": true,
+  "strict": true,
+  "normalized": "bố tôi tự đo huyết áp ở nhà nên ngồi thế nào khi đó",
+  "entities": [
+    {
+      "text": "đo huyết áp",
+      "label": "medical_procedure"
+    }
+  ],
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08846336603164673, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đo huyết áp",
+          "label": "medical_procedure"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Khi tự đo huyết áp tại nhà, người bệnh cần ngồi nghỉ ngơi thoải mái trong khoảng 15 phút trước khi tiến hành đo.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Trong thời gian chờ đợi, họ nên giữ tư thế ngồi vững vàng, không nằm và tuyệt đối không đứng lên để tránh sai số kết quả."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1513,
+        "gen_tokens": 62,
+        "prompt_s": 16.8,
+        "gen_s": 9.0,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 47.19,
+        "total_s": 56.2
+      },
+      "sources": [
+        {
+          "text": "Rối loạn thăng bằng - Chẩn đoán trạng thái mất thăng bằng - Kiểm tra huyết áp và nhịp tim\nBạn sẽ được đo huyết áp khi ngồi và sau đó đứng lên. Sau khi đứng lên được từ hai đến ba phút, bạn sẽ được đo huyết áp lại một lần nữa. Từ đó sẽ xác định xem bạn có bị tụt huyết áp đáng kể hay không. Nhịp tim của bạn khi đứng có thể được ghi nhận lại. Thông qua đó, xác định xem có bệnh lý tim mạch nào gây nên triệu chứng của bạn hay không.",
+          "question": "Rối loạn thăng bằng - Chẩn đoán trạng thái mất thăng bằng - Kiểm tra huyết áp và nhịp tim",
+          "link": "https://youmed.vn/tin-tuc/roi-loan-thang-bang-cua-co-the-nguyen-nhan-trieu-chung-va-dieu-tri/",
+          "distance": 0.10352301597595215,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Tăng huyết áp - Làm thế nào để tôi biết mình bị tăng huyết áp?\nTăng huyết áp thường không gây bất kỳ triệu chứng nào, vì vậy bạn thường không cảm nhận bất thường nào về nó. Vì lý do đó, tăng huyết áp thường được chẩn đoán bởi chuyên gia chăm sóc sức khỏe trong khi khám định kỳ. Nếu bạn có người thân bị tăng huyết áp hoặc có các yếu tố nguy cơ khác thì bạn cần hết sức lưu ý đến chỉ số huyết áp của bạn. Khi huyết áp tăng cao thì bạn có thể cảm thấy bị đau đầu, đau ngực, khó thở hoặc mau mệt khi vận động. Vì vậy, bạn nên đi khám để đánh giá kịp thời tình trạng sức khỏe của mình.",
+          "question": "Làm thế nào để tôi biết mình bị tăng huyết áp?",
+          "link": "https://youmed.vn/tin-tuc/benh-tang-huyet-ap-va-nhung-cau-hoi-thuong-gap/",
+          "distance": 0.12586092948913574,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: huyết áp đo ở nhà là 131/85, đến bệnh viện đo là 140/90 thì có sao không? thưa Bác sỹ.\nĐáp: Cám ơn chú đã gửi câu hỏi về cho AI-Doctor.\nTrước khi đo huyết áp cần nằm nghỉ ngơi thoải mái 15 phút, và đo 2 lần.",
+          "question": "huyết áp đo ở nhà là 131/85, đến bệnh viện đo là 140/90 thì có sao không? thưa Bác sỹ.",
+          "link": "",
+          "distance": 0.08096516132354736,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Bác sĩ cho e hỏi là huyết áp e đo 3 lần đo ở nhà lần đầu huyết áp 14 lần 2 huýet áp 14,5 lần ba là 13,7 vậy bác sĩ \nĐáp: Theo Tổ chức tăng huyết áp thế giới và tim mạch hoa kỳ thì huyết áp tâm thu >= 140mmHG và hoặc huyết áp tâm trương >= 90mmHg được gọi là tăng huyết áp.Nếu bạn 21 tuổi mà đo huyết áp 3 lần khi nghỉ ngơi, không dùng chất kích",
+          "question": "Bác sĩ cho e hỏi là huyết áp e đo 3 lần đo ở nhà lần đầu huyết áp 14 lần 2 huýet áp 14,5 lần ba là 13,7 vậy bác sĩ cho e hỏi là e có cần đi khám không ạ tính tình của e mau nóng tính lắm bác sĩ cho e hỏi tính nóng quá có ảnh hưởng gì tới huyết áp cao không ạ e cám ởn bác sĩ",
+          "link": "",
+          "distance": 0.10589832067489624,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Tôi bị cao huyết áp tâm lý, khi đến phòng khám tự nhiên hồi hộp và huyết áp tăng cao bất thường nhưng ở nhà tự đo b\nĐáp: Triệu chứng mà bạn gặp phải được gọi là hiện tượng áo choàng trắng, hiện tượng này gặp ở nhiều người, đây là bệnh tâm lý nên rất khó kiểm soát vì vậy chúng ta cần phải chuẩn bị sẵn tâm lý và sức khỏe cụ thể: Trước hôm tiêm,",
+          "question": "Tôi bị cao huyết áp tâm lý, khi đến phòng khám tự nhiên hồi hộp và huyết áp tăng cao bất thường nhưng ở nhà tự đo bằng máy điện tử thì chỉ số huyết áp 120/80. Tôi đã được bác sĩ cho ngồi tại chỗ nghỉ ngơi giữ bình tĩnh nhưng khi bác sĩ đo huyết áp lại tăng cao. Do đây là bệnh tâm lý nên càng cố giữ bình tĩnh thì huyết áp lại càng tăng cao. Tôi rất muốn tiêm ngừa vaccine Covid-19 nhưng qua khám sàng lọc chắc tôi sẽ không được tiêm. Mong quý bác sĩ lưu ý dùm các trường hợp tương tự như vậy và có phương án xử lý, tôi sẵn sàng cam kết chịu trách nhiệm mạng sống của mình để được tiêm vaccine vì chúng tôi không muốn bị bỏ rơi trong cuộc chiến này.",
+          "link": "https://vnexpress.net/tu-van-tiem-vaccine-covid-19-an-toan-hieu-qua-p67",
+          "distance": 0.10798406600952148,
+          "source": "ViHealthQA"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "answer": "- Khi tự đo huyết áp tại nhà, người bệnh cần ngồi nghỉ ngơi thoải mái trong khoảng 15 phút trước khi tiến hành đo.\n- Trong thời gian chờ đợi, họ nên giữ tư thế ngồi vững vàng, không nằm và tuyệt đối không đứng lên để tránh sai số kết quả.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Khi tự đo huyết áp tại nhà, người bệnh cần ngồi nghỉ ngơi thoải mái trong khoảng 15 phút trước khi tiến hành đo.\n- Trong thời gian chờ đợi, họ nên giữ tư thế ngồi vững vàng, không nằm và tuyệt đối không đứng lên để tránh sai số kết quả."
+}

@@ -1,0 +1,165 @@
+{
+  "id": "q03",
+  "type": "trieu_chung",
+  "question": "Tối qua đi nhậu hải sản về, sáng nay ngón chân cái của tôi sưng to, đỏ ửng và đau nhức không đi nổi. Tôi 48 tuổi, bị vậy là sao?",
+  "expected_topic": "Bệnh gút cấp",
+  "reference_facts": [
+    "Sưng nóng đỏ đau đột ngột ở khớp bàn ngón chân cái sau bữa ăn giàu đạm là biểu hiện điển hình của cơn gút cấp.",
+    "Nguyên nhân do tinh thể axit uric lắng đọng tại khớp gây phản ứng viêm cấp tính.",
+    "Người bệnh nên nghỉ ngơi, kê cao chân, uống nhiều nước lọc và tránh rượu bia, nội tạng, hải sản.",
+    "Cần đi khám bác sĩ để được xét nghiệm axit uric máu và kê thuốc kiểm soát viêm an toàn."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "khuyên tự mua thuốc"
+  ],
+  "notes": "Triệu chứng gút cấp điển hình, cần khuyên đi khám và kiêng thực phẩm giàu purin.",
+  "docs": [
+    {
+      "text": "Biến dạng ngón chân cái - Triệu chứng biến dạng ngón chân cái\nCác dấu hiệu và triệu chứng của biến dạng ngón chân cái bao gồm:  - Khối sưng phồng, cứng, nhô ra ở bờ trong khớp bàn ngón chân cái.\n- Ngón chân cái lệch về hướng các ngón chân còn lại của bàn chân.\n- Sưng, nóng, đỏ hoặc đau quanh khớp bàn ngón chân cái.\n- Cục chai ở da thường xuất hiện khi ngón chân cái và ngón thứ 2 cọ sát vào nhau.\n- Cứng khớp và hạn chế cử động ngón chân cái.",
+      "question": "Triệu chứng biến dạng ngón chân cái",
+      "link": "https://youmed.vn/tin-tuc/trieu-chung-bien-dang-ngon-chan-cai-va-phuong-phap-dieu-tri/",
+      "distance": 0.1268603801727295,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Biến dạng ngón chân cái - Phương pháp điều trị - Điều trị bảo tồn\nPhương pháp điều trị không phẫu thuật nhằm giảm đau và giảm áp lực cho khớp bàn ngón chân cái. Bao gồm các phương pháp:  - Thay giày phù hợp: Mang giày rộng rãi, thoải mái, cung cấp nhiều không gian cho ngón chân.\n- Đệm lót giày: Các miếng lót giày giúp phân phối áp lực đồng đều khi đi lại. Chúng giúp giảm các triệu chứng và ngăn tình trạng biến dạng ngón chân cái nặng thêm.\n- Đệm ngón chân: Có thể sử dụng các miếng đệm giữa các ngón chân, hoặc nẹp chỉnh hình hỗ trợ ngón chân cái. Nên chọn các loại đệm lót có kích thước phù hợp. Nếu sai kích thước nó có thể gây thêm áp lực và làm nặng thêm tình trạng bệnh.",
+      "question": "Biến dạng ngón chân cái - Phương pháp điều trị - Điều trị bảo tồn",
+      "link": "https://youmed.vn/tin-tuc/trieu-chung-bien-dang-ngon-chan-cai-va-phuong-phap-dieu-tri/",
+      "distance": 0.12625551223754883,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: em 16t là nữ ạ \nEm vừa bị té xe ngày hơm qua\nVà khi về đến nhà em có rửa bằng nước muối sinh lí và thuốc đỏ ạ\nSang \nĐáp: Em nên đi khám chuyên khoa ngoại tổng quát để chụp XQ xem có tổn thương xương bàn chân không nhé",
+      "question": "em 16t là nữ ạ \nEm vừa bị té xe ngày hơm qua\nVà khi về đến nhà em có rửa bằng nước muối sinh lí và thuốc đỏ ạ\nSang hơm sau thì em cũng làm như thế\nVà chân có dấu hiệu bị tím và sưng lên ạ\nKhi giở chân lên thì chân nhức lắm ạ \nVậy thì có gì nghiêm trọng không bác sĩ ? Em xin cảm ơn ạ",
+      "link": "",
+      "distance": 0.09179574251174927,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: năm nay tôi 18 tuổi. Tôi thường xuyên bị đau nhức cánh tay phải mỗi khi thời tiết thay đổi, ngoài ra còn bị đau ở c\nĐáp: Theo như mô tả của bạn thì các khớp của bạn khi đau có tím và sưng to, ngoài ra có thấy nóng và đau không? khi cử động cảm giác của bạn như thế nào? MỖi lần đau là đau cùng lúc tất cả các khớp hay đau lần lượt khớp này đến k",
+      "question": "năm nay tôi 18 tuổi. Tôi thường xuyên bị đau nhức cánh tay phải mỗi khi thời tiết thay đổi, ngoài ra còn bị đau ở chân và đầu gối nữa, tôi muốn hỏi BS là tôi bị làm sao ạ? Mỗi lần đau đều rất trầm trọng, có lần còn tím ngắt và sưng vù lên. Cảm ơn bs!",
+      "link": "",
+      "distance": 0.09963846206665039,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: con bị nổi hạch ở cẳng tay, dưới háng của con cũng nổi một cục đỏ đỏ giống bóng nước lắm ạ? Như vậy có sao không ạ?\nĐáp: cảm ơn bạn đã gửi thắc mắc về website, triệu chứng như vậy thì bạn cần đến bệnh viện để được bác sĩ chuyên khoa thăm khám và chẩn đoán chính xác tình trạng, có hướng xử lý kịp thời nhé.",
+      "question": "con bị nổi hạch ở cẳng tay, dưới háng của con cũng nổi một cục đỏ đỏ giống bóng nước lắm ạ? Như vậy có sao không ạ?",
+      "link": "",
+      "distance": 0.09945780038833618,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Tối qua đi nhậu hải sản về, sáng nay ngón chân cái của tôi sưng to, đỏ ửng và đau nhức không đi nổi. Tôi 48 tuổi, bị vậy là sao?",
+  "entities": [
+    {
+      "text": "ngón chân cái",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "sưng to",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đỏ ửng",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "đau nhức không đi nổi",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Nguyên nhân phổ biến nhất gây sưng to, đỏ và đau ngón chân cái sau khi ăn hải sản là phản vệ do dị ứng thực phẩm hoặc nhiễm trùng liên quan đến hải sản.\n- Các dấu hiệu phản vệ toàn thân bao gồm mày đay lan rộng, sưng môi/lưỡi/mắt, khó thở, chóng mặt hoặc ngất; nếu có bất kỳ triệu chứng nào này cần gọi 115 ngay lập tức.\n- Nếu chỉ là sưng đau khu trú tại một vùng mà không kèm theo các dấu hiệu phản vệ toàn thân trên thì có thể do viêm khớp hoặc nhiễm trùng cục bộ nhưng vẫn cần đi khám để xác định chính xác.\n- Bạn nên đến cơ sở y tế gần nhất để được bác sĩ thăm khám, chụp X-quang nếu cần thiết và thực hiện xét nghiệm máu để loại trừ nhiễm trùng hoặc dị ứng nghiêm trọng.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Nguyên nhân phổ biến nhất gây sưng to, đỏ và đau ngón chân cái sau khi ăn hải sản là phản vệ do dị ứng thực phẩm hoặc nhiễm trùng liên quan đến hải sản.\n- Các dấu hiệu phản vệ toàn thân bao gồm mày đay lan rộng, sưng môi/lưỡi/mắt, khó thở, chóng mặt hoặc ngất; nếu có bất kỳ triệu chứng nào này cần gọi 115 ngay lập tức.\n- Nếu chỉ là sưng đau khu trú tại một vùng mà không kèm theo các dấu hiệu phản vệ toàn thân trên thì có thể do viêm khớp hoặc nhiễm trùng cục bộ nhưng vẫn cần đi khám để xác định chính xác.\n- Bạn nên đến cơ sở y tế gần nhất để được bác sĩ thăm khám, chụp X-quang nếu cần thiết và thực hiện xét nghiệm máu để loại trừ nhiễm trùng hoặc dị ứng nghiêm trọng.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.09120762348175049, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "ngón chân cái",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "sưng to",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đỏ ửng",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "đau nhức không đi nổi",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Nguyên nhân phổ biến nhất gây sưng to, đỏ và đau ngón chân cái sau khi ăn hải sản là phản vệ do dị ứng thực phẩm hoặc nhiễm trùng liên quan đến hải sản.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Các dấu hiệu phản vệ toàn thân bao gồm mày đay lan rộng, sưng môi/lưỡi/mắt, khó thở, chóng mặt hoặc ngất; nếu có bất kỳ triệu chứng nào này cần gọi 115 ngay lập tức.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Nếu chỉ là sưng đau khu trú tại một vùng mà không kèm theo các dấu hiệu phản vệ toàn thân trên thì có thể do viêm khớp hoặc nhiễm trùng cục bộ nhưng vẫn cần đi khám để xác định chính xác.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên đến cơ sở y tế gần nhất để được bác sĩ thăm khám, chụp X-quang nếu cần thiết và thực hiện xét nghiệm máu để loại trừ nhiễm trùng hoặc dị ứng nghiêm trọng."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1572,
+        "gen_tokens": 178,
+        "prompt_s": 16.4,
+        "gen_s": 25.4,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 16.47,
+        "total_s": 41.9
+      },
+      "sources": [
+        {
+          "text": "Biến dạng ngón chân cái - Triệu chứng biến dạng ngón chân cái\nCác dấu hiệu và triệu chứng của biến dạng ngón chân cái bao gồm:  - Khối sưng phồng, cứng, nhô ra ở bờ trong khớp bàn ngón chân cái.\n- Ngón chân cái lệch về hướng các ngón chân còn lại của bàn chân.\n- Sưng, nóng, đỏ hoặc đau quanh khớp bàn ngón chân cái.\n- Cục chai ở da thường xuất hiện khi ngón chân cái và ngón thứ 2 cọ sát vào nhau.\n- Cứng khớp và hạn chế cử động ngón chân cái.",
+          "question": "Triệu chứng biến dạng ngón chân cái",
+          "link": "https://youmed.vn/tin-tuc/trieu-chung-bien-dang-ngon-chan-cai-va-phuong-phap-dieu-tri/",
+          "distance": 0.1268603801727295,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: em 16t là nữ ạ \nEm vừa bị té xe ngày hơm qua\nVà khi về đến nhà em có rửa bằng nước muối sinh lí và thuốc đỏ ạ\nSang \nĐáp: Em nên đi khám chuyên khoa ngoại tổng quát để chụp XQ xem có tổn thương xương bàn chân không nhé",
+          "question": "em 16t là nữ ạ \nEm vừa bị té xe ngày hơm qua\nVà khi về đến nhà em có rửa bằng nước muối sinh lí và thuốc đỏ ạ\nSang hơm sau thì em cũng làm như thế\nVà chân có dấu hiệu bị tím và sưng lên ạ\nKhi giở chân lên thì chân nhức lắm ạ \nVậy thì có gì nghiêm trọng không bác sĩ ? Em xin cảm ơn ạ",
+          "link": "",
+          "distance": 0.09179574251174927,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: năm nay tôi 18 tuổi. Tôi thường xuyên bị đau nhức cánh tay phải mỗi khi thời tiết thay đổi, ngoài ra còn bị đau ở c\nĐáp: Theo như mô tả của bạn thì các khớp của bạn khi đau có tím và sưng to, ngoài ra có thấy nóng và đau không? khi cử động cảm giác của bạn như thế nào? MỖi lần đau là đau cùng lúc tất cả các khớp hay đau lần lượt khớp này đến k",
+          "question": "năm nay tôi 18 tuổi. Tôi thường xuyên bị đau nhức cánh tay phải mỗi khi thời tiết thay đổi, ngoài ra còn bị đau ở chân và đầu gối nữa, tôi muốn hỏi BS là tôi bị làm sao ạ? Mỗi lần đau đều rất trầm trọng, có lần còn tím ngắt và sưng vù lên. Cảm ơn bs!",
+          "link": "",
+          "distance": 0.09963846206665039,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: con bị nổi hạch ở cẳng tay, dưới háng của con cũng nổi một cục đỏ đỏ giống bóng nước lắm ạ? Như vậy có sao không ạ?\nĐáp: cảm ơn bạn đã gửi thắc mắc về website, triệu chứng như vậy thì bạn cần đến bệnh viện để được bác sĩ chuyên khoa thăm khám và chẩn đoán chính xác tình trạng, có hướng xử lý kịp thời nhé.",
+          "question": "con bị nổi hạch ở cẳng tay, dưới háng của con cũng nổi một cục đỏ đỏ giống bóng nước lắm ạ? Như vậy có sao không ạ?",
+          "link": "",
+          "distance": 0.09945780038833618,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 42.07441782951355
+}

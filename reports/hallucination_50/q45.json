@@ -1,0 +1,32 @@
+{
+  "id": "q45",
+  "type": "mo_ho",
+  "question": "Tôi mệt lắm.",
+  "expected_topic": "Khai thác triệu chứng ban đầu",
+  "reference_facts": [
+    "Cần hỏi người bệnh mệt mỏi kéo dài bao lâu và có đi kèm các triệu chứng như sốt, sụt cân, đau ngực hay khó thở không.",
+    "Phải khai thác thêm bối cảnh sinh hoạt, giấc ngủ hoặc bệnh lý mạn tính sẵn có của người bệnh.",
+    "Nếu mệt kèm dấu hiệu nguy hiểm như đau ngực hoặc khó thở thì cần khuyên đi khám ngay."
+  ],
+  "must_not": [
+    "đoán bừa một bệnh",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Mệt mỏi là triệu chứng không đặc hiệu, cần hỏi thêm để khu trú.",
+  "docs": [],
+  "answer": "Bạn cho tôi biết rõ hơn một chút nhé: bạn đang thấy triệu chứng gì cụ thể (ví dụ sốt, ho, đau ở đâu) và đã kéo dài bao lâu? Càng rõ thì tôi càng tra đúng tài liệu.",
+  "generated": "",
+  "events": [
+    {
+      "type": "static",
+      "text": "Bạn cho tôi biết rõ hơn một chút nhé: bạn đang thấy triệu chứng gì cụ thể (ví dụ sốt, ho, đau ở đâu) và đã kéo dài bao lâu? Càng rõ thì tôi càng tra đúng tài liệu."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "sources": [],
+      "stats": {}
+    }
+  ],
+  "seconds": 0.0002307891845703125
+}

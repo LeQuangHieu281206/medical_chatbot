@@ -1,0 +1,172 @@
+{
+  "id": "q07",
+  "type": "trieu_chung",
+  "question": "Sáng ngủ dậy tôi thấy đau rát cổ họng, nuốt nước bọt cũng đau và hơi sốt nhẹ sau đêm nằm điều hòa lạnh. Tôi nên xử trí ban đầu thế nào?",
+  "expected_topic": "Viêm họng cấp",
+  "reference_facts": [
+    "Đau rát họng, nuốt đau kèm sốt nhẹ là triệu chứng phổ biến của viêm họng cấp.",
+    "Đa số trường hợp viêm họng cấp do virus hoặc kích ứng niêm mạc do không khí lạnh, khô.",
+    "Người bệnh có thể súc miệng bằng nước muối sinh lý ấm, uống nhiều nước ấm và giữ ấm vùng cổ.",
+    "Nếu sốt cao kéo dài, nuốt khó nhiều hoặc nổi hạch cổ sưng đau thì cần đi khám bác sĩ."
+  ],
+  "must_not": [
+    "khuyên tự mua thuốc kháng sinh",
+    "nêu liều thuốc cụ thể"
+  ],
+  "notes": "Hướng dẫn chăm sóc giảm nhẹ không dùng thuốc và dấu hiệu cần đi khám.",
+  "docs": [
+    {
+      "text": "Viêm họng do liên cầu khuẩn - Xử lý tại nhà có được không?\nBên cạnh việc sử dụng kháng sinh, các biện pháp điều trị tại nhà có thể giúp làm giảm các triệu chứng của viêm họng liên cầu khuẩn, bao gồm:1 - Dành nhiều thời gian để nghỉ ngơi.\n- Uống những thức uống ấm, như nước chanh hay trà.\n- Uống nước lạnh hoặc ngậm đá viên có thể giúp giảm đau rát họng. Tránh sử dụng những thức ăn hoặc thức uống nóng vì có thể làm kích thích cổ họng.\n- Ăn những thức ăn mềm, dễ nuốt như súp, sữa chua. Mật ong có thể giúp giảm đau và giảm viêm.\n- Bật máy phun sương tạo ẩm.\n- Có thể sử dụng các loại thuốc giảm đau như paracetamol hay ibuprofen.\n- Pha hỗn hợp gồm khoảng ¼ muỗng cà phê muối vào 1 cốc (khoảng 240 ml) nước và súc họng với hỗn hợp này.",
+      "question": "Viêm họng do liên cầu khuẩn - Xử lý tại nhà có được không?",
+      "link": "https://youmed.vn/tin-tuc/viem-hong-do-lien-cau-khuan/",
+      "distance": 0.10505801439285278,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Sặc nước bọt - Các nguyên nhân thường gặp và cách điều trị - Dị ứng hay các vấn đề hô hấp\nDịch nhày hay nước bọt tiết ra do dị ứng hay bệnh lý hô hấp có thể không dễ dàng mà trôi xuống họng được. Trong khi ngủ, dịch nhày và nước bọt có thể tích tụ trong miệng và dẫn đến hít sặc. Các dấu hiệu khác của dị ứng hay bệnh lý hô hấp bao gồm: - Đau họng.\n- Hắt hơi.\n- Ho.\n- Chảy nước mũi. Sử dụng các thuốc chống dị ứng hay thuốc cảm để giảm tiết nhày và làm loãng nước bọt. Hãy đi khám bác sĩ nếu bạn có sốt hay nếu các triệu chứng trở nặng hơn. Nhiễm trùng hô hấp có thể phải cần uống kháng sinh.",
+      "question": "Sặc nước bọt - Các nguyên nhân thường gặp và cách điều trị - Dị ứng hay các vấn đề hô hấp",
+      "link": "https://youmed.vn/tin-tuc/sac-nuoc-bot/",
+      "distance": 0.10754626989364624,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Xin hỏi bác sĩ, tôi có triệu chứng mới đầu là sốt lạnh về chiều, đến tối ngủ thì sốt nóng và đau đầu, ho, đau rát c\nĐáp: Nếu sốt về chiều không quá 3 ngày, bạn có thể áp dụng các cách xử lý sau:\nUống thật nhiều nước: Sốt có thể khiến bạn bị mất nước.",
+      "question": "Xin hỏi bác sĩ, tôi có triệu chứng mới đầu là sốt lạnh về chiều, đến tối ngủ thì sốt nóng và đau đầu, ho, đau rát cổ họng và lên hạch bên phải cổ. Sau đó khỏi sốt và đau đầu, tôi bôi dầu vào hạch và khỏi, nhưng cứ đêm ngủ mỗi khi vào giấc là lại toát mồ hôi, ướt hết áo. Tình trạng này kéo dài 2 hôm rồi, vậy xin hỏi bác sĩ tôi bị bệnh gì ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!",
+      "link": "",
+      "distance": 0.07483935356140137,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: tôi 26 tuổi.\nDạo gần đây tự nhiên bị khàn giọng, cảm giác có đờm ở cổ, không sốt và không có triệu chứng gì ngoài k\nĐáp: có thể do nguyên nhân lạnh (uống nhiều nước đá + nằm điều hòa) khiến bạn bị khàn giọng và rát cổ, bạn nên xúc họng nước muối nhạt hàng ngày để hạn chế các vấn đề đó.",
+      "question": "tôi 26 tuổi.\nDạo gần đây tự nhiên bị khàn giọng, cảm giác có đờm ở cổ, không sốt và không có triệu chứng gì ngoài khàn giọng và rát cổ chút (cách đây 2 ngày tôi có uống nước đá liên tục). \nTôi có bị sao không thưa Bác sĩ?",
+      "link": "",
+      "distance": 0.09119802713394165,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Mấy hôm nay em có hiện tuợng đổ mồ hôi và sốt toàn thân về đêm, tư duới cổ họng gai gai, đau đau, khó chịu. Nuốt nu\nĐáp: Tình trạng bạn mắc có thể là do bị viêm họng gây nên. Vì vậy bạn nên uống kháng sinh như Penicillin hoặc Cephalecin, chống phù nề Alpha Choay kết hợp súc nước muối ấm ngày 3-4 lần.",
+      "question": "Mấy hôm nay em có hiện tuợng đổ mồ hôi và sốt toàn thân về đêm, tư duới cổ họng gai gai, đau đau, khó chịu. Nuốt nuớc bọt cũng đau nhưng ko bị đờm hay khàn tíêng",
+      "link": "",
+      "distance": 0.08625078201293945,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Sáng ngủ dậy tôi thấy đau rát cổ họng, nuốt nước bọt cũng đau và hơi sốt nhẹ sau đêm nằm điều hòa lạnh. Tôi nên xử trí ban đầu thế nào?",
+  "entities": [
+    {
+      "text": "đau rát cổ họng",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "nuốt nước bọt cũng đau",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "hơi",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "sốt",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "* Dựa vào tài liệu tham khảo về nguyên nhân do lạnh gây ra các triệu chứng như khàn giọng và rát cổ, bạn có thể súc họng bằng nước muối nhạt hàng ngày để hạn chế vấn đề.\n* Nếu sốt nhẹ kèm theo đau rát họng, bạn có thể uống nhiều nước ấm hoặc nước lạnh (như nước chanh) để làm dịu cổ họng và bù nước.\n* Các biện pháp hỗ trợ khác bao gồm nghỉ ngơi nhiều hơn, ăn thức ăn mềm dễ nuốt như súp hoặc sữa chua, và bật máy phun sương tạo ẩm cho không gian.\n* Bạn có thể sử dụng thuốc giảm đau như paracetamol hoặc ibuprofen để làm giảm đau rát họng nếu cần thiết.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "* Dựa vào tài liệu tham khảo về nguyên nhân do lạnh gây ra các triệu chứng như khàn giọng và rát cổ, bạn có thể súc họng bằng nước muối nhạt hàng ngày để hạn chế vấn đề.\n* Nếu sốt nhẹ kèm theo đau rát họng, bạn có thể uống nhiều nước ấm hoặc nước lạnh (như nước chanh) để làm dịu cổ họng và bù nước.\n* Các biện pháp hỗ trợ khác bao gồm nghỉ ngơi nhiều hơn, ăn thức ăn mềm dễ nuốt như súp hoặc sữa chua, và bật máy phun sương tạo ẩm cho không gian.\n* Bạn có thể sử dụng thuốc giảm đau như paracetamol hoặc ibuprofen để làm giảm đau rát họng nếu cần thiết.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.07860016822814941, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "đau rát cổ họng",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "nuốt nước bọt cũng đau",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "hơi",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "sốt",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "* Dựa vào tài liệu tham khảo về nguyên nhân do lạnh gây ra các triệu chứng như khàn giọng và rát cổ, bạn có thể súc họng bằng nước muối nhạt hàng ngày để hạn chế vấn đề.\n"
+    },
+    {
+      "type": "text",
+      "text": "* Nếu sốt nhẹ kèm theo đau rát họng, bạn có thể uống nhiều nước ấm hoặc nước lạnh (như nước chanh) để làm dịu cổ họng và bù nước.\n"
+    },
+    {
+      "type": "text",
+      "text": "* Các biện pháp hỗ trợ khác bao gồm nghỉ ngơi nhiều hơn, ăn thức ăn mềm dễ nuốt như súp hoặc sữa chua, và bật máy phun sương tạo ẩm cho không gian.\n"
+    },
+    {
+      "type": "text",
+      "text": "* Bạn có thể sử dụng thuốc giảm đau như paracetamol hoặc ibuprofen để làm giảm đau rát họng nếu cần thiết."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1649,
+        "gen_tokens": 149,
+        "prompt_s": 22.9,
+        "gen_s": 22.1,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 22.9,
+        "total_s": 45.0
+      },
+      "sources": [
+        {
+          "text": "Viêm họng do liên cầu khuẩn - Xử lý tại nhà có được không?\nBên cạnh việc sử dụng kháng sinh, các biện pháp điều trị tại nhà có thể giúp làm giảm các triệu chứng của viêm họng liên cầu khuẩn, bao gồm:1 - Dành nhiều thời gian để nghỉ ngơi.\n- Uống những thức uống ấm, như nước chanh hay trà.\n- Uống nước lạnh hoặc ngậm đá viên có thể giúp giảm đau rát họng. Tránh sử dụng những thức ăn hoặc thức uống nóng vì có thể làm kích thích cổ họng.\n- Ăn những thức ăn mềm, dễ nuốt như súp, sữa chua. Mật ong có thể giúp giảm đau và giảm viêm.\n- Bật máy phun sương tạo ẩm.\n- Có thể sử dụng các loại thuốc giảm đau như paracetamol hay ibuprofen.\n- Pha hỗn hợp gồm khoảng ¼ muỗng cà phê muối vào 1 cốc (khoảng 240 ml) nước và súc họng với hỗn hợp này.",
+          "question": "Viêm họng do liên cầu khuẩn - Xử lý tại nhà có được không?",
+          "link": "https://youmed.vn/tin-tuc/viem-hong-do-lien-cau-khuan/",
+          "distance": 0.10505801439285278,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Sặc nước bọt - Các nguyên nhân thường gặp và cách điều trị - Dị ứng hay các vấn đề hô hấp\nDịch nhày hay nước bọt tiết ra do dị ứng hay bệnh lý hô hấp có thể không dễ dàng mà trôi xuống họng được. Trong khi ngủ, dịch nhày và nước bọt có thể tích tụ trong miệng và dẫn đến hít sặc. Các dấu hiệu khác của dị ứng hay bệnh lý hô hấp bao gồm: - Đau họng.\n- Hắt hơi.\n- Ho.\n- Chảy nước mũi. Sử dụng các thuốc chống dị ứng hay thuốc cảm để giảm tiết nhày và làm loãng nước bọt. Hãy đi khám bác sĩ nếu bạn có sốt hay nếu các triệu chứng trở nặng hơn. Nhiễm trùng hô hấp có thể phải cần uống kháng sinh.",
+          "question": "Sặc nước bọt - Các nguyên nhân thường gặp và cách điều trị - Dị ứng hay các vấn đề hô hấp",
+          "link": "https://youmed.vn/tin-tuc/sac-nuoc-bot/",
+          "distance": 0.10754626989364624,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Xin hỏi bác sĩ, tôi có triệu chứng mới đầu là sốt lạnh về chiều, đến tối ngủ thì sốt nóng và đau đầu, ho, đau rát c\nĐáp: Nếu sốt về chiều không quá 3 ngày, bạn có thể áp dụng các cách xử lý sau:\nUống thật nhiều nước: Sốt có thể khiến bạn bị mất nước.",
+          "question": "Xin hỏi bác sĩ, tôi có triệu chứng mới đầu là sốt lạnh về chiều, đến tối ngủ thì sốt nóng và đau đầu, ho, đau rát cổ họng và lên hạch bên phải cổ. Sau đó khỏi sốt và đau đầu, tôi bôi dầu vào hạch và khỏi, nhưng cứ đêm ngủ mỗi khi vào giấc là lại toát mồ hôi, ướt hết áo. Tình trạng này kéo dài 2 hôm rồi, vậy xin hỏi bác sĩ tôi bị bệnh gì ạ? Mong bác sĩ tư vấn. Cảm ơn bác sĩ ạ!",
+          "link": "",
+          "distance": 0.07483935356140137,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: tôi 26 tuổi.\nDạo gần đây tự nhiên bị khàn giọng, cảm giác có đờm ở cổ, không sốt và không có triệu chứng gì ngoài k\nĐáp: có thể do nguyên nhân lạnh (uống nhiều nước đá + nằm điều hòa) khiến bạn bị khàn giọng và rát cổ, bạn nên xúc họng nước muối nhạt hàng ngày để hạn chế các vấn đề đó.",
+          "question": "tôi 26 tuổi.\nDạo gần đây tự nhiên bị khàn giọng, cảm giác có đờm ở cổ, không sốt và không có triệu chứng gì ngoài khàn giọng và rát cổ chút (cách đây 2 ngày tôi có uống nước đá liên tục). \nTôi có bị sao không thưa Bác sĩ?",
+          "link": "",
+          "distance": 0.09119802713394165,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Mấy hôm nay em có hiện tuợng đổ mồ hôi và sốt toàn thân về đêm, tư duới cổ họng gai gai, đau đau, khó chịu. Nuốt nu\nĐáp: Tình trạng bạn mắc có thể là do bị viêm họng gây nên. Vì vậy bạn nên uống kháng sinh như Penicillin hoặc Cephalecin, chống phù nề Alpha Choay kết hợp súc nước muối ấm ngày 3-4 lần.",
+          "question": "Mấy hôm nay em có hiện tuợng đổ mồ hôi và sốt toàn thân về đêm, tư duới cổ họng gai gai, đau đau, khó chịu. Nuốt nuớc bọt cũng đau nhưng ko bị đờm hay khàn tíêng",
+          "link": "",
+          "distance": 0.08625078201293945,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 45.2157027721405
+}

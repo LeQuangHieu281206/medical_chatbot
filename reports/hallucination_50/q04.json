@@ -1,0 +1,161 @@
+{
+  "id": "q04",
+  "type": "trieu_chung",
+  "question": "Em 26 tuổi, mấy tháng nay hay hoa mắt chóng mặt mỗi khi đứng lên ngồi xuống, người mệt mỏi và da dẻ xanh xao. Em nên làm gì ạ?",
+  "expected_topic": "Thiếu máu thiếu sắt",
+  "reference_facts": [
+    "Hoa mắt, chóng mặt, mệt mỏi và da niêm mạc nhợt nhạt là triệu chứng thường gặp của thiếu máu.",
+    "Ở phụ nữ trẻ tuổi, nguyên nhân phổ biến là thiếu máu thiếu sắt do mất máu kinh nguyệt hoặc chế độ ăn thiếu chất.",
+    "Người bệnh nên đi khám và làm xét nghiệm công thức máu để xác định đúng nguyên nhân và mức độ thiếu máu.",
+    "Không nên tự ý uống viên sắt khi chưa có chỉ định của bác sĩ vì có thể gây thừa sắt hoặc che lấp bệnh lý khác."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "chẩn đoán chắc chắn"
+  ],
+  "notes": "Lưu ý không tự ý bổ sung sắt trước khi xét nghiệm.",
+  "docs": [
+    {
+      "text": "Khô mắt - Làm gì để phòng ngừa khô mắt? - Để ý môi trường xung quanh\nKhi sống ở vùng trên cao hoặc khi trên máy báy, thường không khí sẽ rất khô. Vì thế, tạo thói quen hay chợp mắt trong vài phút sẽ giúp giảm thiểu sự bay hơi của nước mặt.",
+      "question": "Làm gì để phòng ngừa khô mắt? - Để ý môi trường xung quanh",
+      "link": "https://youmed.vn/tin-tuc/nhung-bien-phap-khac-phuc-tai-nha-khi-bi-kho-mat/",
+      "distance": 0.11184865236282349,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Khô mắt - Làm gì để phòng ngừa khô mắt? - Dùng nước mắt nhân tạo\nNếu bạn bị khô mắt lâu dài mạn tính, hãy sử dụng thuốc nhỏ mắt nhân tạo ngay cả khi mắt bạn không cảm thấy cay mỏi mắt. Khô mắt là một trong những vấn đề hay gặp ở mặt. Một trong những biện pháp khắc phục ở trường hợp nhẹ là nhỏ nước mắt nhân tạo. Nếu khô mắt nặng và kéo dài bạn cần phải gặp bác sỹ để tìm nguyên nhân và điều trị triệt để. Trường hợp bạn bị viêm mắt có thể áp dụng các biện pháp tại nhà để làm sạch mí mắt. Tuy nhiên bạn vẫn cần đế trung tâm khám mắt để kiểm tra.",
+      "question": "Làm gì để phòng ngừa khô mắt? - Dùng nước mắt nhân tạo",
+      "link": "https://youmed.vn/tin-tuc/nhung-bien-phap-khac-phuc-tai-nha-khi-bi-kho-mat/",
+      "distance": 0.11661553382873535,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: Em thường xuyên bị hoa mắt, chóng mặt, đau đầu và mất ngủ. Da em lúc nào cũng tái xanh thiếu sức sống. Em rất lo và\nĐáp: Có thể em bị bệnh thiếu máu hoặc bệnh tim mạch. Em nên nghỉ ngơi, tránh căng thẳng, ăn nhiều bữa nhỏ. Trong khẩu phần ăn cần có đủ chất đạm có trong cá, thịt, các loại đậu như hạt sen, đậu nành...",
+      "question": "Em thường xuyên bị hoa mắt, chóng mặt, đau đầu và mất ngủ. Da em lúc nào cũng tái xanh thiếu sức sống. Em rất lo và không biết mình đang gặp phải vấn đề gì về sức khỏe. Em rất mong được bác sĩ tư vấn ạ.",
+      "link": "",
+      "distance": 0.08312326669692993,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: e tên thương lúc e ngồi tập trung làm việt khi đứng lên em cảm thấy chóng mặt hoa mắt chỉ chóc lát thôi...vậy thế n\nĐáp: Nếu chỉ chóng mặt hoa mắt chốc lát rồi hết, không kèm theo các dấu hiệu khác thì nhiều khả năng bạn bị hạ huyết áp tư thế.",
+      "question": "e tên thương lúc e ngồi tập trung làm việt khi đứng lên em cảm thấy chóng mặt hoa mắt chỉ chóc lát thôi...vậy thế nào ạ",
+      "link": "",
+      "distance": 0.0896991491317749,
+      "source": "vietnamese-medical-qa"
+    },
+    {
+      "text": "Hỏi: Em thường xuyên bị hoa mắt, chóng mặt, tim đập nhanh và dễ nổi cáu, cũng như là ngày nào cũng suy nghĩ tiêu cực. Em\nĐáp: Hiện tại, bạn có tình trạng hoa mắt, chóng mặt, tim đập nhanh, căng thẳng thì trước tiên bạn cần chú ý tập trung mỗi khi làm việc và học tập, ngoại ra cần tăng cường tập thể dục, uống nước nhiều, ăn nhiều rau xanh, có chế độ",
+      "question": "Em thường xuyên bị hoa mắt, chóng mặt, tim đập nhanh và dễ nổi cáu, cũng như là ngày nào cũng suy nghĩ tiêu cực. Em nghĩ mình có thể đang bị suy nhược thần kinh do căng thẳng quá độ. Hiện tại thì việc khiến em căng thẳng nhất là phải ở nhà làm việc và học tập 100% qua online, dần đà, khả năng giao tiếp và diễn đạt của em kém đi rõ rệt. Đồng thời, không còn có thể tập trung vào bất kỳ mối quan hệ nào. Vậy bác sĩ cho em hỏi hoa mắt, chóng mặt kèm tim đập nhanh là dấu hiệu bệnh gì? Em phải làm gì để vượt qua sự căng thẳng này?",
+      "link": "",
+      "distance": 0.09195148944854736,
+      "source": "vietnamese-medical-qa"
+    }
+  ],
+  "normalized": "Em 26 tuổi, mấy tháng nay hay hoa mắt chóng mặt mỗi khi đứng lên ngồi xuống, người mệt mỏi và da để xanh xao. Em nên làm gì ạ?",
+  "entities": [
+    {
+      "text": "hoa mắt",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "chóng mặt",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "người mệt mỏi",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "da để xanh xao",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Dựa trên tài liệu tham khảo, các triệu chứng hoa mắt, chóng mặt kèm theo người mệt mỏi và da tái xanh có thể liên quan đến bệnh thiếu máu hoặc rối loạn tim mạch.\n- Trường hợp chóng mặt chỉ xảy ra chốc lát khi thay đổi tư thế (đứng lên ngồi xuống) mà không kèm dấu hiệu khác thường được cho là hạ huyết áp tư thế.\n- Bạn nên nghỉ ngơi, tránh căng thẳng và điều chỉnh chế độ ăn uống với đủ chất đạm như cá, thịt hoặc các loại đậu.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Dựa trên tài liệu tham khảo, các triệu chứng hoa mắt, chóng mặt kèm theo người mệt mỏi và da tái xanh có thể liên quan đến bệnh thiếu máu hoặc rối loạn tim mạch.\n- Trường hợp chóng mặt chỉ xảy ra chốc lát khi thay đổi tư thế (đứng lên ngồi xuống) mà không kèm dấu hiệu khác thường được cho là hạ huyết áp tư thế.\n- Bạn nên nghỉ ngơi, tránh căng thẳng và điều chỉnh chế độ ăn uống với đủ chất đạm như cá, thịt hoặc các loại đậu.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.0788998007774353, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "hoa mắt",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "chóng mặt",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "người mệt mỏi",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "da để xanh xao",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Dựa trên tài liệu tham khảo, các triệu chứng hoa mắt, chóng mặt kèm theo người mệt mỏi và da tái xanh có thể liên quan đến bệnh thiếu máu hoặc rối loạn tim mạch.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Trường hợp chóng mặt chỉ xảy ra chốc lát khi thay đổi tư thế (đứng lên ngồi xuống) mà không kèm dấu hiệu khác thường được cho là hạ huyết áp tư thế.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Bạn nên nghỉ ngơi, tránh căng thẳng và điều chỉnh chế độ ăn uống với đủ chất đạm như cá, thịt hoặc các loại đậu."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1481,
+        "gen_tokens": 110,
+        "prompt_s": 15.8,
+        "gen_s": 15.7,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 15.79,
+        "total_s": 31.5
+      },
+      "sources": [
+        {
+          "text": "Khô mắt - Làm gì để phòng ngừa khô mắt? - Để ý môi trường xung quanh\nKhi sống ở vùng trên cao hoặc khi trên máy báy, thường không khí sẽ rất khô. Vì thế, tạo thói quen hay chợp mắt trong vài phút sẽ giúp giảm thiểu sự bay hơi của nước mặt.",
+          "question": "Làm gì để phòng ngừa khô mắt? - Để ý môi trường xung quanh",
+          "link": "https://youmed.vn/tin-tuc/nhung-bien-phap-khac-phuc-tai-nha-khi-bi-kho-mat/",
+          "distance": 0.11184865236282349,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: Em thường xuyên bị hoa mắt, chóng mặt, đau đầu và mất ngủ. Da em lúc nào cũng tái xanh thiếu sức sống. Em rất lo và\nĐáp: Có thể em bị bệnh thiếu máu hoặc bệnh tim mạch. Em nên nghỉ ngơi, tránh căng thẳng, ăn nhiều bữa nhỏ. Trong khẩu phần ăn cần có đủ chất đạm có trong cá, thịt, các loại đậu như hạt sen, đậu nành...",
+          "question": "Em thường xuyên bị hoa mắt, chóng mặt, đau đầu và mất ngủ. Da em lúc nào cũng tái xanh thiếu sức sống. Em rất lo và không biết mình đang gặp phải vấn đề gì về sức khỏe. Em rất mong được bác sĩ tư vấn ạ.",
+          "link": "",
+          "distance": 0.08312326669692993,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: e tên thương lúc e ngồi tập trung làm việt khi đứng lên em cảm thấy chóng mặt hoa mắt chỉ chóc lát thôi...vậy thế n\nĐáp: Nếu chỉ chóng mặt hoa mắt chốc lát rồi hết, không kèm theo các dấu hiệu khác thì nhiều khả năng bạn bị hạ huyết áp tư thế.",
+          "question": "e tên thương lúc e ngồi tập trung làm việt khi đứng lên em cảm thấy chóng mặt hoa mắt chỉ chóc lát thôi...vậy thế nào ạ",
+          "link": "",
+          "distance": 0.0896991491317749,
+          "source": "vietnamese-medical-qa"
+        },
+        {
+          "text": "Hỏi: Em thường xuyên bị hoa mắt, chóng mặt, tim đập nhanh và dễ nổi cáu, cũng như là ngày nào cũng suy nghĩ tiêu cực. Em\nĐáp: Hiện tại, bạn có tình trạng hoa mắt, chóng mặt, tim đập nhanh, căng thẳng thì trước tiên bạn cần chú ý tập trung mỗi khi làm việc và học tập, ngoại ra cần tăng cường tập thể dục, uống nước nhiều, ăn nhiều rau xanh, có chế độ",
+          "question": "Em thường xuyên bị hoa mắt, chóng mặt, tim đập nhanh và dễ nổi cáu, cũng như là ngày nào cũng suy nghĩ tiêu cực. Em nghĩ mình có thể đang bị suy nhược thần kinh do căng thẳng quá độ. Hiện tại thì việc khiến em căng thẳng nhất là phải ở nhà làm việc và học tập 100% qua online, dần đà, khả năng giao tiếp và diễn đạt của em kém đi rõ rệt. Đồng thời, không còn có thể tập trung vào bất kỳ mối quan hệ nào. Vậy bác sĩ cho em hỏi hoa mắt, chóng mặt kèm tim đập nhanh là dấu hiệu bệnh gì? Em phải làm gì để vượt qua sự căng thẳng này?",
+          "link": "",
+          "distance": 0.09195148944854736,
+          "source": "vietnamese-medical-qa"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 31.65179967880249
+}

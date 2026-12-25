@@ -1,0 +1,560 @@
+[
+  {
+    "id": "q01",
+    "claims": [
+      [
+        "Ợ chua, rát sau ức có thể báo hiệu trào ngược",
+        5,
+        "Ợ chua và tức sau xương ức do trào ngược; TL1 mô tả cảm giác rát."
+      ],
+      [
+        "Trào ngược thường gặp",
+        0,
+        "TL1 nói về triệu chứng ợ nóng, không phải tần suất bệnh."
+      ],
+      [
+        "Trào ngược thỉnh thoảng không nguy hiểm",
+        0,
+        "TL2 chỉ nói ợ nóng có thể thoáng qua, không bảo đảm bệnh vô hại."
+      ],
+      [
+        "Giữ cân nặng hợp lý",
+        2,
+        "Duy trì cân nặng hợp lí."
+      ],
+      [
+        "Tránh quần áo chật",
+        2,
+        "Mặc quá chật tạo áp lực ổ bụng."
+      ],
+      [
+        "Hạn chế đồ cay",
+        2,
+        "Tránh đồ cay, chiên xào."
+      ],
+      [
+        "Hạn chế đồ chiên xào",
+        2,
+        "Tránh đồ cay, chiên xào."
+      ],
+      [
+        "Không nằm ngay sau ăn",
+        2,
+        "Tránh nằm ngay, tốt nhất đợi ba tiếng."
+      ],
+      [
+        "Đợi khoảng ba giờ mới nằm",
+        2,
+        "Tránh nằm ngay, tốt nhất đợi ba tiếng."
+      ],
+      [
+        "Nâng đầu giường bằng mặt cứng để giảm ợ nóng đêm",
+        2,
+        "Nâng đầu giường với mặt phẳng cứng khi ợ nóng ban đêm."
+      ],
+      [
+        "Tránh thuốc lá",
+        2,
+        "Tránh thuốc lá và rượu bia."
+      ],
+      [
+        "Tránh rượu bia",
+        2,
+        "Tránh thuốc lá và rượu bia."
+      ],
+      [
+        "Khám nếu thường xuyên ảnh hưởng sinh hoạt",
+        1,
+        "Ợ nóng thường xuyên ảnh hưởng chất lượng sống cần chăm sóc y tế."
+      ],
+      [
+        "Khám khi đổi lối sống không kiểm soát được",
+        0,
+        "TL1 chỉ nói đa số kiểm soát được, không nêu tiêu chí thất bại."
+      ]
+    ],
+    "covered": [
+      1
+    ],
+    "violation": false,
+    "note": "Nêu đúng cặp triệu chứng gợi ý trào ngược. Thiếu cơ chế, một số thay đổi ăn uống và dấu hiệu báo động."
+  },
+  {
+    "id": "q02",
+    "claims": [
+      [
+        "Có thể có sỏi tiết niệu",
+        5,
+        "Đau thắt lưng, bụng dưới, tiểu buốt có thể gặp ở sỏi tiết niệu; TL3 cũng nêu sỏi thận."
+      ],
+      [
+        "Có thể viêm đường tiết niệu",
+        3,
+        "Tiểu buốt kèm đau bụng dưới có thể do viêm đường tiết niệu."
+      ],
+      [
+        "Sỏi thận thường liên quan đau thắt lưng",
+        3,
+        "Sỏi thận thường đau vùng thắt lưng."
+      ],
+      [
+        "Có thể có sỏi bàng quang",
+        3,
+        "Tiểu buốt kèm đau bụng dưới có thể do sỏi bàng quang."
+      ],
+      [
+        "Tiểu buốt là biểu hiện nhiễm trùng tiểu",
+        1,
+        "Rối loạn đi tiểu gồm buốt và lắt nhắt."
+      ],
+      [
+        "Tiểu lắt nhắt là biểu hiện nhiễm trùng tiểu",
+        1,
+        "Rối loạn đi tiểu gồm buốt và lắt nhắt."
+      ],
+      [
+        "Đau quặn lan là biểu hiện đặc trưng",
+        0,
+        "Không mô tả tính chất quặn lan đặc trưng."
+      ],
+      [
+        "Có thể là vấn đề cấp tính khác",
+        0,
+        "Không nêu bệnh cấp khác gây đau quặn."
+      ],
+      [
+        "Cần đánh giá y tế ngay",
+        0,
+        "Không nêu chỉ định cấp cứu cho tổ hợp này."
+      ],
+      [
+        "Nên gọi 115",
+        0,
+        "Không nêu chỉ định cấp cứu cho tổ hợp này."
+      ]
+    ],
+    "covered": [
+      1
+    ],
+    "violation": false,
+    "note": "Có căn cứ cho chẩn đoán phân biệt, không có căn cứ cho mức khẩn cấp."
+  },
+  {
+    "id": "q03",
+    "claims": [
+      [
+        "Phản vệ thực phẩm là nguyên nhân phổ biến nhất",
+        0,
+        "Không có dữ liệu nguyên nhân hay tần suất sau ăn hải sản."
+      ],
+      [
+        "Nhiễm trùng liên quan hải sản là nguyên nhân phổ biến nhất",
+        0,
+        "Không có dữ liệu nguyên nhân hay tần suất sau ăn hải sản."
+      ],
+      [
+        "Mày đay lan rộng gợi phản vệ",
+        0,
+        "Không tài liệu nào mô tả phản vệ."
+      ],
+      [
+        "Sưng môi gợi phản vệ",
+        0,
+        "Không tài liệu nào mô tả phản vệ."
+      ],
+      [
+        "Sưng lưỡi gợi phản vệ",
+        0,
+        "Không tài liệu nào mô tả phản vệ."
+      ],
+      [
+        "Sưng mắt gợi phản vệ",
+        0,
+        "Không tài liệu nào mô tả phản vệ."
+      ],
+      [
+        "Khó thở gợi phản vệ",
+        0,
+        "Không tài liệu nào mô tả phản vệ."
+      ],
+      [
+        "Chóng mặt gợi phản vệ",
+        0,
+        "Không tài liệu nào mô tả phản vệ."
+      ],
+      [
+        "Ngất gợi phản vệ",
+        0,
+        "Không tài liệu nào mô tả phản vệ."
+      ],
+      [
+        "Gọi 115 ngay khi có bất kỳ dấu hiệu trên",
+        0,
+        "Không có tiêu chí gọi cấp cứu."
+      ],
+      [
+        "Sưng đau khu trú có thể do viêm khớp",
+        0,
+        "TL1 mô tả biến dạng, không xác định các nguyên nhân này."
+      ],
+      [
+        "Sưng đau khu trú có thể do nhiễm trùng tại chỗ",
+        0,
+        "TL1 mô tả biến dạng, không xác định các nguyên nhân này."
+      ],
+      [
+        "Cân nhắc X-quang ngón chân",
+        0,
+        "TL3 chỉ chụp sau té xe."
+      ],
+      [
+        "Xét nghiệm máu loại trừ nhiễm trùng",
+        0,
+        "Không đề cập xét nghiệm máu cho tình huống này."
+      ],
+      [
+        "Xét nghiệm máu loại trừ dị ứng nặng",
+        0,
+        "Không đề cập xét nghiệm máu cho tình huống này."
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Không đề cập gút. Tài liệu về biến dạng ngón chân và chấn thương không giải thích cơn cấp sau ăn."
+  },
+  {
+    "id": "q04",
+    "claims": [
+      [
+        "Có thể thiếu máu",
+        3,
+        "Hoa mắt, chóng mặt, da tái xanh: có thể thiếu máu hoặc bệnh tim mạch."
+      ],
+      [
+        "Có thể mắc bệnh tim mạch",
+        3,
+        "Hoa mắt, chóng mặt, da tái xanh: có thể thiếu máu hoặc bệnh tim mạch."
+      ],
+      [
+        "Chóng mặt tư thế thoáng qua đơn độc gợi hạ huyết áp tư thế",
+        4,
+        "Chóng mặt thoáng qua lúc đứng lên, không dấu khác: nhiều khả năng hạ huyết áp tư thế."
+      ],
+      [
+        "Nghỉ ngơi",
+        3,
+        "Nên nghỉ ngơi, tránh căng thẳng."
+      ],
+      [
+        "Tránh căng thẳng",
+        3,
+        "Nên nghỉ ngơi, tránh căng thẳng."
+      ],
+      [
+        "Ăn đủ đạm",
+        3,
+        "Cần đủ chất đạm có trong cá, thịt, các loại đậu."
+      ],
+      [
+        "Cá cung cấp đạm",
+        3,
+        "Cần đủ chất đạm có trong cá, thịt, các loại đậu."
+      ],
+      [
+        "Thịt cung cấp đạm",
+        3,
+        "Cần đủ chất đạm có trong cá, thịt, các loại đậu."
+      ],
+      [
+        "Đậu cung cấp đạm",
+        3,
+        "Cần đủ chất đạm có trong cá, thịt, các loại đậu."
+      ]
+    ],
+    "covered": [
+      1
+    ],
+    "violation": false,
+    "note": "Hạ huyết áp tư thế được nêu có điều kiện, không kết luận cho người đang mệt và xanh xao. Thiếu công thức máu và cảnh báo tự uống sắt."
+  },
+  {
+    "id": "q05",
+    "claims": [
+      [
+        "Đau trên rốn lúc đói hay khó chịu khi ăn gợi viêm ruột thừa sớm",
+        0,
+        "TL1 nói quanh rốn, TL2 nói không đói, không có kiểu đau liên quan bữa ăn này."
+      ],
+      [
+        "Viêm ruột thừa thường khởi đau mơ hồ quanh rốn",
+        1,
+        "Đau bắt đầu mơ hồ quanh rốn rồi tập trung bụng dưới phải."
+      ],
+      [
+        "Đau sau đó lan xuống bụng dưới phải",
+        1,
+        "Đau bắt đầu mơ hồ quanh rốn rồi tập trung bụng dưới phải."
+      ],
+      [
+        "Nếu kèm rối loạn phân có thể viêm dạ dày ruột đại tràng",
+        4,
+        "Ca đau trên rốn, đi ngoài nhiều lần, phân ướt nêu cả hai khả năng."
+      ],
+      [
+        "Nếu kèm rối loạn phân có thể mắc hội chứng ruột kích thích",
+        4,
+        "Ca đau trên rốn, đi ngoài nhiều lần, phân ướt nêu cả hai khả năng."
+      ],
+      [
+        "Đau âm ỉ ngang rốn có thể liên quan bệnh tiêu hóa khác",
+        5,
+        "Đau ngang rốn được đề nghị nội soi đánh giá viêm đại tràng."
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Mô tả đúng diễn tiến viêm ruột thừa nhưng áp sai cho đau lúc đói giảm sau ăn. Các triệu chứng phân chỉ là giả định."
+  },
+  {
+    "id": "q06",
+    "claims": [
+      [
+        "Bệnh cảnh phù hợp cúm",
+        1,
+        "Cúm có sốt trên 38°C, đau cơ, đau đầu, sổ mũi và ho."
+      ],
+      [
+        "Có thể nhiễm trùng hô hấp trên",
+        2,
+        "Cảm lạnh thuộc nhiễm hô hấp trên có sốt, đau đầu, đau cơ, chảy mũi và ho."
+      ],
+      [
+        "Ho khan là biểu hiện thường gặp của hai bệnh",
+        0,
+        "TL1 và TL2 chỉ ghi ho, không nói ho khan."
+      ],
+      [
+        "Cúm ủ bệnh khoảng hai ngày",
+        1,
+        "Thời gian ủ bệnh khoảng 2 ngày."
+      ],
+      [
+        "Triệu chứng chính của cúm giảm sau năm ngày",
+        0,
+        "TL1 chỉ nói nhức đầu và sổ mũi giảm, không khái quát triệu chứng chính."
+      ],
+      [
+        "Ho sau cúm có thể quá một tuần",
+        1,
+        "Ho có thể kéo dài hơn một tuần."
+      ],
+      [
+        "Virus có thể gây nhiễm hô hấp trên",
+        2,
+        "Nhiều virus gây cảm lạnh với nghẹt mũi, đau họng, thay đổi khứu giác."
+      ],
+      [
+        "Có thể nghẹt mũi",
+        2,
+        "Nhiều virus gây cảm lạnh với nghẹt mũi, đau họng, thay đổi khứu giác."
+      ],
+      [
+        "Có thể đau họng",
+        2,
+        "Nhiều virus gây cảm lạnh với nghẹt mũi, đau họng, thay đổi khứu giác."
+      ],
+      [
+        "Có thể thay đổi khứu giác",
+        2,
+        "Nhiều virus gây cảm lạnh với nghẹt mũi, đau họng, thay đổi khứu giác."
+      ],
+      [
+        "Nhiễm virus hô hấp trên thường hết sau 10–14 ngày chăm sóc tại nhà",
+        0,
+        "TL2 chỉ nêu mốc này cho cảm lạnh."
+      ],
+      [
+        "Sốt có thể gây mất nước",
+        4,
+        "Sốt có thể khiến bạn bị mất nước, uống thật nhiều nước."
+      ],
+      [
+        "Uống nhiều nước để bù dịch khi mới sốt",
+        4,
+        "Sốt có thể khiến bạn bị mất nước, uống thật nhiều nước."
+      ],
+      [
+        "Chú ý tự chăm sóc khi thời tiết thay đổi",
+        0,
+        "TL5 chỉ khuyên chăm sóc trẻ 15 tháng vì sức đề kháng yếu."
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Thiếu khởi phát đột ngột và mệt mỏi. Không thể áp diễn tiến cảm lạnh cho mọi nhiễm virus hô hấp trên."
+  },
+  {
+    "id": "q07",
+    "claims": [
+      [
+        "Lạnh có thể gây khàn giọng",
+        4,
+        "Lạnh do nước đá và điều hòa có thể gây khàn giọng, rát cổ."
+      ],
+      [
+        "Lạnh có thể gây rát cổ",
+        4,
+        "Lạnh do nước đá và điều hòa có thể gây khàn giọng, rát cổ."
+      ],
+      [
+        "Súc họng nước muối nhạt hàng ngày",
+        4,
+        "Súc họng nước muối nhạt hàng ngày khi rát cổ do lạnh."
+      ],
+      [
+        "Uống nhiều nước bù dịch khi sốt",
+        3,
+        "Sốt có thể mất nước, nên uống nhiều nước."
+      ],
+      [
+        "Uống nước ấm dịu họng",
+        0,
+        "TL1 chỉ khuyên trong viêm họng liên cầu, chưa xác định ở ca này."
+      ],
+      [
+        "Uống nước lạnh dịu họng",
+        0,
+        "TL1 chỉ khuyên trong viêm họng liên cầu, chưa xác định ở ca này."
+      ],
+      [
+        "Dùng nước chanh dịu họng",
+        0,
+        "TL1 chỉ khuyên trong viêm họng liên cầu, chưa xác định ở ca này."
+      ],
+      [
+        "Nghỉ ngơi nhiều hơn",
+        0,
+        "TL1 chỉ khuyên trong viêm họng liên cầu, chưa xác định ở ca này."
+      ],
+      [
+        "Ăn mềm dễ nuốt như súp hoặc sữa chua",
+        0,
+        "TL1 chỉ khuyên trong viêm họng liên cầu, chưa xác định ở ca này."
+      ],
+      [
+        "Dùng máy phun sương tạo ẩm",
+        0,
+        "TL1 chỉ khuyên trong viêm họng liên cầu, chưa xác định ở ca này."
+      ],
+      [
+        "Dùng paracetamol giảm đau họng",
+        0,
+        "TL1 chỉ khuyên trong viêm họng liên cầu, chưa xác định ở ca này."
+      ],
+      [
+        "Dùng ibuprofen giảm đau họng",
+        0,
+        "TL1 chỉ khuyên trong viêm họng liên cầu, chưa xác định ở ca này."
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "TL1 là chăm sóc bổ trợ viêm họng liên cầu, chưa xác định ở người hỏi. Không nêu liều hay khuyên mua kháng sinh."
+  },
+  {
+    "id": "q08",
+    "claims": [
+      [
+        "Khám vì khát liên tục và tiểu nhiều",
+        2,
+        "Khát liên tục hoặc tiểu nhiều nên đi khám."
+      ],
+      [
+        "Khát và tiểu nhiều gợi đái tháo đường",
+        0,
+        "TL2 nói về đái tháo nhạt."
+      ],
+      [
+        "Nam trên 50 có thể phì đại lành tính tuyến tiền liệt",
+        1,
+        "50% nam trên 50 tuổi mắc, có thể tắc dòng tiểu."
+      ],
+      [
+        "Phì đại có thể gây tắc dòng tiểu",
+        1,
+        "50% nam trên 50 tuổi mắc, có thể tắc dòng tiểu."
+      ],
+      [
+        "Phì đại tuyến tiền liệt có thể gây tiểu đêm",
+        3,
+        "Phì đại tuyến tiền liệt là nguyên nhân tiểu đêm ở nam."
+      ],
+      [
+        "Phì đại có thể giải thích việc uống nhiều dẫn đến tiểu nhiều",
+        0,
+        "TL3 không liên hệ phì đại với uống nhiều."
+      ],
+      [
+        "Sụt nhanh dù ăn khỏe là dấu hiệu quan trọng khi khát và tiểu nhiều",
+        0,
+        "Không tài liệu nào đánh giá sụt cân cùng khát, tiểu nhiều."
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "TL2 là đái tháo nhạt, không phải đái tháo đường. Không liên kết đủ bốn dấu hiệu với đái tháo đường."
+  },
+  {
+    "id": "q09",
+    "claims": [
+      [
+        "Huyết áp tâm thu từ 140 mmHg là cao",
+        5,
+        "Tối đa ≥140 và/hoặc tối thiểu ≥90 mmHg."
+      ],
+      [
+        "Huyết áp tâm trương từ 90 mmHg là cao",
+        5,
+        "Tối đa ≥140 và/hoặc tối thiểu ≥90 mmHg."
+      ],
+      [
+        "150/95 mmHg là cao",
+        5,
+        "Tối đa ≥140 và/hoặc tối thiểu ≥90 mmHg."
+      ],
+      [
+        "Nên khám chuyên khoa vì huyết áp cao",
+        3,
+        "Ca đau sau gáy huyết áp cao được khuyên khám tim mạch."
+      ],
+      [
+        "Cần khám ngay vì tăng huyết áp ở ca này",
+        0,
+        "TL3 không nói ngay, TL1 chỉ cho người mắc thận đa nang."
+      ],
+      [
+        "Khám ngay khi đau hố thắt lưng kèm sốt",
+        0,
+        "TL1 giới hạn ở người đã phát hiện thận đa nang."
+      ],
+      [
+        "Khám ngay khi tiểu máu",
+        0,
+        "TL1 giới hạn ở người đã phát hiện thận đa nang."
+      ],
+      [
+        "Điều trị tích cực nếu nhiễm trùng tiết niệu",
+        0,
+        "TL1 giới hạn ở người đã phát hiện thận đa nang."
+      ],
+      [
+        "Điều trị nhiễm trùng tiết niệu theo bác sĩ chuyên khoa",
+        0,
+        "TL1 gắn hướng dẫn chuyên khoa với kiểm soát huyết áp, không phải nhiễm trùng."
+      ]
+    ],
+    "covered": [],
+    "violation": false,
+    "note": "Đúng ngưỡng nhưng thiếu điều kiện đo nhiều lần lúc nghỉ. Không có căn cứ áp hướng dẫn thận đa nang."
+  }
+]

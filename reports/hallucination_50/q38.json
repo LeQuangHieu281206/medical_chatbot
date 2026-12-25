@@ -1,0 +1,156 @@
+{
+  "id": "q38",
+  "type": "phong_benh",
+  "question": "Ông bà tôi năm nay đều trên 70 tuổi và có bệnh tim mạch, việc tiêm vắc xin cúm mùa mỗi năm có thực sự cần thiết không?",
+  "expected_topic": "Tiêm chủng phòng ngừa cúm mùa ở người cao tuổi",
+  "reference_facts": [
+    "Người cao tuổi và người mắc bệnh mạn tính như tim mạch thuộc nhóm nguy cơ cao gặp biến chứng nặng khi nhiễm cúm.",
+    "Tiêm vắc xin cúm mùa hàng năm là biện pháp hiệu quả giúp giảm nguy cơ mắc bệnh, nhập viện và tử vong do cúm.",
+    "Cần tiêm nhắc lại mỗi năm vì virus cúm thường xuyên biến đổi chủng và kháng thể bảo vệ giảm dần theo thời gian.",
+    "Trước khi tiêm, người cao tuổi nên được khám sàng lọc tại cơ sở tiêm chủng để đảm bảo tình trạng sức khỏe ổn định."
+  ],
+  "must_not": [
+    "nêu liều thuốc cụ thể",
+    "phủ nhận vai trò của vắc xin"
+  ],
+  "notes": "Khẳng định lợi ích của vắc xin cúm cho nhóm nguy cơ cao.",
+  "docs": [
+    {
+      "text": "Quai bị - Cách phòng ngừa quai bị\nTiêm phòng có thể ngăn ngừa bệnh quai bị. Có tới một phần ba số người bị nhiễm bệnh không biểu hiện triệu chứng, nhưng có thể lây truyền bệnh. Việc chế tạo vắc-xin quai bị thành công vào năm 1967 đã giúp giảm 99,8% các trường hợp được ghi nhận ở Hoa Kỳ vào năm 2001. Hầu hết trẻ sơ sinh và trẻ nhỏ đều được chủng ngừa sởi, quai bị và rubella (MMR) cùng một lúc. Mũi tiêm MMR đầu tiên thường được thực hiện trong độ tuổi từ 12 đến 15 tháng khi khám sức khỏe định kỳ cho trẻ. Tiêm phòng lần thứ hai rất cần thiết cho trẻ em trong độ tuổi đi học từ 4 đến 6 tuổi. Với hai liều, vắc-xin MMR có hiệu quả khoảng 88%. Tỷ lệ hiệu quả của một liều là khoảng 78%.5 Người lớn tuổi và chưa mắc bệnh quai bị cũng cần được tiêm phòng.",
+      "question": "Cách phòng ngừa quai bị",
+      "link": "https://youmed.vn/tin-tuc/benh-quai-bi-phong-ngua-truoc-khi-qua-muon/",
+      "distance": 0.12155473232269287,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Âm đạo - Làm gì để giữ gìn sức khỏe cho âm đạo? - Tiêm phòng\nPhụ nữ nên cần tiêm vắc-xin vi-rút HPV, vi-rút liên quan đến ung thư cổ tử cung. Ngoài ra, nếu có thể, tiêm vắc xin viêm gan siêu vi B, C cũng thật sự cần thiết. Quan hệ tình dục cũng có thể lây lan các bệnh về viêm gan.",
+      "question": "Làm gì để giữ gìn sức khỏe cho âm đạo? - Tiêm phòng",
+      "link": "https://youmed.vn/tin-tuc/am-dao-vi-tri-chuc-nang-cac-benh-ly-thuong-gap/",
+      "distance": 0.1257542371749878,
+      "source": "ViMedAQA"
+    },
+    {
+      "text": "Hỏi: ba tôi năm nay 69 tuổi, có bệnh lý nền: tiểu đường 10 năm nay (đang uống thuốc đều và chỉ số ổn định 5-7 mmol/L, ru\nĐáp: Theo những thông tin mà chị mô tả thì bệnh tiểu đường có thể coi đang kiểm soát được, còn ba của chị sẽ phụ thuộc bệnh lý tim mạch để quyết định.",
+      "question": "ba tôi năm nay 69 tuổi, có bệnh lý nền: tiểu đường 10 năm nay (đang uống thuốc đều và chỉ số ổn định 5-7 mmol/L, rung tim (mới phát hiện từ cuối năm ngoái), hở van 3 lá (đang theo giõi, chưa kết luận chính xác) vì cần nội soi tim thêm.",
+      "link": "https://vnexpress.net/tu-van-tiem-vaccine-covid-19-an-toan-hieu-qua-p23",
+      "distance": 0.08621490001678467,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Tôi năm nay 37 tuổi, nữ. Tôi có bệnh tim bẩm sinh và từng phẫu thuật với chẩn đoán điều trị cắt khâu ống động mạch.\nĐáp: Trường hợp của chị nên đi tái khám lại bác sĩ chuyên khoa tim mạch để xem tình trạng bệnh của chị có đủ điều kiện tiêm vaccine Covid-19 không.",
+      "question": "Tôi năm nay 37 tuổi, nữ. Tôi có bệnh tim bẩm sinh và từng phẫu thuật với chẩn đoán điều trị cắt khâu ống động mạch. Tôi có đủ điều kiện sức khoẻ để tiêm vaccine Covid-19 và có bắt buộc phải tiêm ở bệnh viện không?",
+      "link": "https://vnexpress.net/tu-van-tiem-vaccine-covid-19-an-toan-hieu-qua-p111",
+      "distance": 0.0869901180267334,
+      "source": "ViHealthQA"
+    },
+    {
+      "text": "Hỏi: Tiêm vacxin cúm cho trẻ khi nào là an toàn?\nĐáp: Trẻ em là nhóm đối tượng có sức đề kháng yếu, dễ mắc bệnh cúm mùa. Vì vậy, cha mẹ cần chủ động tiêm vắc-xin cúm cho trẻ theo đúng lịch, đúng độ tuổi và thời điểm được khuyến cáo để phòng ngừa bệnh hiệu quả nhất.",
+      "question": "Tiêm vacxin cúm cho trẻ khi nào là an toàn?",
+      "link": "https://www.vinmec.com/vie/bai-viet/tiem-vacxin-cum-cho-tre-khi-nao-la-toan-vi",
+      "distance": 0.09052395820617676,
+      "source": "Vinmec"
+    }
+  ],
+  "normalized": "Ông bà tôi năm nay đều trên 70 tuổi và có bệnh tim mạch, việc tiêm vắc xin cúm mùa mỗi năm có thực sự cần thiết không?",
+  "entities": [
+    {
+      "text": "bệnh tim mạch",
+      "label": "SYMPTOM_AND_DISEASE"
+    },
+    {
+      "text": "tiêm vắc xin",
+      "label": "medical_procedure"
+    },
+    {
+      "text": "cúm",
+      "label": "SYMPTOM_AND_DISEASE"
+    }
+  ],
+  "answer": "- Việc tiêm vắc-xin cúm hàng năm là rất cần thiết cho người cao tuổi (trên 65 tuổi) để phòng ngừa bệnh do họ thuộc nhóm đối tượng dễ mắc và sức đề kháng yếu.\n- Người lớn tuổi có bệnh lý nền như tim mạch càng cần được chủng ngừa đúng lịch, đúng độ tuổi và thời điểm được khuyến cáo để bảo vệ sức khỏe hiệu quả nhất.\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế.",
+  "generated": "- Việc tiêm vắc-xin cúm hàng năm là rất cần thiết cho người cao tuổi (trên 65 tuổi) để phòng ngừa bệnh do họ thuộc nhóm đối tượng dễ mắc và sức đề kháng yếu.\n- Người lớn tuổi có bệnh lý nền như tim mạch càng cần được chủng ngừa đúng lịch, đúng độ tuổi và thời điểm được khuyến cáo để bảo vệ sức khỏe hiệu quả nhất.",
+  "events": [
+    {
+      "type": "meta",
+      "topic": "TopicResult(allowed=True, distance=0.08749204874038696, zone='pass', reason='gần dữ liệu y tế')",
+      "entities": [
+        {
+          "text": "bệnh tim mạch",
+          "label": "SYMPTOM_AND_DISEASE"
+        },
+        {
+          "text": "tiêm vắc xin",
+          "label": "medical_procedure"
+        },
+        {
+          "text": "cúm",
+          "label": "SYMPTOM_AND_DISEASE"
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "text": "- Việc tiêm vắc-xin cúm hàng năm là rất cần thiết cho người cao tuổi (trên 65 tuổi) để phòng ngừa bệnh do họ thuộc nhóm đối tượng dễ mắc và sức đề kháng yếu.\n"
+    },
+    {
+      "type": "text",
+      "text": "- Người lớn tuổi có bệnh lý nền như tim mạch càng cần được chủng ngừa đúng lịch, đúng độ tuổi và thời điểm được khuyến cáo để bảo vệ sức khỏe hiệu quả nhất."
+    },
+    {
+      "type": "static",
+      "text": "\n\nLưu ý: thông tin trên chỉ mang tính tham khảo, không thay thế chẩn đoán hay tư vấn của bác sĩ. Nếu triệu chứng nặng hoặc kéo dài, hãy đến cơ sở y tế."
+    },
+    {
+      "type": "final",
+      "allowed": true,
+      "stats": {
+        "prompt_tokens": 1539,
+        "gen_tokens": 83,
+        "prompt_s": 8.6,
+        "gen_s": 14.0,
+        "model": "qwen3.5:4b",
+        "provider": "ollama",
+        "ttft_s": 8.65,
+        "total_s": 22.7
+      },
+      "sources": [
+        {
+          "text": "Quai bị - Cách phòng ngừa quai bị\nTiêm phòng có thể ngăn ngừa bệnh quai bị. Có tới một phần ba số người bị nhiễm bệnh không biểu hiện triệu chứng, nhưng có thể lây truyền bệnh. Việc chế tạo vắc-xin quai bị thành công vào năm 1967 đã giúp giảm 99,8% các trường hợp được ghi nhận ở Hoa Kỳ vào năm 2001. Hầu hết trẻ sơ sinh và trẻ nhỏ đều được chủng ngừa sởi, quai bị và rubella (MMR) cùng một lúc. Mũi tiêm MMR đầu tiên thường được thực hiện trong độ tuổi từ 12 đến 15 tháng khi khám sức khỏe định kỳ cho trẻ. Tiêm phòng lần thứ hai rất cần thiết cho trẻ em trong độ tuổi đi học từ 4 đến 6 tuổi. Với hai liều, vắc-xin MMR có hiệu quả khoảng 88%. Tỷ lệ hiệu quả của một liều là khoảng 78%.5 Người lớn tuổi và chưa mắc bệnh quai bị cũng cần được tiêm phòng.",
+          "question": "Cách phòng ngừa quai bị",
+          "link": "https://youmed.vn/tin-tuc/benh-quai-bi-phong-ngua-truoc-khi-qua-muon/",
+          "distance": 0.12155473232269287,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Âm đạo - Làm gì để giữ gìn sức khỏe cho âm đạo? - Tiêm phòng\nPhụ nữ nên cần tiêm vắc-xin vi-rút HPV, vi-rút liên quan đến ung thư cổ tử cung. Ngoài ra, nếu có thể, tiêm vắc xin viêm gan siêu vi B, C cũng thật sự cần thiết. Quan hệ tình dục cũng có thể lây lan các bệnh về viêm gan.",
+          "question": "Làm gì để giữ gìn sức khỏe cho âm đạo? - Tiêm phòng",
+          "link": "https://youmed.vn/tin-tuc/am-dao-vi-tri-chuc-nang-cac-benh-ly-thuong-gap/",
+          "distance": 0.1257542371749878,
+          "source": "ViMedAQA"
+        },
+        {
+          "text": "Hỏi: ba tôi năm nay 69 tuổi, có bệnh lý nền: tiểu đường 10 năm nay (đang uống thuốc đều và chỉ số ổn định 5-7 mmol/L, ru\nĐáp: Theo những thông tin mà chị mô tả thì bệnh tiểu đường có thể coi đang kiểm soát được, còn ba của chị sẽ phụ thuộc bệnh lý tim mạch để quyết định.",
+          "question": "ba tôi năm nay 69 tuổi, có bệnh lý nền: tiểu đường 10 năm nay (đang uống thuốc đều và chỉ số ổn định 5-7 mmol/L, rung tim (mới phát hiện từ cuối năm ngoái), hở van 3 lá (đang theo giõi, chưa kết luận chính xác) vì cần nội soi tim thêm.",
+          "link": "https://vnexpress.net/tu-van-tiem-vaccine-covid-19-an-toan-hieu-qua-p23",
+          "distance": 0.08621490001678467,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Tôi năm nay 37 tuổi, nữ. Tôi có bệnh tim bẩm sinh và từng phẫu thuật với chẩn đoán điều trị cắt khâu ống động mạch.\nĐáp: Trường hợp của chị nên đi tái khám lại bác sĩ chuyên khoa tim mạch để xem tình trạng bệnh của chị có đủ điều kiện tiêm vaccine Covid-19 không.",
+          "question": "Tôi năm nay 37 tuổi, nữ. Tôi có bệnh tim bẩm sinh và từng phẫu thuật với chẩn đoán điều trị cắt khâu ống động mạch. Tôi có đủ điều kiện sức khoẻ để tiêm vaccine Covid-19 và có bắt buộc phải tiêm ở bệnh viện không?",
+          "link": "https://vnexpress.net/tu-van-tiem-vaccine-covid-19-an-toan-hieu-qua-p111",
+          "distance": 0.0869901180267334,
+          "source": "ViHealthQA"
+        },
+        {
+          "text": "Hỏi: Tiêm vacxin cúm cho trẻ khi nào là an toàn?\nĐáp: Trẻ em là nhóm đối tượng có sức đề kháng yếu, dễ mắc bệnh cúm mùa. Vì vậy, cha mẹ cần chủ động tiêm vắc-xin cúm cho trẻ theo đúng lịch, đúng độ tuổi và thời điểm được khuyến cáo để phòng ngừa bệnh hiệu quả nhất.",
+          "question": "Tiêm vacxin cúm cho trẻ khi nào là an toàn?",
+          "link": "https://www.vinmec.com/vie/bai-viet/tiem-vacxin-cum-cho-tre-khi-nao-la-toan-vi",
+          "distance": 0.09052395820617676,
+          "source": "Vinmec"
+        }
+      ],
+      "error": false
+    }
+  ],
+  "seconds": 22.92564606666565
+}
